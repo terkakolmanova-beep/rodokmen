@@ -1,0 +1,182 @@
+---
+// Rodokmen na šířku: vybraná osoba vlevo, předkové doprava. Prázdné větve se nekreslí,
+// takže se vejde víc generací. Nahoře přepínač rodů a počtu generací.
+import Base from '../layouts/Base.astro';
+import portrety from '../data/portrety.json';
+import { byK, lineByK, href, people } from '../lib/data.js';
+
+const lineOf = (k) => { while (k > 15) k = Math.floor(k / 2); return k >= 8 ? lineByK[k] : null; };
+const data = Object.fromEntries(Object.keys(byK).map(Number).map((k) => {
+  const p = byK[k]; const l = lineOf(k);
+  const parts = p.name.split(' ');
+  const shown = k === 1 && parts.length > 2 ? `${parts[0]} ${parts[parts.length - 1]}` : p.name;
+  return [k, { n: shown, full: p.name, y: p.years, h: href.person(p.slug), c: l?.color ?? '', r: l?.name ?? '', u: ['prob', 'mh'].includes(p.st) ? 1 : 0, f: portrety[p.slug] ? `../portrety/${p.slug}.jpg` : '' }];
+}));
+const rody = Object.values(lineByK).sort((a, b) => a.k - b.k).map((l) => ({ k: l.k, n: l.name, c: l.color }));
+const names = Object.fromEntries(Object.values(people).map((p) => [p.name, p.k]));
+---
+<Base title="Rodinný strom" wide>
+  <div class="tree-head">
+    <h1>Rodinný strom</h1>
+    <span class="view-switch"><a class="on" href="/strom/">Strom</a><a href="/vejir/">Vějíř</a></span>
+  </div>
+  <p class="lead">Vlevo je vybraná osoba, doprava její rodiče, prarodiče a další předkové. Vyberte si celý rodokmen nebo jeden rod a kolik generací chcete vidět. Klepnutím na jméno otevřete stránku člověka.</p>
+
+  <div class="rod-tabs" role="tablist" aria-label="Rod">
+    <button type="button" data-k="1" class="on">Celý rodokmen</button>
+    {rody.map((r) => <button type="button" data-k={r.k}><i style={`background:${r.c}`}></i>{r.n}</button>)}
+  </div>
+  <div class="tree-tools">
+    <span class="depth" role="group" aria-label="Počet generací">Generací:
+      <button type="button" data-d="4">4</button><button type="button" data-d="5">5</button><button type="button" data-d="6">6</button><button type="button" data-d="99">všechny</button>
+    </span>
+    <button type="button" class="tb-up" hidden>◀ O generaci blíž k Tereze</button>
+    <form class="tree-find" autocomplete="off">
+      <input list="tree-names" placeholder="Najít předka…" aria-label="Najít předka" />
+      <datalist id="tree-names">{Object.keys(names).sort((a, b) => a.localeCompare(b, 'cs')).map((n) => <option value={n} />)}</datalist>
+      <button type="submit">Ukázat ve stromu</button>
+    </form>
+  </div>
+  <p class="tree-where small muted"></p>
+
+  <div class="tree-box">
+    <svg class="treeh" role="img" aria-label="Rodinný strom"></svg>
+  </div>
+  <p class="tree-legend small"><span class="lg-box"></span> doloženo <span class="lg-box unsure"></span> pravděpodobné <span class="lg-box empty"></span> zatím neznámý · barevný proužek ukazuje rod · <strong>▶</strong> u políčka znamená, že předkové pokračují dál</p>
+
+  <script is:inline define:vars={{ data, names }}>
+    const svg = document.querySelector('.treeh');
+    const NS = 'http://www.w3.org/2000/svg';
+    const W = 210, H = 58, HE = 34, COLW = 250, GAP = 10, PAD = 12;
+    const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const [a, v] of Object.entries(attrs)) e.setAttribute(a, v); if (parent) parent.appendChild(e); return e; };
+    const split = (s, m = 22) => { if (s.length <= m) return [s]; const w = s.split(' '); let a = ''; while (w.length && (a + ' ' + w[0]).trim().length <= m) a = (a + ' ' + w.shift()).trim(); if (!a) a = w.shift(); return [a, w.join(' ')]; };
+    const depth = (k) => Math.floor(Math.log2(k));
+    const hasAnc = (k) => !!(data[2 * k] || data[2 * k + 1]);
+    const isMobile = () => window.matchMedia('(max-width: 760px)').matches;
+
+    let root = 1, gens = isMobile() ? 4 : 5, hitName = null;
+
+    function layout() {
+      // rozmístí uzly: každý list zabere jeden řádek, rodič je uprostřed svých rodičů
+      const nodes = []; let y = PAD;
+      const walk = (k, g) => {
+        const p = data[k];
+        const kids = [];
+        if (p && g < gens - 1 && hasAnc(k)) {
+          for (const c of [2 * k, 2 * k + 1]) kids.push(data[c] ? walk(c, g + 1) : leafEmpty(c, g + 1));
+        }
+        const h = p ? H : HE;
+        let cy;
+        if (kids.length) cy = (kids[0].cy + kids[kids.length - 1].cy) / 2;
+        else { cy = y + h / 2; y += h + GAP; }
+        const n = { k, g, cy, h, p, kids };
+        nodes.push(n); return n;
+      };
+      const leafEmpty = (k, g) => { const cy = y + HE / 2; y += HE + GAP; const n = { k, g, cy, h: HE, p: null, kids: [] }; nodes.push(n); return n; };
+      walk(root, 0);
+      return { nodes, height: y + PAD };
+    }
+
+    function draw() {
+      svg.textContent = '';
+      const { nodes, height } = layout();
+      const maxG = Math.max(...nodes.map((n) => n.g));
+      const width = PAD * 2 + maxG * COLW + W + 46;
+      svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
+      svg.style.width = width + 'px'; svg.style.height = height + 'px';
+      const X = (g) => PAD + g * COLW;
+      const lines = el('g', { class: 't-lines' }, svg);
+      for (const n of nodes) {
+        if (!n.kids.length) continue;
+        const x1 = X(n.g) + W, xm = x1 + (COLW - W) / 2, x2 = X(n.g + 1);
+        const ys = n.kids.map((c) => c.cy);
+        el('path', { d: `M${x1},${n.cy}H${xm}M${xm},${Math.min(...ys)}V${Math.max(...ys)}` + ys.map((yy) => `M${xm},${yy}H${x2}`).join('') }, lines);
+      }
+      let hitEl = null;
+      for (const n of nodes) {
+        const x = X(n.g), y = n.cy - n.h / 2;
+        if (!n.p) {
+          el('rect', { x, y, width: W, height: n.h, rx: 8, class: 't-empty' }, svg);
+          el('text', { x: x + W / 2, y: y + 22, class: 't-q', 'text-anchor': 'middle' }, svg).textContent = 'zatím neznámý';
+          continue;
+        }
+        const p = n.p;
+        const a = el('a', { href: p.h, class: 't-node' + (p.u ? ' unsure' : '') + (n.g === 0 ? ' top' : '') + (hitName && (p.full || p.n) === hitName ? ' hit' : '') }, svg);
+        if (a.classList.contains('hit')) hitEl = a;
+        el('title', {}, a).textContent = p.full || p.n;
+        el('rect', { x, y, width: W, height: H, rx: 8, class: 't-card' }, a);
+        if (p.c) el('rect', { x, y, width: 6, height: H, rx: 3, fill: p.c }, a);
+        let tx = x + 14;
+        if (p.f) {
+          const cid = 'pc' + n.k;
+          const cp = el('clipPath', { id: cid }, a); el('circle', { cx: x + 35, cy: n.cy, r: 22 }, cp);
+          el('image', { href: p.f, x: x + 13, y: n.cy - 22, width: 44, height: 44, 'clip-path': `url(#${cid})`, preserveAspectRatio: 'xMidYMid slice' }, a);
+          el('circle', { cx: x + 35, cy: n.cy, r: 22, class: 't-ph' }, a);
+          tx = x + 64;
+        }
+        const L = split(p.n, p.f ? 16 : 22);
+        L.forEach((t, i) => { el('text', { x: tx, y: y + (L.length === 1 ? 24 : 19) + i * 17, class: 't-nm' }, a).textContent = t; });
+        el('text', { x: tx, y: y + (L.length === 1 ? 45 : 52), class: 't-yr' }, a).textContent = p.y || '';
+        if (!n.kids.length && hasAnc(n.k)) {
+          const b = el('g', { class: 't-more', role: 'button', tabindex: '0', 'aria-label': `Předkové: ${p.n}` }, svg);
+          el('rect', { x: x + W + 6, y: n.cy - 16, width: 34, height: 32, rx: 16 }, b);
+          el('text', { x: x + W + 23, y: n.cy + 6, 'text-anchor': 'middle' }, b).textContent = '▶';
+          el('title', {}, b).textContent = `Ukázat předky: ${p.n}`;
+          const go = () => show(n.k);
+          b.addEventListener('click', go);
+          b.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+        }
+      }
+      const g = depth(root);
+      const r = data[root];
+      document.querySelector('.tree-where').textContent = root === 1 ? 'Tereza a její předkové.' : `Vlevo je ${r.n}${r.r ? ' (rod ' + r.r + ')' : ''}, ${g}. generace od Terezy.`;
+      document.querySelector('.tb-up').hidden = root === 1;
+      document.querySelectorAll('.rod-tabs button').forEach((b) => b.classList.toggle('on', +b.dataset.k === root));
+      document.querySelectorAll('.depth button').forEach((b) => b.classList.toggle('on', +b.dataset.d === gens));
+      const box = document.querySelector('.tree-box');
+      if (hitEl) { const bb = hitEl.getBBox(); box.scrollLeft = bb.x - 40; const top = box.getBoundingClientRect().top + window.scrollY + bb.y - 120; window.scrollTo({ top, behavior: 'smooth' }); }
+      else box.scrollLeft = 0;
+    }
+
+    function show(k, push = true) {
+      root = k;
+      draw();
+      if (push) history.pushState({ k }, '', k === 1 ? location.pathname : `#od-${k}`);
+    }
+    const fromHash = () => { const m = location.hash.match(/od-(\d+)/); const k = m ? Number(m[1]) : 1; return data[k] ? k : 1; };
+    window.addEventListener('popstate', () => { root = fromHash(); draw(); });
+    document.querySelector('.tb-up').addEventListener('click', () => show(Math.max(1, Math.floor(root / 2))));
+    document.querySelectorAll('.rod-tabs button').forEach((b) => b.addEventListener('click', () => { hitName = null; if (+b.dataset.k !== 1 && gens < 6) gens = 99; show(+b.dataset.k); }));
+    document.querySelectorAll('.depth button').forEach((b) => b.addEventListener('click', () => { gens = +b.dataset.d; draw(); }));
+    const norm = (t) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+    document.querySelector('.tree-find').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const q = norm(e.currentTarget.querySelector('input').value.trim());
+      if (!q) return;
+      const all = Object.entries(names);
+      const hit = all.find(([n]) => norm(n) === q) || all.find(([n]) => norm(n).includes(q));
+      if (!hit) return;
+      const k = hit[1];
+      hitName = hit[0];
+      let r = k; while (depth(r) > 3) r = Math.floor(r / 2);
+      if (depth(k) - depth(r) >= gens) gens = 99;
+      show(depth(k) <= 3 ? 1 : r);
+    });
+    root = fromHash();
+    draw();
+  </script>
+</Base>
+<style>
+  .rod-tabs { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1rem 0 .2rem; font-family: var(--sans); }
+  .rod-tabs button { font: inherit; font-size: .95rem; padding: .35rem .8rem; border: 1px solid #c3cab3; border-radius: 999px; background: var(--paper); color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: .4rem; }
+  .rod-tabs button i { width: .7rem; height: .7rem; border-radius: 50%; display: inline-block; }
+  .rod-tabs button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .depth { display: inline-flex; align-items: center; gap: .3rem; font-family: var(--sans); }
+  .depth button { padding: .35rem .7rem !important; }
+  .depth button.on { background: var(--accent) !important; color: #fff !important; border-color: var(--accent) !important; }
+  .treeh { display: block; max-width: none; }
+  .tree-box { max-height: none; }
+  :global(.treeh .t-nm) { font: 700 15px var(--serif); }
+  :global(.treeh .t-yr) { font: 400 13px var(--sans); }
+  :global(.treeh .t-ph) { fill: none; stroke: #c3cab3; stroke-width: 1.5; }
+</style>

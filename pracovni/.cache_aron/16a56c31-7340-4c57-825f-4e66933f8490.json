@@ -1,0 +1,1273 @@
+{
+  "id" : "16a56c31-7340-4c57-825f-4e66933f8490",
+  "name" : "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, sign.: 10699 (poř.č. 13961), 10.1946-1948",
+  "description" : "civilní matrika ODDANÝCH, (soudní okres Holice) Albrechtice nad Orlicí, Dašice, Dolní Roveň, Dolní Ředice, Holice, Horní Roveň, Horní Ředice, Chvojenec, Komárov, Kostěnice, Lány na Důlku, Litětiny, Moravanský, Moravany, Ostřetín, Platěnice, Slepotice, Štěpánovsko, Veliny, Vysoká u Holic, Vysoké Chvojno, \n(soudní okres Pardubice) Barchov, Blatníkovská Lhotka, Brozany, Bukovina nad Labem, Časy, Černá za Bory, Dolany, Doubravice, Dražkov, Dříteč, Hostovice, Hradiště na Písku, Choteč, Jezbořice, Kasaličky, Křičeň, Lány u Dašic, Lázně Bohdaneč, Libišany, Mikulovice, Mnětice, Nemošice, Nové Jesenčany, Ostřešany, Pardubice, Pardubičky, Počaply, Pohřebačka, Ráby, Rohoznice, Rokytno, Rosice, Rybitví, Semtín, Sezemice, Srch, Srnojedy, Staré Čívice, Staré Jesenčany, Staré Ždánice, Starý Mateřov, Stéblová, Svítkov, Trnová, Třebosice, Úhřetická Lhota, Újezd u Sezemic, Velké Koloděje, Vyšehněvice, Zminný, Žižín, \n(soudní okres Přelouč) Břehy, Chvaletice, Jedousov, Poběžovice u Přelouče, Trnávka, Živanice",
+  "permalink" : null,
+  "order" : 1048,
+  "published" : false,
+  "depth" : 4,
+  "pos" : 10,
+  "childCnt" : 0,
+  "parent" : {
+    "id" : "bbe4675e-1d96-4abe-abf1-493b0c0c432c",
+    "name" : "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, poř. č.: 13951",
+    "description" : "Pardubice",
+    "permalink" : null,
+    "order" : 54,
+    "published" : false,
+    "depth" : 3,
+    "pos" : 20,
+    "childCnt" : 20,
+    "parent" : {
+      "id" : "2048da27-da24-4c92-a07c-66524bcfd4fd",
+      "name" : "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, poř. č.: 13779",
+      "description" : "Civilní (okresní) úřady",
+      "permalink" : null,
+      "order" : 6,
+      "published" : false,
+      "depth" : 2,
+      "pos" : 5,
+      "childCnt" : 31,
+      "parent" : {
+        "id" : "1875fe9a-f56e-4735-866e-12f442ac8eb9",
+        "name" : "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje",
+        "description" : null,
+        "permalink" : null,
+        "order" : 1,
+        "published" : false,
+        "depth" : 1,
+        "pos" : 1,
+        "childCnt" : 6,
+        "parent" : null,
+        "parts" : [ {
+          "id" : "aaf68459-b2c1-4c00-919f-41d2be337a0b",
+          "value" : null,
+          "type" : "PT~ARCH~DESC",
+          "childParts" : [ ],
+          "items" : [ {
+            "id" : "9a467b98-feca-4c12-aee7-6c5f0cf5bece",
+            "value" : "{\"from\":\"1587-01-01T00:00:00\",\"valueFromEstimated\":false,\"to\":\"1992-12-31T23:59:59\",\"valueToEstimated\":false,\"format\":\"Y-Y\"}",
+            "visible" : false,
+            "href" : null,
+            "type" : "UNIT~DATE"
+          } ]
+        }, {
+          "id" : "3d0e8e90-8de6-4159-a74e-1986372a0003",
+          "value" : null,
+          "type" : "PT~ARCH~DESC~FUND",
+          "childParts" : [ ],
+          "items" : [ {
+            "id" : "24b7ba1d-8256-41a3-85b6-5a047f4a3356",
+            "value" : "802115df-62e2-4034-8ccb-0e4c1486c2fa",
+            "visible" : true,
+            "href" : null,
+            "type" : "FUND~REF"
+          }, {
+            "id" : "8e6a8bbb-43e6-4a49-a0a2-8ccfd0078776",
+            "value" : "e7e8b114-66f5-43df-9858-3289ae83bf9f",
+            "visible" : true,
+            "href" : null,
+            "type" : "FUND~INST~REF"
+          } ]
+        } ],
+        "attachments" : [ ],
+        "digitalObjects" : [ ],
+        "type" : "ARCH_DESC"
+      },
+      "parts" : [ {
+        "id" : "2ff6edb6-3272-437d-8901-babc86f41887",
+        "value" : null,
+        "type" : "PT~ARCH~DESC",
+        "childParts" : [ ],
+        "items" : [ {
+          "id" : "c2bc9fab-12eb-4d68-b002-9724437dd6f0",
+          "value" : "{\"from\":\"1868-02-01T00:00:00\",\"valueFromEstimated\":false,\"to\":\"1949-12-31T23:59:59\",\"valueToEstimated\":false,\"format\":\"Y-Y\"}",
+          "visible" : false,
+          "href" : null,
+          "type" : "UNIT~DATE"
+        } ]
+      }, {
+        "id" : "6c26e5df-5e1f-49a6-8288-de827f0eb2c8",
+        "value" : null,
+        "type" : "PT~ARCH~DESC~FUND",
+        "childParts" : [ ],
+        "items" : [ {
+          "id" : "8428938a-5b5f-4079-ace8-e5c346bf036e",
+          "value" : "802115df-62e2-4034-8ccb-0e4c1486c2fa",
+          "visible" : true,
+          "href" : null,
+          "type" : "FUND~REF"
+        }, {
+          "id" : "c365067f-f72e-4591-ad0a-04b4141a36a8",
+          "value" : "e7e8b114-66f5-43df-9858-3289ae83bf9f",
+          "visible" : true,
+          "href" : null,
+          "type" : "FUND~INST~REF"
+        } ]
+      } ],
+      "attachments" : [ ],
+      "digitalObjects" : [ ],
+      "type" : "ARCH_DESC"
+    },
+    "parts" : [ {
+      "id" : "2bdfe831-218d-4d96-8d67-1e1b44a0d2b4",
+      "value" : null,
+      "type" : "PT~ARCH~DESC",
+      "childParts" : [ ],
+      "items" : [ {
+        "id" : "859009ce-a843-4d06-8a2a-8cd7fdcafeda",
+        "value" : "fc1fbf5c-186b-48f7-adfe-a0b51f642f1d",
+        "visible" : true,
+        "href" : null,
+        "type" : "ORIGINATOR~REF"
+      }, {
+        "id" : "80170404-d23a-471a-953c-0eee5aa33632",
+        "value" : "4cff6501-c26b-42d3-b2dc-bb6839bbd00b",
+        "visible" : true,
+        "href" : null,
+        "type" : "ORIGINATOR~REF"
+      }, {
+        "id" : "7a0dd322-1250-4c89-bfcd-75323da609bb",
+        "value" : "d9928bad-4a88-4f2a-86b0-679786f4a049",
+        "visible" : true,
+        "href" : null,
+        "type" : "ORIGINATOR~REF"
+      }, {
+        "id" : "4354c261-2407-498f-9d55-b1a7c1cffbfd",
+        "value" : "e42d2327-b1b0-45cd-8f2b-53c74053ed1a",
+        "visible" : true,
+        "href" : null,
+        "type" : "ORIGINATOR~REF"
+      }, {
+        "id" : "25301570-a1f9-4fff-a707-c9677005ab93",
+        "value" : "{\"from\":\"1873-01-01T00:00:00\",\"valueFromEstimated\":false,\"to\":\"1949-12-31T23:59:59\",\"valueToEstimated\":false,\"format\":\"YM-YM\"}",
+        "visible" : false,
+        "href" : null,
+        "type" : "UNIT~DATE"
+      } ]
+    }, {
+      "id" : "d3bd4949-ae26-496b-973c-bdd775bffb0c",
+      "value" : null,
+      "type" : "PT~ARCH~DESC~FUND",
+      "childParts" : [ ],
+      "items" : [ {
+        "id" : "5f1bdb05-9ad6-4421-b392-ca5d53684b12",
+        "value" : "4cff6501-c26b-42d3-b2dc-bb6839bbd00b",
+        "visible" : false,
+        "href" : null,
+        "type" : "REG~GROUP~PARTY~REF"
+      }, {
+        "id" : "71f90b25-23b4-492a-bd2c-55aa8304c035",
+        "value" : "e42d2327-b1b0-45cd-8f2b-53c74053ed1a",
+        "visible" : false,
+        "href" : null,
+        "type" : "REG~GROUP~PARTY~REF"
+      }, {
+        "id" : "a6762d7d-2f6e-4457-a545-678ef238f91a",
+        "value" : "d9928bad-4a88-4f2a-86b0-679786f4a049",
+        "visible" : false,
+        "href" : null,
+        "type" : "REG~GROUP~PARTY~REF"
+      }, {
+        "id" : "4d1d70a7-ecf5-433a-8e5e-3542b5a9e6f2",
+        "value" : "fc1fbf5c-186b-48f7-adfe-a0b51f642f1d",
+        "visible" : false,
+        "href" : null,
+        "type" : "REG~GROUP~PARTY~REF"
+      }, {
+        "id" : "ecee2d6b-4109-42c4-9564-7cae238776bb",
+        "value" : "rejstřík korporací",
+        "visible" : false,
+        "href" : null,
+        "type" : "REGISTRY~TYPE"
+      }, {
+        "id" : "b488153a-daa5-47f1-b728-2a6151c0b8b3",
+        "value" : "802115df-62e2-4034-8ccb-0e4c1486c2fa",
+        "visible" : true,
+        "href" : null,
+        "type" : "FUND~REF"
+      }, {
+        "id" : "953d5b4b-5180-455e-b7d9-1a016a33c5e5",
+        "value" : "e7e8b114-66f5-43df-9858-3289ae83bf9f",
+        "visible" : true,
+        "href" : null,
+        "type" : "FUND~INST~REF"
+      } ]
+    } ],
+    "attachments" : [ ],
+    "digitalObjects" : [ ],
+    "type" : "ARCH_DESC"
+  },
+  "parts" : [ {
+    "id" : "67405f08-f098-426f-b291-2a39a5e4548d",
+    "value" : null,
+    "type" : "PT~ARCH~DESC",
+    "childParts" : [ ],
+    "items" : [ {
+      "id" : "59371feb-856e-4eec-9814-0097f5d86e0e",
+      "value" : "úřední kniha",
+      "visible" : true,
+      "href" : null,
+      "type" : "UNIT~TYPE"
+    }, {
+      "id" : "16507593-151a-4a9d-9b8d-cd4e22cbc344",
+      "value" : "matrika",
+      "visible" : true,
+      "href" : null,
+      "type" : "UNIT~TYPE"
+    }, {
+      "id" : "10095b25-6c67-4e32-b6df-b3eebd5ee11e",
+      "value" : "13729",
+      "visible" : false,
+      "href" : null,
+      "type" : "STORAGE~ID"
+    }, {
+      "id" : "d5d5d93d-0708-42c4-80bd-433a5b1c658e",
+      "value" : "13729",
+      "visible" : true,
+      "href" : null,
+      "type" : "STORAGE"
+    }, {
+      "id" : "a2bc311c-0610-4d0f-bed3-7bfdaeb817ca",
+      "value" : "VIII.",
+      "visible" : true,
+      "href" : null,
+      "type" : "OTHERID~SIG~ORIG"
+    }, {
+      "id" : "0c0cdabc-6fd3-499f-bf58-ee41fc31616c",
+      "value" : "VIII.",
+      "visible" : false,
+      "href" : null,
+      "type" : "OTHER~ID~ORIG~INDEX"
+    }, {
+      "id" : "4e4f5abc-d54f-4862-92e3-5b4249c50288",
+      "value" : "10699 (poř.č. 13961)",
+      "visible" : true,
+      "href" : null,
+      "type" : "OTHERID~SIG"
+    }, {
+      "id" : "8fbcb3e3-24aa-4e35-8835-65c1c090a2d9",
+      "value" : "10699 (poř.č. 13961)",
+      "visible" : false,
+      "href" : null,
+      "type" : "OTHER~ID~PROC~INDEX"
+    }, {
+      "id" : "edf5ec15-ac5d-42e7-9ed1-d752bb32229e",
+      "value" : "{\"from\":\"1946-10-01T00:00:00\",\"valueFromEstimated\":false,\"to\":\"1948-12-31T23:59:59\",\"valueToEstimated\":false,\"format\":\"YM-Y\"}",
+      "visible" : true,
+      "href" : null,
+      "type" : "UNIT~DATE"
+    }, {
+      "id" : "5c8e8aa2-c20e-4ef4-8d25-ad2d7290edfc",
+      "value" : "šířka 305 mm, výška 420 mm, 201 listů",
+      "visible" : true,
+      "href" : null,
+      "type" : "SIZE"
+    }, {
+      "id" : "d960fa47-83e3-49be-ac91-c22896c8e185",
+      "value" : "vazba: poloplátěná",
+      "visible" : true,
+      "href" : null,
+      "type" : "ITEM~MAT"
+    }, {
+      "id" : "f8273c6f-fff6-475f-83da-e1212435a144",
+      "value" : "záznamy oddaných",
+      "visible" : true,
+      "href" : null,
+      "type" : "RECORD~TYPE"
+    } ]
+  }, {
+    "id" : "e6f3d93d-ec9e-4b1b-a6d4-2012f4473486",
+    "value" : null,
+    "type" : "PT~ENTITY~ROLE",
+    "childParts" : [ ],
+    "items" : [ {
+      "id" : "2a13fb52-5b2d-47de-ad54-51f4c979da0a",
+      "value" : "271e839c-3d44-4f6a-b3fe-32c7bcdf5a62",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "92407b9c-e604-4475-9b6e-1f001c4a8190",
+      "value" : "a262a642-5bf7-466e-9a18-5f6b907a6d5c",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "89055aa7-da1a-4531-8115-6420e38fb473",
+      "value" : "4be50f87-2475-4715-8983-1449342bcf4a",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "a16bc0d1-2ddc-49db-b474-f7ecfe1bdc70",
+      "value" : "32be8b9a-0419-4f3e-920c-3e1039bd0182",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "8d91b075-d2e2-43ae-bc9f-e77e378d6556",
+      "value" : "ebbabc34-108b-42e9-bf33-f55b0d6a6bc5",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "38f060a4-ea09-4eaa-9f4b-e873f7299e27",
+      "value" : "be6220a4-5344-411e-b8da-aaacff170092",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "70c4fcd9-8d2b-4518-aef0-a79754902909",
+      "value" : "afeda4f3-6f06-4462-b801-dda241445ca5",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "cb5c7a5d-fae1-4ca1-9a8b-03a63bc61828",
+      "value" : "f425e14c-5092-40b4-bec2-9272b9691dd2",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "e6946304-7386-4cf7-86dc-365a2494cd7e",
+      "value" : "86a7c2d0-d5e9-4ede-9bc3-948eb1d6be3c",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "fef05c61-f66f-4cc3-89ef-490bdc3d6e97",
+      "value" : "0844da29-2024-4c64-89a8-6b7ed6fcf9aa",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "2721d96a-c0a5-4ce1-abc1-ec9ca73aae5e",
+      "value" : "9cd9e386-b6c0-4ee6-8afc-6333cf21b8cf",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "bbdff8e5-2543-4945-a9c8-f29aa2a4730c",
+      "value" : "5a17b87f-108d-415a-a3c1-677994b4b34e",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "d1a3db80-091a-41d7-8a71-db9805d802d0",
+      "value" : "2ac6f4f5-7c6e-411d-b59f-2e9d92e35ba2",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "5db0a502-4215-4482-8dfc-81db900c9e02",
+      "value" : "c5444308-93c3-4c0f-9b81-7f2fdc97e679",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "dd8d4e38-0e2b-44de-9b11-0a2fe41bf75b",
+      "value" : "5eb5d8d9-4a2b-4b19-91ed-40f6ae84021c",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "608089f2-ae08-4783-a5f3-ab1dd81aaab3",
+      "value" : "045ee0c1-9a70-467f-bb94-f4db2f150aeb",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "d31aaf89-93c6-4370-a9ae-0280333934d3",
+      "value" : "1951da16-4150-4207-89cd-51546349c312",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "232233fb-340e-4293-a1b2-284daf3ee759",
+      "value" : "5ba149bb-f2ab-4222-876e-eae6b213a45b",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "cc401faa-29ae-4344-bc26-4932b7c166be",
+      "value" : "f249c08a-a3b2-4cf7-933f-84b3bedeff6c",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "3650fd1e-0840-4b24-bfbc-1b49ab23db35",
+      "value" : "019645be-2f44-4b42-bc84-95443f7ae23c",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "1b424f97-e0f9-46a6-8d31-93c14c04b2af",
+      "value" : "ed5fb69b-1228-4563-8d33-acf9d9e3d025",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "df1cc2e0-c5f2-4a37-894f-ed7c4b00e1f4",
+      "value" : "f3f75f71-c405-4380-9ba8-c7b02177d967",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "5ca4f721-9aae-481b-b14e-f62fa4bd3adf",
+      "value" : "944df697-59c4-404f-9d69-56d04f50b26f",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "dbf05d20-e8a7-4490-849f-dc3225df78c3",
+      "value" : "1924ec71-f7f7-488e-842d-70d4e6032f7d",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "ff51105f-00f6-4d43-b068-51661196c9d4",
+      "value" : "7e5ee3dd-3cfd-4256-9efd-22b4af0d8218",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "c064226f-0c55-479d-86e2-2a8e83f64692",
+      "value" : "e1573f05-ab89-4355-bf73-8932ef294334",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "c429d9f7-7b07-4e04-a9d3-a6859b9ea83c",
+      "value" : "615f2d77-5be5-4bc2-8782-5025f0dc9a14",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "449aeeab-f291-4261-b9a3-a176cfd29351",
+      "value" : "c65a863b-309e-4bfb-b50e-c6d35357859a",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "28d9d46f-857e-4906-b95a-1e0a54b43ea2",
+      "value" : "36dd3924-53e3-4497-8087-c7e2591294cc",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "7d6e499e-9002-410f-aef6-322d66174fbd",
+      "value" : "d1e31b83-fe90-41c4-87f1-3f10d610fba5",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "7b2558c8-cf0c-40ce-947a-4dec98a8102b",
+      "value" : "5535e062-6d61-4b59-b3cb-1a20c78d62ca",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "af903945-1003-43d7-a65a-92d9d1dac7e5",
+      "value" : "3b024c2d-890f-434d-b6a6-dfe45b76df2a",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "9e369951-4ae5-410e-8a1f-df3ff440693b",
+      "value" : "3d044395-36c9-479f-b564-e38f93474c1c",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "13221971-c720-4350-a5f3-83289bce7ff5",
+      "value" : "76e871e0-e796-4a98-8f49-1e7c88a3d499",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "e986e12c-18c7-4e96-aff4-d71793dc37af",
+      "value" : "8c4243ef-8aa8-444f-a3bd-abf5a19ea2c9",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "0ec52845-3de5-4545-af44-4973d8a33203",
+      "value" : "865a140a-8e6d-4c04-b315-0b30580b5613",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "0441f53e-cdc8-4e28-9e38-76cd1433c4fa",
+      "value" : "7ac76625-9547-44d3-b1cd-02e261dfd87e",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "48252386-1d5c-4f2b-921e-beb257782fba",
+      "value" : "a12f55e1-4e79-4223-9273-3bf411d3fa7c",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "cbfc1065-6ed6-4ee5-9ef6-5b153495320e",
+      "value" : "3d8dc485-9779-455e-897a-9db9a038489a",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "d58033fc-db16-4799-9615-af0ff93241a7",
+      "value" : "3cda2525-f1ab-4f96-ab8e-a5c9519e3357",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "b06e8350-1115-431d-ac72-69cee24c92b6",
+      "value" : "73d9868a-74e3-4d72-b4b4-8ad82ac2122f",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "9b0b2890-8b43-4dfe-8a45-ef1534616bc0",
+      "value" : "c465aa20-d4c4-4a9e-83cc-d780109d6385",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "6c86dc05-fe37-4ef8-9c62-31389ea67ad3",
+      "value" : "b51a3e6a-9955-4d53-8a49-b0bb6d1ce3c5",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "4d10b4a4-23e4-4334-ac51-f59ab0546a84",
+      "value" : "75238c3c-5398-4603-80af-16e002bb5c74",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "947f7a8e-5a4c-4d6e-8116-d85011ce16a9",
+      "value" : "fab37b18-e85f-4105-9367-a37bbde98644",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "76e9da87-2292-4acd-a874-f09eb8e1f270",
+      "value" : "a84218bf-3c1c-4a39-984f-870f58d635d7",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "30156fe3-fd8e-48d1-825c-4857ef0e1b18",
+      "value" : "8a3c378c-b7b4-4591-927a-78a6eb58eeed",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "209c150b-d858-43fa-90d7-05d5972e780d",
+      "value" : "5e987368-9f94-41f1-a29f-c83e7cd1d398",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "0bac21fa-da03-4756-b46a-023eb60d49ed",
+      "value" : "56058437-430c-4d1b-b42c-a490c04aad5a",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "7636a8f8-1f40-44c4-a49f-de562b827bc0",
+      "value" : "a6516437-3b16-4346-93c3-0e8faa82e64c",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "16263fe7-f612-492c-a033-98ea39e06467",
+      "value" : "56326bdb-365e-494d-b8ed-5b58ad6520a2",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "c07c315a-cef9-4475-a04b-a3d209d2972d",
+      "value" : "31b480b7-f24f-4c73-a856-782792d62a53",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "b6b4cc64-a72a-4187-ab73-8bc50e080c3e",
+      "value" : "1599ca80-b171-4fbc-ab29-08937f739a80",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "39a05a84-63fd-4d2a-bd22-c45590e08b5e",
+      "value" : "6dd39a80-07c7-4729-bb2f-a023429c0dc4",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "4de95058-f3a2-45cb-a941-8f5a953631a3",
+      "value" : "0151fc5f-e609-4940-944b-4db7a95f19f0",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "f1ae99d5-da58-485d-a291-9c5462098a5a",
+      "value" : "bbe654ec-0e71-448c-9eee-d2a5779918f1",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "e5c6aeb1-cfbf-4837-820a-cca3fe926fe5",
+      "value" : "47827ec6-6169-4272-862f-229070e38968",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "8a360430-0c3c-423e-8828-84fac78b9043",
+      "value" : "982b0428-0865-4910-8b25-5d070835990c",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "c9e3c074-7380-4d0c-80e3-042b8bd3cfbc",
+      "value" : "fe6f1716-c122-488e-a8f1-05c39b2da9d5",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "195f9d4e-a591-4e33-b857-5c67c28f1d3b",
+      "value" : "cae88453-0bb9-4daa-86c6-eaf7a1089464",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "cc8d76c0-1a93-4078-aff9-c2f5990dac18",
+      "value" : "887a292f-97ad-4e72-9106-d2ecacdf3008",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "4fed6fd9-38c5-462e-b3af-755c216721bd",
+      "value" : "c2b12100-f8eb-4f4c-b819-b912c1406f62",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "b2ffed24-6f51-4b6e-a792-b9ccb689b94c",
+      "value" : "ab64069d-2ddc-4a4c-8f3d-677cfd1ee7df",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "d7f44583-5d78-4fcd-ab5c-909a4113d2f1",
+      "value" : "8da39828-f1bf-4735-a750-79c40f199bbe",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "e2411aef-df99-41a0-b24c-93234a2f42c4",
+      "value" : "544fab4e-326d-4d78-83e6-aec993544540",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "3b2ef261-50a1-4a8d-9467-de7a6985cfa7",
+      "value" : "8bcc5f09-24c5-4450-bc19-35bbf8186208",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "a0fee1d4-ee13-4200-b425-80d4b269bff1",
+      "value" : "e5b7991d-7e81-4d2c-9662-1987ac58a3e0",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "28e3c3cf-48bd-4665-913f-cfe9ade59250",
+      "value" : "b646b4de-7bb8-4bae-938e-a63c3760ad25",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "ee95ecd6-0fd7-499e-a65e-16c93a4ac165",
+      "value" : "674acd42-1fd1-4401-a862-fb5736ca6252",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "e9462036-e907-4c11-848b-2c47929aced9",
+      "value" : "25290ac6-85b0-4e9e-8f30-ce3f7882716b",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "5c51fdf2-ce7c-43b6-a018-d7c8158e51a2",
+      "value" : "9a45fa17-e2ef-492f-ab13-a78dcc3eead3",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "9079b070-04dd-414e-9de2-55457919c0c4",
+      "value" : "40db6ee6-dcca-45ba-8fd8-031c60482082",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "5536a3d7-a505-441f-ae0f-a364f349ddc4",
+      "value" : "4a6a5993-5929-4c2c-9f2c-88c25d1dd5e3",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "769695b2-b55e-4617-b7d8-36c65a68e8e8",
+      "value" : "746f3ab4-ee9d-4bee-92fa-d8090aa6471d",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "248ba42b-5e58-4c78-86a0-6a5c25b251b8",
+      "value" : "ae472e7a-f16f-44d0-9f18-b1846f8b5c95",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "16e93747-ad03-4513-9d25-ed3fc2325922",
+      "value" : "ac4be02f-e378-4272-92b3-44a0f58cfd5c",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "9b656ee4-b952-40e7-93ab-536cffe9cfdf",
+      "value" : "91277f26-c761-4c36-b923-6bca22ac2882",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "7e858f00-0255-4b85-a505-82e7e2901395",
+      "value" : "ea4632c2-485f-47c7-b1e8-3c6364f02f16",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "79484722-b337-457b-93ea-6a5d56618d64",
+      "value" : "b94192d5-d5b1-4d0f-aa64-c6dadf511532",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "00dc2448-6fd3-48b6-b70f-4d0238b127b2",
+      "value" : "5a60d04a-9d4a-44f1-9fa1-54a3f3ea2c56",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    } ]
+  }, {
+    "id" : "e5470f78-cab1-48fd-991e-39cf8c6a4e73",
+    "value" : null,
+    "type" : "PT~ARCH~DESC~FUND",
+    "childParts" : [ ],
+    "items" : [ {
+      "id" : "cfb45a7c-0470-49fd-9aa5-ab99a2ec8ddb",
+      "value" : "ae472e7a-f16f-44d0-9f18-b1846f8b5c95",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "697d5669-9e2e-4618-8535-41e5bf04cfed",
+      "value" : "2ac6f4f5-7c6e-411d-b59f-2e9d92e35ba2",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "3cb47565-9120-4582-82d9-95e5251f772b",
+      "value" : "865a140a-8e6d-4c04-b315-0b30580b5613",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "409f5ed0-4b04-4f2d-b7eb-01c77dc578d2",
+      "value" : "75238c3c-5398-4603-80af-16e002bb5c74",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "ea6c0170-1043-4ff9-b542-72811c77b922",
+      "value" : "76e871e0-e796-4a98-8f49-1e7c88a3d499",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "f936bf95-ed0a-4d3f-bada-2657eeb59952",
+      "value" : "f3f75f71-c405-4380-9ba8-c7b02177d967",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "8bcb1653-9f20-441f-9e40-95bdd6b2c32f",
+      "value" : "c65a863b-309e-4bfb-b50e-c6d35357859a",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "5cf6941e-0632-48db-89f8-f69a6e280469",
+      "value" : "0151fc5f-e609-4940-944b-4db7a95f19f0",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "276a1db1-8a3e-4731-8ad3-c50bb8b31fc8",
+      "value" : "fe6f1716-c122-488e-a8f1-05c39b2da9d5",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "59a52c25-56da-403d-8fea-68f2611c29f2",
+      "value" : "32be8b9a-0419-4f3e-920c-3e1039bd0182",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "cf5f53f5-e0a6-4170-a3dd-ed4548c0183a",
+      "value" : "045ee0c1-9a70-467f-bb94-f4db2f150aeb",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "00e31220-095e-4589-badf-d8a744fe54ec",
+      "value" : "25290ac6-85b0-4e9e-8f30-ce3f7882716b",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "844c9416-8c92-4136-9ab7-771d356c3d3a",
+      "value" : "271e839c-3d44-4f6a-b3fe-32c7bcdf5a62",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "1370f534-b14a-4836-8a51-1c4003dd34f9",
+      "value" : "ebbabc34-108b-42e9-bf33-f55b0d6a6bc5",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "9b1cf479-09b5-4486-a382-e2bac5d6dfa9",
+      "value" : "544fab4e-326d-4d78-83e6-aec993544540",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "e07e0d5f-8b5d-407b-ad2a-c8bd03d5f6cf",
+      "value" : "5a60d04a-9d4a-44f1-9fa1-54a3f3ea2c56",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "f682b8b7-5272-45f4-8674-659d36d9e4e8",
+      "value" : "8da39828-f1bf-4735-a750-79c40f199bbe",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "577b571c-c516-4463-807a-37d3a48db560",
+      "value" : "36dd3924-53e3-4497-8087-c7e2591294cc",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "af77fa07-81c3-4f9a-8bbf-05d7edd31a5f",
+      "value" : "afeda4f3-6f06-4462-b801-dda241445ca5",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "1fd38d88-69a5-459b-90db-932f9777d432",
+      "value" : "c2b12100-f8eb-4f4c-b819-b912c1406f62",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "032df1db-1ed7-4ecd-a6a8-3c65d80daded",
+      "value" : "fab37b18-e85f-4105-9367-a37bbde98644",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "b4c3563b-b33f-4bfd-8c83-c64ff64948f0",
+      "value" : "73d9868a-74e3-4d72-b4b4-8ad82ac2122f",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "8632ec39-5995-4713-a9e2-8909b27b1caf",
+      "value" : "40db6ee6-dcca-45ba-8fd8-031c60482082",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "b7ad148a-2f96-4144-9390-6655250130e7",
+      "value" : "f425e14c-5092-40b4-bec2-9272b9691dd2",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "e478f88d-66e1-4de8-b0d8-9c4f7c8029bc",
+      "value" : "c465aa20-d4c4-4a9e-83cc-d780109d6385",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "76e42325-bc37-44d8-aa36-4a577cc801ae",
+      "value" : "3cda2525-f1ab-4f96-ab8e-a5c9519e3357",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "a36f88b5-e4d6-49fd-aee2-ccda38a66534",
+      "value" : "3d8dc485-9779-455e-897a-9db9a038489a",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "63dd9cd2-62b7-4770-bbce-212d00392b11",
+      "value" : "5ba149bb-f2ab-4222-876e-eae6b213a45b",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "34678754-2625-4ab6-8ae6-84965e255c7e",
+      "value" : "8c4243ef-8aa8-444f-a3bd-abf5a19ea2c9",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "b0442f01-d2bd-4c9e-ad6b-fb4410af125d",
+      "value" : "9cd9e386-b6c0-4ee6-8afc-6333cf21b8cf",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "61b608a7-0873-427b-b1cd-31fcbcd75927",
+      "value" : "e5b7991d-7e81-4d2c-9662-1987ac58a3e0",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "78ce7429-933e-40c4-8df2-5ac55415f6ea",
+      "value" : "b51a3e6a-9955-4d53-8a49-b0bb6d1ce3c5",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "9b272b46-d5eb-4808-a47c-f8c4bf4483a7",
+      "value" : "615f2d77-5be5-4bc2-8782-5025f0dc9a14",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "62697240-634b-4534-922f-5680c62dadb0",
+      "value" : "d1e31b83-fe90-41c4-87f1-3f10d610fba5",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "9a2f2142-1db3-4edc-a6c2-fe13b5cdafa2",
+      "value" : "47827ec6-6169-4272-862f-229070e38968",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "61794ad3-b063-4863-bb4a-d4c89defa803",
+      "value" : "982b0428-0865-4910-8b25-5d070835990c",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "c721649c-153e-4e70-8717-c2a442876dde",
+      "value" : "be6220a4-5344-411e-b8da-aaacff170092",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "dfc4cd4b-35be-4a01-8389-e5611775db9b",
+      "value" : "ea4632c2-485f-47c7-b1e8-3c6364f02f16",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "7386656e-ce67-42b0-8db5-0e25798635e4",
+      "value" : "3b024c2d-890f-434d-b6a6-dfe45b76df2a",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "c3eb4a69-2ce0-4602-a9a7-bac426f2e40f",
+      "value" : "7e5ee3dd-3cfd-4256-9efd-22b4af0d8218",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "2d55fae1-555d-49a9-9f21-24bf9299853b",
+      "value" : "674acd42-1fd1-4401-a862-fb5736ca6252",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "53ea2594-c2b0-4da2-925b-e8dc92f98859",
+      "value" : "3d044395-36c9-479f-b564-e38f93474c1c",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "1a3282b4-40cc-47b5-98a3-c720da73c3eb",
+      "value" : "b646b4de-7bb8-4bae-938e-a63c3760ad25",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "6afce7a8-77df-4b91-ba28-7c8d2e3fd84e",
+      "value" : "5e987368-9f94-41f1-a29f-c83e7cd1d398",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "69f448fb-e50a-4f3e-8d59-5f5376144f1e",
+      "value" : "ed5fb69b-1228-4563-8d33-acf9d9e3d025",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "8ca30e84-c46e-4009-bbe8-8228991eb7dc",
+      "value" : "56326bdb-365e-494d-b8ed-5b58ad6520a2",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "b3d3a1e5-b87f-4f92-99d1-50b8a102378a",
+      "value" : "56058437-430c-4d1b-b42c-a490c04aad5a",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "dba47d72-5bec-4503-9f17-5f6c1dc12de9",
+      "value" : "91277f26-c761-4c36-b923-6bca22ac2882",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "fe46e357-abd8-468d-b1f8-206b080f5668",
+      "value" : "a84218bf-3c1c-4a39-984f-870f58d635d7",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "d7c9abb2-dbcc-4a49-9c5e-fbab4c0c0e6d",
+      "value" : "1599ca80-b171-4fbc-ab29-08937f739a80",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "8fac2278-5ebf-4b00-9b07-e17908e96ce3",
+      "value" : "019645be-2f44-4b42-bc84-95443f7ae23c",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "d05a36b2-5a90-4521-8a82-0793450cf3d7",
+      "value" : "4be50f87-2475-4715-8983-1449342bcf4a",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "5e63f6c3-864c-4e2a-8227-6dbce24ab8bf",
+      "value" : "1924ec71-f7f7-488e-842d-70d4e6032f7d",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "df756188-8744-43b2-9213-89f81e5c7090",
+      "value" : "0844da29-2024-4c64-89a8-6b7ed6fcf9aa",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "fc5d1eab-0a05-4319-886f-1a58d1db232c",
+      "value" : "ac4be02f-e378-4272-92b3-44a0f58cfd5c",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "d96df298-2626-4a1d-93bb-5214235a6075",
+      "value" : "a6516437-3b16-4346-93c3-0e8faa82e64c",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "a09d78ec-ad3e-4951-a894-8303c2ea7283",
+      "value" : "887a292f-97ad-4e72-9106-d2ecacdf3008",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "3f426300-084f-44c7-961f-ba29ae2e37da",
+      "value" : "f249c08a-a3b2-4cf7-933f-84b3bedeff6c",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "b47fdc63-d679-46f4-b3ad-67fe5aa5161b",
+      "value" : "a12f55e1-4e79-4223-9273-3bf411d3fa7c",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "8b80af69-8b04-4920-a099-25789a200bce",
+      "value" : "c5444308-93c3-4c0f-9b81-7f2fdc97e679",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "1d3179de-c18f-4d40-bf7f-437430c03277",
+      "value" : "5535e062-6d61-4b59-b3cb-1a20c78d62ca",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "923f5e1c-40bf-4b4c-bca4-5c4feb6e3efd",
+      "value" : "31b480b7-f24f-4c73-a856-782792d62a53",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "4024f901-e5e5-4c49-8f89-bf7af0b5f74f",
+      "value" : "1951da16-4150-4207-89cd-51546349c312",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "780e3517-e90b-4800-8920-d95b32531b6d",
+      "value" : "e1573f05-ab89-4355-bf73-8932ef294334",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "9682b074-0654-4ab7-8925-ed158f830885",
+      "value" : "bbe654ec-0e71-448c-9eee-d2a5779918f1",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "86729890-d253-494c-9764-f96c9339245d",
+      "value" : "944df697-59c4-404f-9d69-56d04f50b26f",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "cb45c1fb-b2fb-4f4b-b152-b8a09d2e6767",
+      "value" : "5eb5d8d9-4a2b-4b19-91ed-40f6ae84021c",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "e4ca4f24-698f-4fd7-b7db-93a3fb0d1eea",
+      "value" : "746f3ab4-ee9d-4bee-92fa-d8090aa6471d",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "90aa7703-6b28-4720-b2d8-2e94ecd50efb",
+      "value" : "9a45fa17-e2ef-492f-ab13-a78dcc3eead3",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "a956cd1b-d4f3-4f9b-8048-c32bb71c5b9a",
+      "value" : "8bcc5f09-24c5-4450-bc19-35bbf8186208",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "3a027955-39eb-48c3-a1eb-e39c1074d4a6",
+      "value" : "86a7c2d0-d5e9-4ede-9bc3-948eb1d6be3c",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "a9037e11-a366-42b7-bd02-8bdd51080091",
+      "value" : "6dd39a80-07c7-4729-bb2f-a023429c0dc4",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "f7babaf6-d055-49b6-8d2d-2c7490ef1b46",
+      "value" : "ab64069d-2ddc-4a4c-8f3d-677cfd1ee7df",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "2b34b64a-47cf-4afd-9e4e-befa160d4666",
+      "value" : "a262a642-5bf7-466e-9a18-5f6b907a6d5c",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "c3ae6687-41f7-49df-bc33-1ce32fca0d35",
+      "value" : "4a6a5993-5929-4c2c-9f2c-88c25d1dd5e3",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "e96ede32-b660-4675-afdb-3c9fd7bbbcae",
+      "value" : "cae88453-0bb9-4daa-86c6-eaf7a1089464",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "249dad86-a823-43c2-b2ba-c10edd3838e7",
+      "value" : "b94192d5-d5b1-4d0f-aa64-c6dadf511532",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "4a598bf0-576c-4106-9048-78c4e5e96086",
+      "value" : "7ac76625-9547-44d3-b1cd-02e261dfd87e",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "8672352d-d5ee-4cd7-9b43-172c61fc9e35",
+      "value" : "8a3c378c-b7b4-4591-927a-78a6eb58eeed",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "61f5a9ba-6b17-489a-a08e-6947f50bfb1a",
+      "value" : "5a17b87f-108d-415a-a3c1-677994b4b34e",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "842fb1ff-b718-4fd4-b1d1-223706ac4ac3",
+      "value" : "rejstřík zeměpisný",
+      "visible" : false,
+      "href" : null,
+      "type" : "REGISTRY~TYPE"
+    }, {
+      "id" : "ed38e332-6caa-437b-b512-fa4e3c776dd0",
+      "value" : "802115df-62e2-4034-8ccb-0e4c1486c2fa",
+      "visible" : true,
+      "href" : null,
+      "type" : "FUND~REF"
+    }, {
+      "id" : "c056d140-8a87-400a-b76c-5250504a8b3c",
+      "value" : "e7e8b114-66f5-43df-9858-3289ae83bf9f",
+      "visible" : true,
+      "href" : null,
+      "type" : "FUND~INST~REF"
+    } ]
+  } ],
+  "attachments" : [ ],
+  "digitalObjects" : [ ],
+  "type" : "ARCH_DESC"
+}

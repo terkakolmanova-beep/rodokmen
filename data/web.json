@@ -1,0 +1,45 @@
+{
+ "nazev": "Rodokmen Kolmanových",
+ "popis": "Rodokmen rodiny Kolmanových z Pardubicka",
+ "zapati": "Dohledáno v digitalizovaných matrikách SOA Zámrsk (portál ARON)",
+ "kontakt": {
+  "jmeno": "",
+  "email": ""
+ },
+ "prihlaseni": {
+  "uvod": "Tenhle web je jen pro rodinu a příbuzné.",
+  "otazka": "",
+  "odpoved": ""
+ },
+ "uvod": {
+  "nadpis": "Odkud jsme přišli",
+  "odstavce": [
+   "Tady je všechno, co jsme zatím zjistili o našich předcích. Kolmanovi hospodařili na statku v Živanicích u Bohdanče. Dostali se tam v roce 1836, když se osmnáctiletý Matěj Kolman ze sousedních Břehů přiženil k selské vdově Dorotě. Jeho vnuk Jan byl v roce 1918 námořníkem v Boce Kotorské a po válce se usadil v Rosicích.",
+   "U každého jména a data najdete i výstřižek ze staré matriky, ze které to víme. Pokud si na někoho vzpomenete nebo máte doma staré fotky a papíry, řekněte Tereze. Každá maličkost pomůže."
+  ],
+  "foto": "",
+  "foto_popis": ""
+ },
+ "pribeh": {
+  "menu": "Příběh rodiny",
+  "rod": 0,
+  "tlacitko": "Přečíst příběh rodiny"
+ },
+ "zajimavosti_na_uvodu": [
+  {
+   "nadpis": "Námořník z Boky Kotorské",
+   "text": "Jan Kolman sloužil v roce 1918 u námořnictva v Boce Kotorské, právě když se tam vzbouřily posádky lodí."
+  },
+  {
+   "nadpis": "Svatba na dovolence z fronty",
+   "text": "Bohuslav Kukla se v létě 1916 oženil během krátké dovolené z vojny. Ohlášky byly kvůli spěchu jen jednou."
+  },
+  {
+   "nadpis": "Osmnáctiletý ženich",
+   "text": "Matěj Kolman si v roce 1836 vzal o hodně starší selskou vdovu Dorotu a s ní i statek v Živanicích."
+  }
+ ],
+ "citlive_schvaleno": [
+  "nemanželský, legitimován sňatkem rodičů"
+ ]
+}

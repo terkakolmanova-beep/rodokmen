@@ -1,0 +1,132 @@
+---
+import Base from '../layouts/Base.astro';
+import alba from '../data/alba.json';
+const pad = (n) => String(n).padStart(2, '0');
+const capOf = (a, i) => { const c = a.caps ? a.caps[i] : ''; const no = a.nums ? `č. ${a.nums[i]}` : ''; return [c, no].filter(Boolean).join(' · '); };
+const altOf = (a, i) => (a.caps && a.caps[i]) ? a.caps[i] : `${a.title}, ${i + 1}. fotka`;
+---
+<Base title="Fotky">
+  <h1>Rodinné fotky</h1>
+  <p class="lead">Stará rodinná alba a fotky, které si můžete prolistovat. Šipkami na klávesnici, tlačítky nebo přejetím prstem na telefonu.</p>
+  <nav class="album-toc">{alba.map((a) => <a href={`#${a.slug}`}>{a.title} <span>({a.pages})</span></a>)}</nav>
+  {alba.map((a) => (
+    <section class="album" id={a.slug}>
+      <h2>{a.title}</h2>
+      <p>{a.lead}</p>
+      <div class="album-viewer" data-slug={a.slug} data-chunk={a.chunk || 0}>
+        <div class="album-stage">
+          {Array.from({ length: a.pages }, (_, i) => a.chunk ? (
+            <img class={i === 0 ? 'album-page on' : 'album-page'} alt={altOf(a, i)} data-cap={capOf(a, i)} />
+          ) : (
+            <img class={i === 0 ? 'album-page on' : 'album-page'} src={`/fotky/${a.slug}/${pad(i + 1)}.jpg`} alt={altOf(a, i)} data-cap={capOf(a, i)} loading={i < 2 && a === alba[0] ? 'eager' : 'lazy'} />
+          ))}
+        </div>
+        <p class="album-caption" aria-live="polite">{capOf(a, 0)}</p>
+        <div class="album-controls">
+          <button type="button" class="btn album-prev" aria-label="Předchozí">← Předchozí</button>
+          <span class="album-counter">1 / {a.pages}</span>
+          <button type="button" class="btn album-next" aria-label="Další">Další →</button>
+          <button type="button" class="btn album-fs" aria-label="Celá obrazovka">⛶ Celá obrazovka</button>
+        </div>
+        <div class="album-thumbs">
+          {Array.from({ length: a.pages }, (_, i) => a.thumbs ? (
+            <button type="button" class={i === 0 ? 'album-thumb on' : 'album-thumb'} aria-label={`${i + 1}. fotka`}><span class="sprite" style={`width:${a.thumbs[i][1]}px;background-image:url(${a.slug}/nahledy.jpg);background-size:${a.sprite_w}px 64px;background-position:-${a.thumbs[i][0]}px 0`}></span></button>
+          ) : (
+            <button type="button" class={i === 0 ? 'album-thumb on' : 'album-thumb'} aria-label={`Strana ${i + 1}`}><img src={`/fotky/${a.slug}/n${pad(i + 1)}.jpg`} alt="" loading="lazy" /></button>
+          ))}
+        </div>
+      </div>
+    </section>
+  ))}
+</Base>
+<style>
+  .album { margin: 2rem 0 3rem; scroll-margin-top: 90px; }
+  .album-toc { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; margin: 1rem 0 0; }
+  .album-toc span { color: var(--muted, #777); }
+  .album-stage { position: relative; background: #1f1f1c; border-radius: 10px; display: flex; align-items: center; justify-content: center; min-height: 60vh; overflow: hidden; touch-action: pan-y; }
+  .album-page { display: none; max-width: 100%; max-height: 80vh; object-fit: contain; }
+  .album-page.on { display: block; }
+  .album-caption { text-align: center; margin: .6rem 0 0; min-height: 1.5em; color: var(--muted, #555); }
+  .album-controls { display: flex; align-items: center; justify-content: center; gap: 1rem; margin: .8rem 0; }
+  .album-counter { min-width: 5em; text-align: center; font-variant-numeric: tabular-nums; }
+  .album-thumbs { position: relative; display: flex; gap: 6px; overflow-x: auto; padding: 4px 0 8px; }
+  .album-thumb { flex: 0 0 auto; border: 2px solid transparent; padding: 0; background: none; cursor: pointer; border-radius: 4px; opacity: .65; }
+  .album-thumb img { height: 64px; width: auto; display: block; border-radius: 2px; }
+  .album-thumb .sprite { display: block; height: 64px; background-repeat: no-repeat; border-radius: 2px; }
+  .album-thumb.on { border-color: var(--accent); opacity: 1; }
+  .album-viewer:fullscreen, .album-viewer.album-full { background: #111; color: #eee; display: flex; flex-direction: column; padding: 10px 12px 6px; box-sizing: border-box; width: 100%; height: 100%; }
+  .album-viewer.album-full { position: fixed; inset: 0; z-index: 2000; height: 100dvh; }
+  .album-viewer:fullscreen .album-stage, .album-viewer.album-full .album-stage { flex: 1; min-height: 0; border-radius: 0; background: #111; }
+  .album-viewer:fullscreen .album-page, .album-viewer.album-full .album-page { max-height: 100%; }
+  .album-viewer:fullscreen .album-caption, .album-viewer.album-full .album-caption { color: #ddd; }
+  .album-viewer:fullscreen .album-controls, .album-viewer.album-full .album-controls { margin: .4rem 0; }
+  body.album-lock { overflow: hidden; }
+  @media (max-width: 600px) { .album-fs { font-size: 0; padding-left: .7rem; padding-right: .7rem; } .album-fs::before { content: '⛶'; font-size: 1.1rem; } .album-controls { gap: .5rem; } }
+</style>
+<script>
+  let active = null;
+  const viewers = [...document.querySelectorAll('.album-viewer')];
+  document.addEventListener('keydown', (e) => {
+    if (e.target.closest('input,textarea')) return;
+    const fe = document.fullscreenElement || document.webkitFullscreenElement;
+    const v = (fe && fe.classList.contains('album-viewer') ? fe : null) || document.querySelector('.album-viewer.album-full') || active || viewers[0]; if (!v || !v._show) return;
+    if (e.key === 'ArrowRight') v._show(1);
+    if (e.key === 'ArrowLeft') v._show(-1);
+  });
+  viewers.forEach((v) => {
+    const pages = [...v.querySelectorAll('.album-page')];
+    const thumbs = [...v.querySelectorAll('.album-thumb')];
+    const counter = v.querySelector('.album-counter');
+    const capEl = v.querySelector('.album-caption');
+    const slug = v.dataset.slug, ch = +v.dataset.chunk;
+    const loaded = {};
+    const need = (k) => {
+      if (!ch) { const p = pages[k]; if (p && p.loading === 'lazy') p.loading = 'eager'; return; }
+      const c = Math.floor(k / ch); if (loaded[c]) return; loaded[c] = 1;
+      fetch(`${slug}/c${String(c + 1).padStart(2, '0')}.json`).then((r) => r.json()).then((arr) => {
+        arr.forEach((src, j) => { const p = pages[c * ch + j]; if (p) p.src = src; });
+      }).catch(() => { loaded[c] = 0; });
+    };
+    let i = 0;
+    const show = (n) => {
+      i = (n + pages.length) % pages.length;
+      pages.forEach((p, k) => p.classList.toggle('on', k === i));
+      thumbs.forEach((t, k) => t.classList.toggle('on', k === i));
+      counter.textContent = `${i + 1} / ${pages.length}`;
+      capEl.textContent = pages[i].dataset.cap || '';
+      const tb = thumbs[i].parentElement; tb.scrollLeft = thumbs[i].offsetLeft - tb.clientWidth / 2 + thumbs[i].clientWidth / 2;
+      need(i); need((i + 1) % pages.length);
+    };
+    v._show = (d) => { active = v; show(i + d); };
+    const fsBtn = v.querySelector('.album-fs');
+    const isFull = () => document.fullscreenElement === v || document.webkitFullscreenElement === v || v.classList.contains('album-full');
+    const label = () => { const f = isFull(); fsBtn.textContent = f ? '✕ Zavřít' : '⛶ Celá obrazovka'; fsBtn.setAttribute('aria-label', f ? 'Zavřít celou obrazovku' : 'Celá obrazovka'); };
+    const pseudo = (on) => { v.classList.toggle('album-full', on); document.body.classList.toggle('album-lock', on); label(); };
+    const openFs = () => {
+      active = v;
+      const req = v.requestFullscreen || v.webkitRequestFullscreen;
+      if (req) { try { const r = req.call(v); if (r && r.catch) r.catch(() => pseudo(true)); } catch (e) { pseudo(true); } } else pseudo(true);
+    };
+    const closeFs = () => {
+      if (v.classList.contains('album-full')) return pseudo(false);
+      const ex = document.exitFullscreen || document.webkitExitFullscreen; if (ex) ex.call(document);
+    };
+    fsBtn.addEventListener('click', () => (isFull() ? closeFs() : openFs()));
+    v.querySelector('.album-stage').addEventListener('dblclick', () => (isFull() ? closeFs() : openFs()));
+    document.addEventListener('fullscreenchange', label);
+    document.addEventListener('webkitfullscreenchange', label);
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && v.classList.contains('album-full')) pseudo(false); });
+    v.addEventListener('pointerdown', () => { active = v; });
+    v.querySelector('.album-prev').addEventListener('click', () => show(i - 1));
+    v.querySelector('.album-next').addEventListener('click', () => show(i + 1));
+    thumbs.forEach((t, k) => t.addEventListener('click', () => show(k)));
+    let x0 = null;
+    const st = v.querySelector('.album-stage');
+    st.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+    st.addEventListener('touchend', (e) => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) show(i + (dx < 0 ? 1 : -1)); x0 = null; });
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { need(i); if (e.intersectionRatio > 0.5) active = v; } }), { threshold: [0, 0.5], rootMargin: '300px 0px' });
+      io.observe(v);
+    } else { need(0); }
+  });
+</script>

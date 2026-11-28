@@ -1,0 +1,303 @@
+{
+ "Živanice": {
+  "re": "Živan",
+  "dotaz": "Živanice, Česko",
+  "lat": 50.0561,
+  "lon": 15.644,
+  "osm": "Živanice, okres Pardubice, Pardubický kraj, 533 42, Česko"
+ },
+ "Pardubice": {
+  "re": "Pardu",
+  "dotaz": "Pardubice, Česko",
+  "lat": 50.0386,
+  "lon": 15.7791,
+  "osm": "Pardubice, okres Pardubice, Pardubický kraj, Česko"
+ },
+ "Neratov": {
+  "re": "Neratov",
+  "dotaz": "Neratov, okres Pardubice",
+  "lat": 50.0776,
+  "lon": 15.6468,
+  "osm": "Neratov, okres Pardubice, Pardubický kraj, 533 41, Česko"
+ },
+ "Rosice": {
+  "re": "Rosic",
+  "dotaz": "Rosice, Pardubice",
+  "lat": 50.0432,
+  "lon": 15.7327,
+  "osm": "Rosice, Pardubice VII, Pardubice, okres Pardubice, Pardubický kraj, 533 51, Česko"
+ },
+ "Nechanice": {
+  "re": "Necha",
+  "dotaz": "Nechanice, Česko",
+  "lat": 50.2374,
+  "lon": 15.6328,
+  "osm": "Nechanice, okres Hradec Králové, Královéhradecký kraj, 503 15, Česko"
+ },
+ "Kunčice": {
+  "re": "Kunčic",
+  "dotaz": "Kunčice, okres Hradec Králové",
+  "lat": 50.2175,
+  "lon": 15.6359,
+  "osm": "Kunčice, okres Hradec Králové, Královéhradecký kraj, Česko"
+ },
+ "Choteč": {
+  "re": "Chot(e|č)",
+  "dotaz": "Choteč, okres Pardubice",
+  "lat": 50.083,
+  "lon": 15.8802,
+  "osm": "Choteč, okres Pardubice, Pardubický kraj, Česko"
+ },
+ "Sezemice": {
+  "re": "Sezemic",
+  "dotaz": "Sezemice, okres Pardubice",
+  "lat": 50.0663,
+  "lon": 15.8526,
+  "osm": "Sezemice, okres Pardubice, Pardubický kraj, 533 04, Česko"
+ },
+ "Liptovská Mara": {
+  "re": "Liptovsk(á|é) Mar",
+  "dotaz": "Liptovská Mara, Slovensko",
+  "lat": 49.1051,
+  "lon": 19.4919,
+  "osm": "Liptovská Mara, Liptovská Sielnica, okres Liptovský Mikuláš, Žilinský kraj, Slovensko"
+ },
+ "Břehy": {
+  "re": "Břeh",
+  "dotaz": "Břehy, okres Pardubice",
+  "lat": 50.0519,
+  "lon": 15.5775,
+  "osm": "Břehy, okres Pardubice, Pardubický kraj, Česko"
+ },
+ "Pravy": {
+  "re": "Prav(y|ech|\\b)",
+  "dotaz": "Pravy, okres Pardubice",
+  "lat": 50.132,
+  "lon": 15.6248,
+  "osm": "Pravy, okres Pardubice, Pardubický kraj, Česko"
+ },
+ "Křičeň": {
+  "re": "Křičeň|Křičen",
+  "dotaz": "Křičeň, okres Pardubice",
+  "lat": 50.1132,
+  "lon": 15.6501,
+  "osm": "Křičeň, okres Pardubice, Pardubický kraj, Česko"
+ },
+ "Kaliště": {
+  "re": "Kališt",
+  "dotaz": "Kaliště, Orlické Podhůří",
+  "lat": 50.0089,
+  "lon": 16.3112,
+  "osm": "Kaliště, Orlické Podhůří, okres Ústí nad Orlicí, Pardubický kraj, 561 12, Česko"
+ },
+ "Křižánky": {
+  "re": "Křižán",
+  "dotaz": "Křižánky, okres Žďár nad Sázavou",
+  "lat": 49.6866,
+  "lon": 16.0649,
+  "osm": "Křižánky, okres Žďár nad Sázavou, Kraj Vysočina, Česko"
+ },
+ "České Milovy": {
+  "re": "Česk(é|ých) Milov",
+  "dotaz": "Milovy, Sněžné",
+  "lat": 49.6667,
+  "lon": 16.0943,
+  "osm": "Milovy, Sněžné, okres Žďár nad Sázavou, Kraj Vysočina, 592 03, Česko"
+ },
+ "České Křižánky": {
+  "re": "Česk(é|ých) Křižán",
+  "dotaz": "České Křižánky, Křižánky",
+  "lat": 49.6894,
+  "lon": 16.0688,
+  "osm": "České Křižánky, Křižánky, okres Žďár nad Sázavou, Kraj Vysočina, 592 02, Česko"
+ },
+ "Hořice": {
+  "re": "Hořic",
+  "dotaz": "Hořice, Česko",
+  "lat": 50.3682,
+  "lon": 15.6323,
+  "osm": "Hořice, okres Jičín, Královéhradecký kraj, 508 01, Česko"
+ },
+ "Smiřice": {
+  "re": "Smiři",
+  "dotaz": "Smiřice, Česko",
+  "lat": 50.2996,
+  "lon": 15.8646,
+  "osm": "Smiřice, okres Hradec Králové, Královéhradecký kraj, 503 03, Česko"
+ },
+ "Přepychy": {
+  "re": "Přepy",
+  "dotaz": "Přepychy, Česko",
+  "lat": 50.1081,
+  "lon": 15.5171,
+  "osm": "Přepychy, okres Pardubice, Pardubický kraj, 533 16, Česko"
+ },
+ "Voleč": {
+  "re": "Voleč",
+  "dotaz": "Voleč, Česko",
+  "lat": 50.1189,
+  "lon": 15.5706,
+  "osm": "Voleč, okres Pardubice, Pardubický kraj, Česko"
+ },
+ "Metánov": {
+  "re": "Metán",
+  "dotaz": "Metánov, Česko",
+  "lat": 49.2945,
+  "lon": 15.17,
+  "osm": "Metánov, Častrov, okres Pelhřimov, Kraj Vysočina, 394 63, Česko"
+ },
+ "Osice": {
+  "re": "Osice",
+  "dotaz": "Osice, Česko",
+  "lat": 50.1428,
+  "lon": 15.6858,
+  "osm": "Osice, okres Hradec Králové, Královéhradecký kraj, 503 26, Česko"
+ },
+ "Kratonohy": {
+  "re": "Krato",
+  "dotaz": "Kratonohy, Česko",
+  "lat": 50.1691,
+  "lon": 15.6069,
+  "osm": "Kratonohy, okres Hradec Králové, Královéhradecký kraj, 503 24, Česko"
+ },
+ "Hradec Králové": {
+  "re": "Hradec\\ Králové",
+  "dotaz": "Hradec Králové, Česko",
+  "lat": 50.2092,
+  "lon": 15.8328,
+  "osm": "Hradec Králové, okres Hradec Králové, Královéhradecký kraj, Česko"
+ },
+ "Pouchov": {
+  "re": "Pouch",
+  "dotaz": "Pouchov, Česko",
+  "lat": 50.2312,
+  "lon": 15.8479,
+  "osm": "Pouchov, Hradec Králové, okres Hradec Králové, Královéhradecký kraj, 503 41, Česko"
+ },
+ "Zdechovice": {
+  "re": "Zdech",
+  "dotaz": "Zdechovice, Česko",
+  "lat": 50.0146,
+  "lon": 15.4797,
+  "osm": "Zdechovice, okres Pardubice, Pardubický kraj, 533 11, Česko"
+ },
+ "Trnávka": {
+  "re": "Trnáv",
+  "dotaz": "Trnávka, Česko",
+  "lat": 50.0327,
+  "lon": 15.461,
+  "osm": "Trnávka, okres Pardubice, Pardubický kraj, Česko"
+ },
+ "Prachatice": {
+  "re": "Prach",
+  "dotaz": "Prachatice, Česko",
+  "lat": 49.0129,
+  "lon": 13.9978,
+  "osm": "Prachatice, okres Prachatice, Jihočeský kraj, 383 01, Česko"
+ },
+ "Sýkořice": {
+  "re": "Sýkoř",
+  "dotaz": "Sýkořice, Česko",
+  "lat": 50.0346,
+  "lon": 13.9317,
+  "osm": "Sýkořice, okres Rakovník, Středočeský kraj, 270 24, Česko"
+ },
+ "Zbečno": {
+  "re": "Zbečn",
+  "dotaz": "Zbečno, Česko",
+  "lat": 50.0408,
+  "lon": 13.921,
+  "osm": "Zbečno, okres Rakovník, Středočeský kraj, Česko"
+ },
+ "Kladno": {
+  "re": "Kladn",
+  "dotaz": "Kladno, Česko",
+  "lat": 50.1466,
+  "lon": 14.1026,
+  "osm": "Kladno, okres Kladno, Středočeský kraj, Česko"
+ },
+ "Vlásenice": {
+  "re": "Vlásen",
+  "dotaz": "Vlásenice-Drbohlavy, Pelhřimov",
+  "lat": 49.3447,
+  "lon": 15.1793,
+  "osm": "Vlásenice-Drbohlavy, Vlásenice - Drbohlavy, Pelhřimov, okres Pelhřimov, Kraj Vysočina, Česko"
+ },
+ "Čepí": {
+  "re": "Čepí",
+  "dotaz": "Čepí, Česko",
+  "lat": 49.9866,
+  "lon": 15.7136,
+  "osm": "Čepí, okres Pardubice, Pardubický kraj, 533 32, Česko"
+ },
+ "Křivoklát": {
+  "re": "Křivo",
+  "dotaz": "Křivoklát, Česko",
+  "lat": 50.0408,
+  "lon": 13.8811,
+  "osm": "Křivoklát, okres Rakovník, Středočeský kraj, Česko"
+ },
+ "Ledce": {
+  "re": "Ledce",
+  "dotaz": "Ledce, Kladno",
+  "lat": 50.1964,
+  "lon": 14.005,
+  "osm": "Ledce, okres Kladno, Středočeský kraj, Česko"
+ },
+ "Haine-Saint-Paul": {
+  "re": "Haine",
+  "dotaz": "Haine-Saint-Paul, Belgique",
+  "lat": 50.4638,
+  "lon": 4.1963,
+  "osm": "Haine-Saint-Paul, La Louvière, Hainaut, Wallonie, 7100, België / Belgique / Belgien"
+ },
+ "Babice": {
+  "re": "Babic",
+  "dotaz": "Babice, Hradec Králové",
+  "lat": 50.1957,
+  "lon": 15.589,
+  "osm": "Babice, okres Hradec Králové, Královéhradecký kraj, Česko"
+ },
+ "Liptovská Osada": {
+  "re": "Liptovsk(á|é) Osad|Oszad",
+  "dotaz": "Liptovská Osada, Slovensko",
+  "lat": 48.9517,
+  "lon": 19.2616,
+  "osm": "Liptovská Osada, okres Ružomberok, Žilinský kraj, 034 73, Slovensko"
+ },
+ "Dříteč": {
+  "re": "Dříte",
+  "dotaz": "Dříteč, Česko",
+  "lat": 50.1051,
+  "lon": 15.8091,
+  "osm": "Dříteč, okres Pardubice, Pardubický kraj, 533 05, Česko"
+ },
+ "Račice": {
+  "re": "Račic",
+  "dotaz": "Račice, okres Rakovník",
+  "lat": 50.0247,
+  "lon": 13.9229,
+  "osm": "Račice, okres Rakovník, Středočeský kraj, Česko"
+ },
+ "Jelemek": {
+  "re": "Jelem",
+  "dotaz": "Jelemek, Česko",
+  "lat": 48.9896,
+  "lon": 14.0447,
+  "osm": "Jelemek, Nebahovy, okres Prachatice, Jihočeský kraj, Česko"
+ },
+ "Nebahovy": {
+  "re": "Nebahov",
+  "dotaz": "Nebahovy, Česko",
+  "lat": 49.0056,
+  "lon": 14.0526,
+  "osm": "Nebahovy, okres Prachatice, Jihočeský kraj, 384 01, Česko"
+ },
+ "Žernovice": {
+  "re": "Žernovic",
+  "dotaz": "Žernovice, Česko",
+  "lat": 49.0284,
+  "lon": 14.0393,
+  "osm": "Žernovice, okres Prachatice, Jihočeský kraj, Česko"
+ }
+}

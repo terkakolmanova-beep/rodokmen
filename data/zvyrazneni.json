@@ -1,0 +1,158 @@
+{
+ "zivanice_krest_jan_kolman_1889": {
+  "boxes": [
+   [
+    0.0,
+    0.04,
+    1.0,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "rosice_krest_marie_zabkova_1896": {
+  "boxes": [
+   [
+    0.0,
+    0.03,
+    1.0,
+    0.87
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "pardubice_krest_alzbeta_kuklova_1918": {
+  "boxes": [
+   [
+    0.0,
+    0.04,
+    1.0,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "rosice_krest_miroslav_kolman_1922": {
+  "boxes": [
+   [
+    0.03,
+    0.2,
+    0.88,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "zivanice_snatek_matej_kolman_katerina_freiberkova_1872": {
+  "boxes": [
+   [
+    0.0,
+    0.15,
+    1.0,
+    0.78
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "sezemice_snatek_bohuslav_kukla_marie_pospisilova_1916": {
+  "boxes": [
+   [
+    0.0,
+    0.04,
+    1.0,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "zivanice_krest_katerina_freiberkova_1846": {
+  "boxes": [
+   [
+    0.0,
+    0.03,
+    1.0,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "zivanice_krest_matej_kolman_1849": {
+  "boxes": [
+   [
+    0.0,
+    0.03,
+    1.0,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "pardubice_krest_bohuslav_kukla_1889": {
+  "boxes": [
+   [
+    0.0,
+    0.03,
+    1.0,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "pardubice_snatek_bohuslav_jadrny_alzbeta_kuklova_1941": {
+  "boxes": [
+   [
+    0.0,
+    0.25,
+    1.0,
+    0.75
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "heralec_snatek_vaclav_jadrny_josefa_kubikova_1898": {
+  "boxes": [
+   [
+    0.0,
+    0.06,
+    1.0,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "heralec_krest_josefa_kubikova_1875": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "zivanice_snatek_matej_kolman_dorota_kolarova_1836": {
+  "boxes": [
+   [
+    0.0,
+    0.12,
+    1.0,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ }
+}
