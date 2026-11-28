@@ -4,6 +4,7 @@ import { stats, lines, href, config, linesTitle } from '../lib/data.js';
 import fan from '../generated/fan.svg?raw';
 import FamilyMap from '../components/FamilyMap.astro';
 import site from '../data/site.json';
+import slides from '../data/slideshow.json';
 import { frontmatter as pribeh } from '../generated/pribeh.md';
 const lineList = Object.values(lines).sort((a, b) => a.k - b.k);
 const uvod = config.uvod ?? {};
@@ -19,7 +20,17 @@ const cards = config.zajimavosti_na_uvodu ?? [];
         {(uvod.odstavce ?? []).map((t) => <p>{t}</p>)}
         {config.maPribeh && <a class="btn" href="/pribehy/">{config.pribeh?.tlacitko || (pribeh?.title ? `Přečíst: ${pribeh.title}` : 'Přečíst příběh rodu')} →</a>}
       </div>
-      {uvod.foto && (
+      {slides.length > 0 && (
+        <figure class="slides" aria-roledescription="prezentace fotek">
+          <a class="slides-stage" href="/fotky/" aria-label="Rodinné fotky">
+            {slides.map((sl, i) => <img class={i === 0 ? 'on' : ''} src={`/slideshow/${sl.f}`} alt={sl.cap} loading={i < 2 ? 'eager' : 'lazy'} />)}
+          </a>
+          <figcaption><span class="slides-cap">{slides[0].cap}</span>
+            <span class="slides-dots">{slides.map((_, i) => <button type="button" class={i === 0 ? 'on' : ''} aria-label={`Fotka ${i + 1}`}></button>)}</span>
+          </figcaption>
+        </figure>
+      )}
+      {!slides.length && uvod.foto && (
         <a href={config.maPribeh ? '/pribehy/' : `/img/${uvod.foto}.jpg`}><img src={`/img/${uvod.foto}.jpg`} alt={uvod.foto_popis || ''} /></a>
       )}
     </section>
@@ -81,3 +92,33 @@ const cards = config.zajimavosti_na_uvodu ?? [];
   <div class="fan-preview"><a class="cover" href="/strom/" aria-label="Otevřít rodinný strom"></a><Fragment set:html={fan} /></div>
   <p><a class="btn" href="/strom/">Otevřít rodinný strom →</a> <a href="/vejir/" style="margin-left:1rem">Strom jako vějíř</a> <a href="/predci/" style="margin-left:1rem">Seznam předků po generacích</a></p>
 </Base>
+<style>
+  .slides { margin: 0; }
+  .slides-stage { position: relative; display: block; aspect-ratio: 4 / 3; background: #1f1f1c; border-radius: 10px; overflow: hidden; }
+  .slides-stage img { position: absolute; inset: 0; width: 100%; height: 100%; max-height: none; object-fit: contain; border-radius: 0; opacity: 0; transition: opacity .9s ease; }
+  .slides-stage img.on { opacity: 1; }
+  .slides figcaption { display: flex; justify-content: space-between; align-items: center; gap: .6rem; margin-top: .45rem; font-size: .85rem; color: var(--muted); }
+  .slides-dots { display: flex; gap: 5px; flex: 0 0 auto; }
+  .slides-dots button { width: 9px; height: 9px; border-radius: 50%; border: 0; padding: 0; background: #c3cab3; cursor: pointer; }
+  .slides-dots button.on { background: var(--accent); }
+</style>
+<script>
+  document.querySelectorAll('.slides').forEach((f) => {
+    const imgs = [...f.querySelectorAll('.slides-stage img')];
+    const dots = [...f.querySelectorAll('.slides-dots button')];
+    const cap = f.querySelector('.slides-cap');
+    let i = 0, timer = null;
+    const show = (n) => {
+      i = (n + imgs.length) % imgs.length;
+      imgs.forEach((im, k) => im.classList.toggle('on', k === i));
+      dots.forEach((d, k) => d.classList.toggle('on', k === i));
+      cap.textContent = imgs[i].alt;
+      const nx = imgs[(i + 1) % imgs.length]; if (nx.loading === 'lazy') nx.loading = 'eager';
+    };
+    const start = () => { stop(); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) timer = setInterval(() => show(i + 1), 5000); };
+    const stop = () => { if (timer) clearInterval(timer); timer = null; };
+    dots.forEach((d, k) => d.addEventListener('click', () => { show(k); start(); }));
+    f.addEventListener('mouseenter', stop); f.addEventListener('mouseleave', start);
+    start();
+  });
+</script>

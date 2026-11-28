@@ -152,6 +152,24 @@ def write(path, text):
         f.write(text)
 
 
+VERCEL_MW = """// Přihlašovací brána pro Vercel (Routing Middleware). Vyrábí tools/export_web.py – ručně neupravovat.
+// Odpověď tu není, jen její otisk (SHA-256), který přihlašovací stránka uloží do cookie „rodokmen“.
+const HASH = '{{HASH}}';
+
+export const config = { matcher: ['/((?!prihlaseni\\.html$|_vercel/).*)'] };
+
+export default async function middleware(request) {
+  const m = (request.headers.get('cookie') || '').match(/(?:^|;\\s*)rodokmen=([0-9a-f]+)/);
+  if (m && m[1] === HASH) return;   // přihlášený: pokračovat na stránku
+  const login = await fetch(new URL('/prihlaseni.html', request.url));
+  return new Response(await login.text(), {
+    status: 401,
+    headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex, nofollow' },
+  });
+}
+"""
+
+
 def login_files(cfg):
     """Přihlašovací brána: otázka na webu, na serveru (nginx i Netlify) jen otisk odpovědi (SHA-256).
     Stejný otisk spočítá přihlašovací stránka a uloží ho do cookie – samotná odpověď se nikam neukládá."""
@@ -180,6 +198,11 @@ def login_files(cfg):
         nginx_map = "  default 1;"
         if os.path.exists(edge):
             os.remove(edge)
+    vercel_mw = os.path.join(WEB, "middleware.js")   # Vercel Routing Middleware (stejná brána jako Netlify)
+    if answer:
+        write(vercel_mw, VERCEL_MW.replace("{{HASH}}", digest))
+    elif os.path.exists(vercel_mw):
+        os.remove(vercel_mw)
     nginx = open(os.path.join(WEB, "nginx.sablona.conf"), encoding="utf-8").read()
     if not answer:   # otevřený web: default 0 v mapě přihlášení nahradí default 1 (dva default nginx odmítne)
         nginx = re.sub(r"(map \$cookie_rodokmen \$rodokmen_ok \{.*?)\n *default 0;", r"\1", nginx, count=1, flags=re.S)
