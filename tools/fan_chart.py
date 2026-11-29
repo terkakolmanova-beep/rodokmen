@@ -101,7 +101,7 @@ for _a, _c in sorted(SAME.items()):
 # aby byla uprostřed (k = 1). Rody v legendě pak určují její pradědečkové a prababičky.
 if "--root" in sys.argv:
     _r = int(sys.argv[sys.argv.index("--root") + 1])
-    _P, _H = {}, {}
+    _P, _H, _old = {}, {}, dict(P)
     for _k in sorted(P):
         _d = gen(_k) - gen(_r)
         if _d >= 0 and _k >> _d == _r:
@@ -110,8 +110,50 @@ if "--root" in sys.argv:
             if _k in HREFS:
                 _H[_n] = HREFS[_k]
     P, HREFS = _P, _H
-    LINES = {k: (P[k]["n"].split()[-1], "") for k in range(8, 16) if k in P}
+    # rody podle pradědečků a prababiček nové výchozí osoby; rod, který je i v hlavním rodokmenu, si nechá jméno i barvu
+    def _rod(name):
+        w = [t for t in re.findall(r"[^\W\d_]+", name) if t[0].isupper()]
+        sn = w[-1] if w else name
+        if sn.endswith("ová"): return sn[:-3] + "ovi"
+        if sn.endswith(("ý", "á")): return sn[:-1] + "í"
+        if sn.endswith("ov"): return sn + "i"
+        if sn.endswith(("a", "e")): return sn[:-1] + "ovi"
+        return sn + "ovi"
+    _known = {_rod(_old[k]["n"]): (LINES[k][0], BASE[k]) for k in range(8, 16) if k in _old and k in LINES}
+    _extra = ["#E87F7F", "#5FB3D9", "#C79A6B", "#9C8CE0", "#F2C14E", "#4FBF9F", "#E58FD0", "#8FA9C7", "#B7C95A", "#F29B5E", "#7FD1E0", "#C77DB5", "#A3A3A3", "#6E9E5E"]
+    # --colors soubor.json: barvy nových rodů sdílené mezi plakáty, aby měl stejný rod všude stejnou barvu
+    _cpath = sys.argv[sys.argv.index("--colors") + 1] if "--colors" in sys.argv else None
+    _cmap = json.load(open(_cpath, encoding="utf-8")) if _cpath and os.path.exists(_cpath) else {}
+    _pal = [c for c in _extra if c not in {c for _, c in _known.values()}]
+    LINES, _base, _here = {}, {}, set()
+    _keys = {k: _rod(P[k]["n"]) for k in range(8, 16) if k in P and P[k].get("st") != "unk"}
+    for k, key in _keys.items():
+        if key in _known:
+            LINES[k] = (_known[key][0], ""); _base[k] = _known[key][1]; _here.add(_known[key][1])
+    for k, key in _keys.items():
+        if key in _known:
+            continue
+        col = _cmap.get(key)
+        if not col or col in _here:
+            taken = set(_cmap.values())
+            def _dist(c1, c2):
+                a1 = [int(c1[i:i + 2], 16) for i in (1, 3, 5)]; a2 = [int(c2[i:i + 2], 16) for i in (1, 3, 5)]
+                return (2 * (a1[0] - a2[0]) ** 2 + 4 * (a1[1] - a2[1]) ** 2 + 3 * (a1[2] - a2[2]) ** 2) ** 0.5
+            cands = [c for c in _pal if c not in _here] or [c for c in _pal + list(BASE.values()) if c not in _here]
+            # co nejodlišnější od barev, které už na tomto plakátu jsou; nepoužité barvy mají přednost
+            col = max(cands, key=lambda c: (min((_dist(c, h) for h in _here), default=999) - (60 if c in taken else 0)))
+            _cmap[key] = col
+        LINES[k] = (key, ""); _base[k] = col; _here.add(col)
+    if _cpath:
+        json.dump(_cmap, open(_cpath, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    _free = [c for c in _pal if c not in _here]
+    for k in range(8, 16):
+        _base.setdefault(k, _free[0] if _free else "#CCCCCC")
+    BASE = _base
     VLASTNI = set(P)
+    if "--legend" in sys.argv:
+        json.dump([{"name": LINES[k][0], "color": BASE[k], "person": P[k]["n"]} for k in range(8, 16) if k in LINES],
+                  open(sys.argv[sys.argv.index("--legend") + 1], "w", encoding="utf-8"), ensure_ascii=False)
 
 
 def angles(k):

@@ -13,7 +13,7 @@ const fan = svgs[`../../../generated/${p.svg}`];
 const lineList = p.k === 1 ? Object.values(lines).sort((a, b) => a.k - b.k).map((l) => ({ name: l.name, color: l.color })) : p.rody;
 const nadpis = p.k === 1 ? config.nazev : `Předci: ${p.name}`;
 const sub = p.k === 1 ? `${stats.ancestors} předků jménem · ${stats.generations} generací · ${stats.records} zápisů z matrik`
-  : `${p.rodne ? `rozená ${p.rodne.split(' ').slice(-1)[0]} · ` : ''}${p.pocet} předků jménem · barvy podle pradědečků a prababiček`;
+  : `${p.rodne ? `rozená ${p.rodne.split(' ').slice(-1)[0]} · ` : ''}${p.pocet} předků jménem · barvy podle rodů`;
 const rok = new Date().getFullYear();
 ---
 <!doctype html>

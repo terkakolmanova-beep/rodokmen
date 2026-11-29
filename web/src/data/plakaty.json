@@ -13,36 +13,44 @@
   "svg": "fan-michal-kolman-1970.svg",
   "rody": [
    {
-    "name": "Jan Nepomuk Kolman",
-    "color": "#EFB45F"
+    "name": "Kolmanové",
+    "color": "#EFB45F",
+    "person": "Jan Nepomuk Kolman"
    },
    {
-    "name": "Marie Žabková",
-    "color": "#F09A78"
+    "name": "Žabkovi",
+    "color": "#4FBF9F",
+    "person": "Marie Žabková"
    },
    {
-    "name": "Evžen Swětkov",
-    "color": "#E58AA6"
+    "name": "Swětkovi",
+    "color": "#F09A78",
+    "person": "Evžen Swětkov"
    },
    {
-    "name": "Eva Sádová",
-    "color": "#B99AE0"
+    "name": "Sádovi",
+    "color": "#6E9E5E",
+    "person": "Eva Sádová"
    },
    {
-    "name": "Václav Jadrný",
-    "color": "#86B8E8"
+    "name": "Jadrní",
+    "color": "#E58AA6",
+    "person": "Václav Jadrný"
    },
    {
-    "name": "Josefa Kubíková",
-    "color": "#6FCBB9"
+    "name": "Kubíkovi",
+    "color": "#7FD1E0",
+    "person": "Josefa Kubíková"
    },
    {
-    "name": "Bohuslav Kukla",
-    "color": "#9CD17A"
+    "name": "Kuklovi",
+    "color": "#B99AE0",
+    "person": "Bohuslav Kukla"
    },
    {
-    "name": "Marie Pospíšilová",
-    "color": "#D3D46A"
+    "name": "Pospíšilovi",
+    "color": "#A3A3A3",
+    "person": "Marie Pospíšilová"
    }
   ],
   "pocet": 84
@@ -55,28 +63,34 @@
   "svg": "fan-alena-jilmova-1972.svg",
   "rody": [
    {
-    "name": "František Bendák",
-    "color": "#E58AA6"
+    "name": "Bendákovi",
+    "color": "#6FCBB9",
+    "person": "František Bendák"
    },
    {
-    "name": "Anna Tlapáková",
-    "color": "#B99AE0"
+    "name": "Tlapákovi",
+    "color": "#E58FD0",
+    "person": "Anna Tlapáková"
    },
    {
-    "name": "Štefan Šomega",
-    "color": "#86B8E8"
+    "name": "Šomegovi",
+    "color": "#9CD17A",
+    "person": "Štefan Šomega"
    },
    {
-    "name": "Magdaléna Švajčiaková",
-    "color": "#6FCBB9"
+    "name": "Švajčiakovi",
+    "color": "#E87F7F",
+    "person": "Magdaléna Švajčiaková"
    },
    {
-    "name": "Josef Machart",
-    "color": "#9CD17A"
+    "name": "Machartovi",
+    "color": "#D3D46A",
+    "person": "Josef Machart"
    },
    {
-    "name": "Ludmila Soukupová",
-    "color": "#D3D46A"
+    "name": "Soukupovi",
+    "color": "#9C8CE0",
+    "person": "Ludmila Soukupová"
    }
   ],
   "pocet": 70
@@ -89,36 +103,44 @@
   "svg": "fan-alena-machartova-1953.svg",
   "rody": [
    {
-    "name": "Andrej Šomega",
-    "color": "#EFB45F"
+    "name": "Šomegovi",
+    "color": "#9CD17A",
+    "person": "Andrej Šomega"
    },
    {
-    "name": "Anna Hančková",
-    "color": "#F09A78"
+    "name": "Hančkovi",
+    "color": "#C77DB5",
+    "person": "Anna Hančková"
    },
    {
-    "name": "Gustáv Švajčiak",
-    "color": "#E58AA6"
+    "name": "Švajčiakovi",
+    "color": "#E87F7F",
+    "person": "Gustáv Švajčiak"
    },
    {
-    "name": "Emília Szalvová",
-    "color": "#B99AE0"
+    "name": "Szalvovi",
+    "color": "#5FB3D9",
+    "person": "Emília Szalvová"
    },
    {
-    "name": "Jan Machart",
-    "color": "#86B8E8"
+    "name": "Machartovi",
+    "color": "#D3D46A",
+    "person": "Jan Machart"
    },
    {
-    "name": "Terezie Rosová",
-    "color": "#6FCBB9"
+    "name": "Rosovi",
+    "color": "#F29B5E",
+    "person": "Terezie Rosová"
    },
    {
-    "name": "Tomáš Soukup",
-    "color": "#9CD17A"
+    "name": "Soukupovi",
+    "color": "#9C8CE0",
+    "person": "Tomáš Soukup"
    },
    {
-    "name": "Kateřina Drahná",
-    "color": "#D3D46A"
+    "name": "Drahní",
+    "color": "#F2C14E",
+    "person": "Kateřina Drahná"
    }
   ],
   "pocet": 44
@@ -131,36 +153,44 @@
   "svg": "fan-ludmila-machartova-1934.svg",
   "rody": [
    {
-    "name": "Jan Machart",
-    "color": "#EFB45F"
+    "name": "Machartovi",
+    "color": "#D3D46A",
+    "person": "Jan Machart"
    },
    {
-    "name": "Anna Hampelová",
-    "color": "#F09A78"
+    "name": "Hampelovi",
+    "color": "#8FA9C7",
+    "person": "Anna Hampelová"
    },
    {
-    "name": "Václav Rosa",
-    "color": "#E58AA6"
+    "name": "Rosovi",
+    "color": "#F29B5E",
+    "person": "Václav Rosa"
    },
    {
-    "name": "Kateřina Nachlingrová",
-    "color": "#B99AE0"
+    "name": "Nachlingrovi",
+    "color": "#6E9E5E",
+    "person": "Kateřina Nachlingrová"
    },
    {
-    "name": "Jakub Soukup",
-    "color": "#86B8E8"
+    "name": "Soukupovi",
+    "color": "#9C8CE0",
+    "person": "Jakub Soukup"
    },
    {
-    "name": "Anna Alžběta Šmolová",
-    "color": "#6FCBB9"
+    "name": "Šmolovi",
+    "color": "#C79A6B",
+    "person": "Anna Alžběta Šmolová"
    },
    {
-    "name": "František Drahný",
-    "color": "#9CD17A"
+    "name": "Drahní",
+    "color": "#F2C14E",
+    "person": "František Drahný"
    },
    {
-    "name": "Rozálie Čechová",
-    "color": "#D3D46A"
+    "name": "Čechovi",
+    "color": "#4FBF9F",
+    "person": "Rozálie Čechová"
    }
   ],
   "pocet": 32
