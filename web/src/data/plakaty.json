@@ -1,0 +1,168 @@
+[
+ {
+  "k": 1,
+  "slug": "tereza-anna-kolmanova-2002",
+  "name": "Tereza Anna Kolmanová",
+  "svg": "fan.svg"
+ },
+ {
+  "k": 2,
+  "slug": "michal-kolman-1970",
+  "name": "Michal Kolman",
+  "rodne": "",
+  "svg": "fan-michal-kolman-1970.svg",
+  "rody": [
+   {
+    "name": "Jan Nepomuk Kolman",
+    "color": "#EFB45F"
+   },
+   {
+    "name": "Marie Žabková",
+    "color": "#F09A78"
+   },
+   {
+    "name": "Evžen Swětkov",
+    "color": "#E58AA6"
+   },
+   {
+    "name": "Eva Sádová",
+    "color": "#B99AE0"
+   },
+   {
+    "name": "Václav Jadrný",
+    "color": "#86B8E8"
+   },
+   {
+    "name": "Josefa Kubíková",
+    "color": "#6FCBB9"
+   },
+   {
+    "name": "Bohuslav Kukla",
+    "color": "#9CD17A"
+   },
+   {
+    "name": "Marie Pospíšilová",
+    "color": "#D3D46A"
+   }
+  ],
+  "pocet": 84
+ },
+ {
+  "k": 3,
+  "slug": "alena-jilmova-1972",
+  "name": "Alena Kolmanová",
+  "rodne": "Alena Jilmová",
+  "svg": "fan-alena-jilmova-1972.svg",
+  "rody": [
+   {
+    "name": "František Bendák",
+    "color": "#E58AA6"
+   },
+   {
+    "name": "Anna Tlapáková",
+    "color": "#B99AE0"
+   },
+   {
+    "name": "Štefan Šomega",
+    "color": "#86B8E8"
+   },
+   {
+    "name": "Magdaléna Švajčiaková",
+    "color": "#6FCBB9"
+   },
+   {
+    "name": "Josef Machart",
+    "color": "#9CD17A"
+   },
+   {
+    "name": "Ludmila Soukupová",
+    "color": "#D3D46A"
+   }
+  ],
+  "pocet": 70
+ },
+ {
+  "k": 7,
+  "slug": "alena-machartova-1953",
+  "name": "Alena Jilmová",
+  "rodne": "Alena Machartová",
+  "svg": "fan-alena-machartova-1953.svg",
+  "rody": [
+   {
+    "name": "Andrej Šomega",
+    "color": "#EFB45F"
+   },
+   {
+    "name": "Anna Hančková",
+    "color": "#F09A78"
+   },
+   {
+    "name": "Gustáv Švajčiak",
+    "color": "#E58AA6"
+   },
+   {
+    "name": "Emília Szalvová",
+    "color": "#B99AE0"
+   },
+   {
+    "name": "Jan Machart",
+    "color": "#86B8E8"
+   },
+   {
+    "name": "Terezie Rosová",
+    "color": "#6FCBB9"
+   },
+   {
+    "name": "Tomáš Soukup",
+    "color": "#9CD17A"
+   },
+   {
+    "name": "Kateřina Drahná",
+    "color": "#D3D46A"
+   }
+  ],
+  "pocet": 44
+ },
+ {
+  "k": 15,
+  "slug": "ludmila-machartova-1934",
+  "name": "Ludmila Volná",
+  "rodne": "Ludmila Machartová",
+  "svg": "fan-ludmila-machartova-1934.svg",
+  "rody": [
+   {
+    "name": "Jan Machart",
+    "color": "#EFB45F"
+   },
+   {
+    "name": "Anna Hampelová",
+    "color": "#F09A78"
+   },
+   {
+    "name": "Václav Rosa",
+    "color": "#E58AA6"
+   },
+   {
+    "name": "Kateřina Nachlingrová",
+    "color": "#B99AE0"
+   },
+   {
+    "name": "Jakub Soukup",
+    "color": "#86B8E8"
+   },
+   {
+    "name": "Anna Alžběta Šmolová",
+    "color": "#6FCBB9"
+   },
+   {
+    "name": "František Drahný",
+    "color": "#9CD17A"
+   },
+   {
+    "name": "Rozálie Čechová",
+    "color": "#D3D46A"
+   }
+  ],
+  "pocet": 32
+ }
+]

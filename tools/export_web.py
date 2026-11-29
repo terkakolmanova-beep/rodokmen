@@ -420,6 +420,23 @@ def main():
     json.dump({k: f"/osoba/{s}/" for k, s in slugs.items()}, open(hrefs, "w", encoding="utf-8", newline="\n"))
     subprocess.run([sys.executable, "-I", "-X", "utf8", os.path.join(TOOLS, "fan_chart.py"),
                     os.path.join(gen_dir, "fan.svg"), "--web", hrefs], check=True, capture_output=True)
+    # plakáty z pohledu dalších (žijících) členů rodiny: web.json „plakat_koreny“ = čísla k
+    plakaty = [{"k": 1, "slug": slugs[1], "name": P[1]["n"], "svg": "fan.svg"}]
+    for f in os.listdir(gen_dir):
+        if f.startswith("fan-") and f.endswith(".svg"):
+            os.remove(os.path.join(gen_dir, f))
+    for rk in cfg.get("plakat_koreny", []):
+        if rk not in P:
+            continue
+        name = f"fan-{slugs[rk]}.svg"
+        shown = cfg.get("plakat_jmena", {}).get(str(rk), P[rk]["n"])   # současné (vdané) jméno žijících
+        subprocess.run([sys.executable, "-I", "-X", "utf8", os.path.join(TOOLS, "fan_chart.py"),
+                        os.path.join(gen_dir, name), "--web", hrefs, "--root", str(rk), "--name", shown], check=True, capture_output=True)
+        lines8 = [{"name": P[rk << 3 | (k - 8)]["n"], "color": c} for k, c in zip(range(8, 16), ["#EFB45F", "#F09A78", "#E58AA6", "#B99AE0", "#86B8E8", "#6FCBB9", "#9CD17A", "#D3D46A"])
+                  if (rk << 3 | (k - 8)) in P]
+        plakaty.append({"k": rk, "slug": slugs[rk], "name": shown, "rodne": P[rk]["n"] if shown != P[rk]["n"] else "", "svg": name, "rody": lines8,
+                        "pocet": sum(1 for x in P if x > rk and x >> (x.bit_length() - rk.bit_length()) == rk)})
+    write(os.path.join(WEB, "src", "data", "plakaty.json"), json.dumps(plakaty, ensure_ascii=False, indent=1))
 
     gated = login_files(cfg)
 

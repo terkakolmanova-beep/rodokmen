@@ -41,5 +41,16 @@
  ],
  "citlive_schvaleno": [
   "nemanželský, legitimován sňatkem rodičů"
- ]
+ ],
+ "plakat_koreny": [
+  2,
+  3,
+  7,
+  15
+ ],
+ "plakat_jmena": {
+  "3": "Alena Kolmanová",
+  "7": "Alena Jilmová",
+  "15": "Ludmila Volná"
+ }
 }

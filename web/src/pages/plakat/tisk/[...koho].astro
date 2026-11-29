@@ -2,9 +2,18 @@
 // Samostatná tisková stránka plakátu (A2 na výšku); z ní se dělá public/plakat.pdf.
 import '@fontsource/alegreya/700.css';
 import '@fontsource/source-sans-3/400.css';
-import fan from '../../generated/fan.svg?raw';
-import { lines, stats, config } from '../../lib/data.js';
-const lineList = Object.values(lines).sort((a, b) => a.k - b.k);
+import plakaty from '../../../data/plakaty.json';
+import { lines, stats, config } from '../../../lib/data.js';
+const svgs = import.meta.glob('../../../generated/fan*.svg', { query: '?raw', import: 'default', eager: true });
+export function getStaticPaths() {
+  return plakaty.map((p, i) => ({ params: { koho: i === 0 ? undefined : p.slug }, props: { p } }));
+}
+const { p } = Astro.props;
+const fan = svgs[`../../../generated/${p.svg}`];
+const lineList = p.k === 1 ? Object.values(lines).sort((a, b) => a.k - b.k).map((l) => ({ name: l.name, color: l.color })) : p.rody;
+const nadpis = p.k === 1 ? config.nazev : `Předci: ${p.name}`;
+const sub = p.k === 1 ? `${stats.ancestors} předků jménem · ${stats.generations} generací · ${stats.records} zápisů z matrik`
+  : `${p.rodne ? `rozená ${p.rodne.split(' ').slice(-1)[0]} · ` : ''}${p.pocet} předků jménem · barvy podle pradědečků a prababiček`;
 const rok = new Date().getFullYear();
 ---
 <!doctype html>
@@ -12,12 +21,13 @@ const rok = new Date().getFullYear();
 <head>
   <meta charset="utf-8" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>Plakát · {config.nazev}</title>
+  <title>Plakát · {p.name}</title>
   <style is:global>
     @page { size: 420mm 594mm; margin: 0; }
     html, body { margin: 0; background: #fbfaf4; }
     .sheet { width: 420mm; height: 594mm; box-sizing: border-box; padding: 22mm 20mm 16mm; display: flex; flex-direction: column; align-items: center; font-family: 'Source Sans 3', sans-serif; color: #2f3a28; }
     h1 { font-family: 'Alegreya', serif; font-size: 34mm; line-height: 1; margin: 0; letter-spacing: .5mm; color: #3E5A33; }
+    h1.h-small { font-size: 26mm; }
     .sub { font-size: 7mm; margin: 4mm 0 6mm; color: #6e6153; }
     .fan { width: 372mm; height: auto; flex: 0 0 auto; }
     .fan svg { width: 100%; height: auto; display: block; }
@@ -31,8 +41,8 @@ const rok = new Date().getFullYear();
 </head>
 <body>
   <div class="sheet">
-    <h1>{config.nazev}</h1>
-    <p class="sub">{stats.ancestors} předků jménem · {stats.generations} generací · {stats.records} zápisů z matrik</p>
+    <h1 class={p.k === 1 ? '' : 'h-small'}>{nadpis}</h1>
+    <p class="sub">{sub}</p>
     <div class="fan" set:html={fan} />
     <div class="legend">{lineList.map((l) => <span><i style={`background:${l.color}`}></i>{l.name}</span>)}</div>
     <p class="foot">Sestaveno z digitalizovaných matrik a rodinných vzpomínek · stav k roku {rok}</p>

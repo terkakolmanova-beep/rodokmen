@@ -97,6 +97,23 @@ for _a, _c in sorted(SAME.items()):
                 HREFS.setdefault(_t, HREFS[_k])
 
 
+# --root N: vějíř z pohledu jiné osoby rodokmenu (číslo k podle výchozí osoby); její předci se přečíslují tak,
+# aby byla uprostřed (k = 1). Rody v legendě pak určují její pradědečkové a prababičky.
+if "--root" in sys.argv:
+    _r = int(sys.argv[sys.argv.index("--root") + 1])
+    _P, _H = {}, {}
+    for _k in sorted(P):
+        _d = gen(_k) - gen(_r)
+        if _d >= 0 and _k >> _d == _r:
+            _n = (1 << _d) | (_k - (_r << _d))
+            _P[_n] = P[_k]
+            if _k in HREFS:
+                _H[_n] = HREFS[_k]
+    P, HREFS = _P, _H
+    LINES = {k: (P[k]["n"].split()[-1], "") for k in range(8, 16) if k in P}
+    VLASTNI = set(P)
+
+
 def angles(k):
     g = gen(k); n = 2 ** g; i = k - n
     span = 360 / n
@@ -140,6 +157,8 @@ for k in slots:
     unknown = st == "unk"
     style = 'font-style="italic" fill="#8A8278"' if unknown else ('font-style="italic" fill="#2B2620"' if st in ("prob", "mh") else 'fill="#1F1A15"')
     if g == 0:
+        if "--name" in sys.argv:
+            name = sys.argv[sys.argv.index("--name") + 1]
         short = " ".join([name.split()[0], name.split()[-1]]) if len(name.split()) > 2 else name   # střed vějíře: jen jméno a příjmení, celé jméno je v popisku
         texts.append(f'<text x="{CX}" y="{CY - 8}" text-anchor="middle" font-size="44" font-weight="700" fill="#FFF8EE">{html.escape(short)}</text>')
         texts.append(f'<text x="{CX}" y="{CY + 46}" text-anchor="middle" font-size="34" fill="#F1E3CF">{html.escape(yrs)}</text>')
@@ -251,9 +270,11 @@ footer = (f'<text x="{W / 2}" y="{H - 50}" text-anchor="middle" font-size="36" f
 svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">'
        f'<rect width="{W}" height="{H}" fill="#FBF8F2"/><defs>{"".join(defs)}</defs>'
        f'{title}{"".join(paths)}{"".join(texts)}{"".join(legend)}{footer}</svg>')
+_R = RINGS[max(gen(k) for k in slots)][1] + 12   # u menšího rodokmenu (--root) ořízni prázdné vnější prstence
+VB = f"0 0 {W} {H}" if "--root" not in sys.argv else f"{CX - _R:.0f} {CY - _R:.0f} {2 * _R:.0f} {2 * _R:.0f}"
 if WEB:
     open(OUT, "w", encoding="utf-8", newline="\n").write(
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="{FONT}" class="fan">'
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{VB}" font-family="{FONT}" class="fan">'
         f'<defs>{"".join(defs)}</defs>{"".join(paths)}{"".join(texts)}<g class="fan-links">{"".join(links)}</g></svg>')
     print(OUT, len(links), "odkazů")
     sys.exit(0)

@@ -1,10 +1,33 @@
 ---
 import Base from '../../layouts/Base.astro';
+import plakaty from '../../data/plakaty.json';
+const items = plakaty.map((p, i) => ({ ...p, pdf: i === 0 ? '/plakat.pdf' : `/plakat-${p.slug}.pdf`, img: i === 0 ? '/plakat-nahled.jpg' : `/plakat-${p.slug}.jpg`, tisk: i === 0 ? '/plakat/tisk/' : `/plakat/tisk/${p.slug}/` }));
 ---
-<Base title="Plakát k tisku">
+<Base title="Plakát k tisku" wide>
   <h1>Rodokmen jako plakát</h1>
-  <p class="lead">Celý rodokmen jako velký vějíř se jmény a barvami rodů, připravený k tisku ve formátu A2 (42 × 59,4 cm). Hodí se jako dárek na zeď.</p>
-  <p><a class="btn" href="/plakat.pdf" download="rodokmen-plakat-A2.pdf">Stáhnout PDF (A2)</a> <a href="/plakat/tisk/" style="margin-left:1rem">Zobrazit náhled</a></p>
-  <p class="small muted">Tisk na A2 zvládne každá copy-centrum nebo fotolab. Doporučujeme matný papír 170 g a víc. PDF je vektorové, takže jde zvětšit i na A1 bez ztráty kvality.</p>
-  <a href="/plakat/tisk/"><img src="/plakat-nahled.jpg" alt="Náhled plakátu" style="max-width:420px;width:100%;border-radius:8px;box-shadow:0 2px 14px rgba(0,0,0,.18)" /></a>
+  <p class="lead">Rodokmen jako velký vějíř se jmény a barvami rodů, připravený k tisku ve formátu A2 (42 × 59,4 cm). Vyberte, kdo má být uprostřed.</p>
+  <div class="plakat-volba" role="tablist">
+    {items.map((p, i) => <button type="button" role="tab" class={i === 0 ? 'on' : ''} data-i={i}>{p.name}</button>)}
+  </div>
+  {items.map((p, i) => (
+    <section class="plakat" data-i={i} hidden={i !== 0}>
+      <p><a class="btn" href={p.pdf} download={`rodokmen-${p.slug}-A2.pdf`}>Stáhnout PDF: {p.name} (A2)</a> <a href={p.tisk} style="margin-left:1rem">Zobrazit náhled</a></p>
+      <a href={p.tisk}><img src={p.img} alt={`Náhled plakátu, uprostřed ${p.name}`} loading={i === 0 ? 'eager' : 'lazy'} /></a>
+    </section>
+  ))}
+  <p class="small muted">Tisk na A2 zvládne každé copy centrum nebo fotolab. Doporučujeme matný papír 170 g a víc. PDF je vektorové, takže jde zvětšit i na A1 bez ztráty kvality.</p>
 </Base>
+<style>
+  .plakat-volba { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+  .plakat-volba button { padding: .45rem .9rem; border-radius: 999px; border: 1px solid var(--line); background: #fff; cursor: pointer; font: inherit; }
+  .plakat-volba button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .plakat img { max-width: 420px; width: 100%; border-radius: 8px; box-shadow: 0 2px 14px rgba(0,0,0,.18); }
+</style>
+<script>
+  const btns = [...document.querySelectorAll<HTMLButtonElement>('.plakat-volba button')];
+  const secs = [...document.querySelectorAll<HTMLElement>('section.plakat')];
+  btns.forEach((b) => b.addEventListener('click', () => {
+    btns.forEach((x) => x.classList.toggle('on', x === b));
+    secs.forEach((s) => (s.hidden = s.dataset.i !== b.dataset.i));
+  }));
+</script>
