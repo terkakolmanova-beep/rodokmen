@@ -62,11 +62,26 @@ const payload = JSON.stringify({ places: site.places, lines, names, compact, zem
       el.addEventListener('touchmove', (e) => { if (e.touches.length === 1) showHint(); }, { passive: true });
       el.addEventListener('touchend', () => map.dragging.disable(), { passive: true });
     }
-    L.geoJSON(zeme, {
+    // Podklad: mapa s městy, řekami a silnicemi; slepá mapa zůstává jako volba (a jako záloha, když dlaždice nejdou načíst).
+    map.createPane('slepa').style.zIndex = '150';   // pod dlaždicemi (tilePane má 200)
+    const slepa = L.geoJSON(zeme, {
+      pane: 'slepa',
       style: (f) => ({ color: '#9aa58c', weight: 1, fillColor: f?.properties?.cz ? '#fbfbf6' : '#eceee4', fillOpacity: 1 }),
       interactive: false,
-    }).addTo(map);
-    map.attributionControl.addAttribution('Hranice: Natural Earth');
+      attribution: 'Hranice: Natural Earth',
+    });
+    const osm = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
+    const zakladni = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19, attribution: osm, className: 'fmap-osm',
+    });
+    const teren = L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', {
+      subdomains: 'abc', maxZoom: 17, attribution: `${osm} · &copy; <a href="https://opentopomap.org">OpenTopoMap</a>`,
+    });
+    slepa.addTo(map);
+    zakladni.addTo(map);
+    L.control.layers({ 'Mapa': zakladni, 'Terén': teren, 'Slepá mapa': slepa }, undefined, { position: 'topright' }).addTo(map);
+    // slepá mapa leží vždy pod dlaždicemi, aby byla vidět, i když se dlaždice nenačtou
+    map.on('baselayerchange', (e) => { if (e.layer !== slepa) slepa.addTo(map); });
     const groups: Record<string, L.LayerGroup> = {};
     const labels: L.Marker[] = [];
     const bounds: L.LatLngExpression[] = [];
@@ -160,6 +175,7 @@ const payload = JSON.stringify({ places: site.places, lines, names, compact, zem
 
 <style is:global>
   .fmap { width: 100%; border: 1px solid var(--line); border-radius: 12px; z-index: 0; background: #dfe7ea; }
+  .fmap .fmap-osm { filter: saturate(.6) brightness(1.03); }
   .fmap-label { font: 600 12px var(--sans); color: #2f4527; white-space: nowrap; text-shadow: 0 0 3px #fff, 0 0 3px #fff; transform: translate(10px, -8px); pointer-events: none; }
   .fmap-hint { position: absolute; inset: 0; z-index: 1001; display: grid; place-items: center; background: rgba(0, 0, 0, 0.45); color: #fff;
     font: 600 1.05rem system-ui, sans-serif; text-align: center; padding: 1rem; pointer-events: none; opacity: 0; transition: opacity 0.25s; }
