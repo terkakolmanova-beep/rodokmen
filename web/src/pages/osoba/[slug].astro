@@ -7,6 +7,7 @@ import MobileTree from '../../components/MobileTree.astro';
 import alba from '../../data/alba.json';
 import portrety from '../../data/portrety.json';
 import { people, families, lineByK, records, dateKey, href, statusClass } from '../../lib/data.js';
+import { dobaFor } from '../../lib/extra.js';
 
 export function getStaticPaths() {
   return Object.keys(people).map((slug) => ({ params: { slug } }));
@@ -18,6 +19,7 @@ const line = p.line ? lineByK[p.line] : null;
 const recs = [...new Set(p.records)].filter((r) => records[r]).sort((a, b) => dateKey(records[a].date) - dateKey(records[b].date));
 const path = [...p.path].reverse().filter(Boolean);
 const fem = p.sex === 'F';
+const doba = dobaFor(p);
 const labels = { '*': fem ? 'Narozena' : 'Narozen', '×': 'Sňatek', '†': fem ? 'Zemřela' : 'Zemřel', '≈': 'Asi' };
 const friendly = (f) => { const m = f.match(/^([*×†])\s*(.*)$/); if (m) return { label: labels[m[1]], text: m[2] }; const c = f.match(/^([^:]{2,22}):\s*(.+)$/); return c ? { label: c[1].charAt(0).toUpperCase() + c[1].slice(1), text: c[2] } : { label: '', text: f }; };
 ---
@@ -44,6 +46,14 @@ const friendly = (f) => { const m = f.match(/^([*×†])\s*(.*)$/); if (m) retur
   {p.note && (p.story
     ? <details class="odkud"><summary>Odkud to víme</summary><p>{p.note}</p></details>
     : <p class="note">{p.note}</p>)}
+
+  {doba && (doba.born || doba.items.length > 0) && (
+    <aside class="doba">
+      <h3>V jaké době {fem ? 'žila' : 'žil'}</h3>
+      {doba.born && <p>{doba.born}</p>}
+      {doba.items.length > 0 && <ul>{doba.items.map((t) => <li>{t}</li>)}</ul>}
+    </aside>
+  )}
 
   <h2>Rodina</h2>
   <div class="grid2">
@@ -97,5 +107,9 @@ const friendly = (f) => { const m = f.match(/^([*×†])\s*(.*)$/); if (m) retur
   .portret { float: right; width: 190px; margin: .4rem 0 1rem 1.4rem; }
   .portret img { width: 100%; height: auto; border-radius: 12px; display: block; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
   .portret figcaption { font-size: .8rem; color: var(--muted); margin-top: .35rem; line-height: 1.3; }
+  .doba { clear: both; background: #f6f3ea; border-left: 4px solid var(--accent); border-radius: 8px; padding: .7rem 1rem; margin: 1.2rem 0; }
+  .doba h3 { margin: 0 0 .4rem; font-size: 1rem; }
+  .doba p, .doba ul { margin: .2rem 0; font-size: .95rem; }
+  .doba ul { padding-left: 1.2rem; }
   @media (max-width: 600px) { .portret { width: 120px; margin-left: 1rem; } }
 </style>

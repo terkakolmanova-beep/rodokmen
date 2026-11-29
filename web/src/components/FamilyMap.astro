@@ -5,15 +5,26 @@ import 'leaflet/dist/leaflet.css';
 import site from '../data/site.json';
 import zeme from '../data/zeme.json';
 import { lineByK, people, href } from '../lib/data.js';
-const { height = '70vh', compact = false } = Astro.props;
+import { firstYear } from '../lib/extra.js';
+const { height = '70vh', compact = false, timeline = false } = Astro.props;
 const ROOT_COLOR = '#8a6d52';
 const lines = Object.fromEntries(Object.values(lineByK).map((l) => [l.k, { name: l.name, color: l.color, slug: l.slug }]));
 lines[0] = { name: 'rodiče a prarodiče', color: ROOT_COLOR, slug: null };
 const names = {};
 for (const pl of site.places) for (const l of pl.lines) for (const s of l.people) names[s] = [people[s].name, people[s].years, href.person(s)];
-const payload = JSON.stringify({ places: site.places, lines, names, compact, zeme });
+const fy = {};
+for (const s of Object.keys(names)) fy[s] = firstYear(people[s]);
+const payload = JSON.stringify({ places: site.places, lines, names, compact, zeme, fy, timeline });
 ---
 <div class="fmap" style={`height:${height}`} data-map={payload}></div>
+{timeline && (
+  <div class="fmap-time">
+    <button type="button" class="fmap-play">▶ Přehrát</button>
+    <input type="range" class="fmap-year" min="1700" max="2026" value="2026" step="1" aria-label="Rok" />
+    <output class="fmap-yearout">2026</output>
+    <span class="fmap-yearinfo small muted"></span>
+  </div>
+)}
 {!compact && (
   <div class="fmap-legend">
     {Object.entries(lines).filter(([k]) => k !== '0').map(([k, l]) => (
@@ -29,7 +40,8 @@ const payload = JSON.stringify({ places: site.places, lines, names, compact, zem
   const esc = (v: unknown) => String(v ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 
   for (const el of document.querySelectorAll<HTMLElement>('.fmap')) {
-    const { places, lines, names, compact, zeme } = JSON.parse(el.dataset.map!);
+    const { places, lines, names, compact, zeme, fy, timeline } = JSON.parse(el.dataset.map!);
+    const timed: { m: L.CircleMarker; y: number | null; g: string; name: string }[] = [];
     // Gesture handling: page scroll stays page scroll. Zoom with Ctrl/⌘ + wheel (or trackpad pinch),
     // on touch devices move the map with two fingers; otherwise show a short hint.
     const touch = window.matchMedia('(pointer: coarse)').matches;
@@ -87,6 +99,8 @@ const payload = JSON.stringify({ places: site.places, lines, names, compact, zem
         marker.bindTooltip(`${esc(pl.name)} · ${esc(line.name)}${count ? ` (${count})` : ''}`);
         if (i === 0) labels.push(L.marker([pl.lat, pl.lon], { icon: L.divIcon({ className: 'fmap-label', html: esc(pl.name), iconSize: [0, 0] }), interactive: false, keyboard: false }));
         (groups[ln.k] ??= L.layerGroup().addTo(map)).addLayer(marker);
+        const ys = ln.people.map((s: string) => fy[s]).filter((v: number | null) => v);
+        timed.push({ m: marker, y: ys.length ? Math.min(...ys) : null, g: String(ln.k), name: pl.name });
         if (pl.lon > 11.5 && pl.lon < 23) bounds.push(pos);   // výchozí výřez: Česko a Slovensko, vzdálená místa (Belgie) jsou dostupná posunem
       });
     }
@@ -102,6 +116,45 @@ const payload = JSON.stringify({ places: site.places, lines, names, compact, zem
         if (g) cb.checked ? g.addTo(map) : g.remove();
       })
     );
+    const bar = timeline ? el.parentElement?.querySelector<HTMLElement>('.fmap-time') : null;
+    if (bar) {
+      const range = bar.querySelector<HTMLInputElement>('.fmap-year')!;
+      const outY = bar.querySelector<HTMLOutputElement>('.fmap-yearout')!;
+      const info = bar.querySelector<HTMLElement>('.fmap-yearinfo')!;
+      const play = bar.querySelector<HTMLButtonElement>('.fmap-play')!;
+      const known = timed.filter((t) => t.y).map((t) => t.y as number);
+      const minY = Math.floor(Math.min(...known) / 10) * 10;
+      range.min = String(minY);
+      const apply = () => {
+        const Y = Number(range.value);
+        outY.textContent = String(Y);
+        let shown = 0; let newest: { y: number; name: string } | null = null;
+        for (const t of timed) {
+          const on = t.y === null || t.y <= Y;
+          const g = groups[t.g];
+          if (on && !g.hasLayer(t.m)) g.addLayer(t.m);
+          if (!on && g.hasLayer(t.m)) g.removeLayer(t.m);
+          if (on) shown++;
+          if (t.y && t.y <= Y && (!newest || t.y > newest.y)) newest = { y: t.y, name: t.name };
+          t.m.setStyle({ weight: t.y && Y - t.y < 8 && Y < 2026 ? 3 : 1, color: t.y && Y - t.y < 8 && Y < 2026 ? '#c0392b' : '#2f4527' });
+        }
+        info.textContent = newest ? `${shown} míst · naposledy přibylo: ${newest.name} (${newest.y})` : '';
+      };
+      range.addEventListener('input', apply);
+      let timer = 0;
+      const stop = () => { clearInterval(timer); timer = 0; play.textContent = '▶ Přehrát'; };
+      play.addEventListener('click', () => {
+        if (timer) return stop();
+        if (Number(range.value) >= 2026) range.value = range.min;
+        play.textContent = '❚❚ Zastavit';
+        timer = window.setInterval(() => {
+          range.value = String(Math.min(2026, Number(range.value) + 2));
+          apply();
+          if (Number(range.value) >= 2026) stop();
+        }, 120);
+      });
+      apply();
+    }
   }
 </script>
 
@@ -111,6 +164,10 @@ const payload = JSON.stringify({ places: site.places, lines, names, compact, zem
   .fmap-hint { position: absolute; inset: 0; z-index: 1001; display: grid; place-items: center; background: rgba(0, 0, 0, 0.45); color: #fff;
     font: 600 1.05rem system-ui, sans-serif; text-align: center; padding: 1rem; pointer-events: none; opacity: 0; transition: opacity 0.25s; }
   .fmap-hint.on { opacity: 1; }
+  .fmap-time { display: flex; align-items: center; gap: .7rem; flex-wrap: wrap; margin: .6rem 0; }
+  .fmap-year { flex: 1 1 240px; accent-color: var(--accent); }
+  .fmap-yearout { font: 700 1.4rem var(--serif, serif); min-width: 3.5rem; }
+  .fmap-play { padding: .4rem .8rem; border-radius: 8px; border: 1px solid var(--line); background: #fff; cursor: pointer; }
   .fmap-legend { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; margin: 0.6rem 0; font-size: 0.9rem; }
   .fmap-legend label { display: inline-flex; align-items: center; gap: 0.35rem; cursor: pointer; }
   .fmap-legend .dot { width: 0.8rem; height: 0.8rem; border-radius: 50%; border: 1px solid #2f4527; }

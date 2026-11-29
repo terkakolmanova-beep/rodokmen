@@ -6,6 +6,8 @@ import FamilyMap from '../components/FamilyMap.astro';
 import site from '../data/site.json';
 import slides from '../data/slideshow.json';
 import { frontmatter as pribeh } from '../generated/pribeh.md';
+import { calendarEvents } from '../lib/extra.js';
+const kal = JSON.stringify(calendarEvents());
 const lineList = Object.values(lines).sort((a, b) => a.k - b.k);
 const uvod = config.uvod ?? {};
 const cards = config.zajimavosti_na_uvodu ?? [];
@@ -53,6 +55,18 @@ const cards = config.zajimavosti_na_uvodu ?? [];
     <div><strong>{stats.records}</strong>zápisů z matrik</div>
   </div>
 
+  <section class="kal" data-kal={kal}>
+    <h2 class="kal-h">Tento den v naší rodině</h2>
+    <ul class="kal-list"></ul>
+  </section>
+
+  <div class="hratky">
+    <a class="card card-link" href="/pribuznost/"><h3>Jak jsme příbuzní?</h3><p class="small muted">Vyberte dva lidi z rodokmenu a uvidíte, co jste si.</p></a>
+    <a class="card card-link" href="/mapa/"><h3>Mapa v čase</h3><p class="small muted">Posuňte rok a sledujte, kde rodina žila od 18. století po dnešek.</p></a>
+    <a class="card card-link" href="/fotky/#k-popsani"><h3>Poznáte je?</h3><p class="small muted">146 fotek čeká na popis. U každé je tlačítko „Vím, kdo to je“.</p></a>
+    <a class="card card-link" href="/plakat/"><h3>Plakát k tisku</h3><p class="small muted">Rodokmen jako velký vějíř na zeď, PDF ve formátu A2.</p></a>
+  </div>
+
   {cards.length > 0 && (
     <>
       <h2>Zajímavé příběhy</h2>
@@ -93,6 +107,13 @@ const cards = config.zajimavosti_na_uvodu ?? [];
   <p><a class="btn" href="/strom/">Otevřít rodinný strom →</a> <a href="/vejir/" style="margin-left:1rem">Strom jako vějíř</a> <a href="/predci/" style="margin-left:1rem">Seznam předků po generacích</a></p>
 </Base>
 <style>
+  .kal { background: #f6f3ea; border-radius: 12px; padding: .8rem 1.1rem; margin: 1.4rem 0; }
+  .kal-h { margin: 0 0 .4rem; font-size: 1.15rem; }
+  .kal-list { margin: 0; padding-left: 1.1rem; }
+  .kal-list li { margin: .25rem 0; }
+  .kal-list .ago { color: var(--muted); font-size: .9rem; }
+  .hratky { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: .8rem; margin: 1.2rem 0; }
+  .hratky .card h3 { margin-top: 0; }
   .slides { margin: 0; }
   .slides-stage { position: relative; display: block; aspect-ratio: 4 / 3; background: #1f1f1c; border-radius: 10px; overflow: hidden; }
   .slides-stage img { position: absolute; inset: 0; width: 100%; height: 100%; max-height: none; object-fit: contain; border-radius: 0; opacity: 0; transition: opacity .9s ease; }
@@ -103,6 +124,35 @@ const cards = config.zajimavosti_na_uvodu ?? [];
   .slides-dots button.on { background: var(--accent); }
 </style>
 <script>
+  {
+    const sec = document.querySelector<HTMLElement>('.kal');
+    if (sec) {
+      type Ev = { t: string; d: number; m: number; y: number; slug: string; name: string; sex: string; rel: string; rest: string };
+      const evs: Ev[] = JSON.parse(sec.dataset.kal || '[]');
+      const now = new Date();
+      const esc = (v: unknown) => String(v ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+      const roku = (n: number) => (n === 1 ? 'rokem' : 'lety');
+      const verb = (e: Ev) => e.t === '*' ? (e.sex === 'F' ? 'se narodila' : 'se narodil') : e.t === '†' ? (e.sex === 'F' ? 'zemřela' : 'zemřel') : (e.sex === 'F' ? 'se vdala' : 'se oženil');
+      const line = (e: Ev, when: string) => {
+        const extra = e.t === '×' && e.rest ? ` (${esc(e.rest)})` : '';
+        const n = now.getFullYear() - e.y;
+        return `<li><strong>${when}:</strong> před ${n} ${roku(n)} (${e.y}) ${verb(e)} <a href="/osoba/${esc(e.slug)}/">${esc(e.name)}</a>${extra} <span class="ago">· ${esc(e.rel)}</span></li>`;
+      };
+      const dayOf = (d: number, m: number) => { const x = new Date(now.getFullYear(), m - 1, d); if (x < new Date(now.getFullYear(), now.getMonth(), now.getDate())) x.setFullYear(x.getFullYear() + 1); return x; };
+      const today = evs.filter((e) => e.d === now.getDate() && e.m === now.getMonth() + 1);
+      const list = sec.querySelector('.kal-list')!;
+      const h = sec.querySelector('.kal-h')!;
+      if (today.length) {
+        list.innerHTML = today.map((e) => line(e, 'Dnes')).join('');
+      } else {
+        const soon = evs.map((e) => ({ e, at: dayOf(e.d, e.m) })).sort((a, b) => +a.at - +b.at).slice(0, 3);
+        h.textContent = 'Brzy si připomeneme';
+        const fmt = (x: Date) => { const n = Math.round((+x - +new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5); return n === 1 ? 'Zítra' : `${x.getDate()}. ${x.getMonth() + 1}. (za ${n} ${n < 5 ? 'dny' : 'dní'})`; };
+        list.innerHTML = soon.map(({ e, at }) => line(e, fmt(at))).join('');
+      }
+      if (!evs.length) sec.remove();
+    }
+  }
   document.querySelectorAll('.slides').forEach((f) => {
     const imgs = [...f.querySelectorAll('.slides-stage img')];
     const dots = [...f.querySelectorAll('.slides-dots button')];

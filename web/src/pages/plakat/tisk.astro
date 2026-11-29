@@ -1,0 +1,41 @@
+---
+// Samostatná tisková stránka plakátu (A2 na výšku); z ní se dělá public/plakat.pdf.
+import '@fontsource/alegreya/700.css';
+import '@fontsource/source-sans-3/400.css';
+import fan from '../../generated/fan.svg?raw';
+import { lines, stats, config } from '../../lib/data.js';
+const lineList = Object.values(lines).sort((a, b) => a.k - b.k);
+const rok = new Date().getFullYear();
+---
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Plakát · {config.nazev}</title>
+  <style is:global>
+    @page { size: 420mm 594mm; margin: 0; }
+    html, body { margin: 0; background: #fbfaf4; }
+    .sheet { width: 420mm; height: 594mm; box-sizing: border-box; padding: 22mm 20mm 16mm; display: flex; flex-direction: column; align-items: center; font-family: 'Source Sans 3', sans-serif; color: #2f3a28; }
+    h1 { font-family: 'Alegreya', serif; font-size: 34mm; line-height: 1; margin: 0; letter-spacing: .5mm; color: #3E5A33; }
+    .sub { font-size: 7mm; margin: 4mm 0 6mm; color: #6e6153; }
+    .fan { width: 372mm; height: auto; flex: 0 0 auto; }
+    .fan svg { width: 100%; height: auto; display: block; }
+    .fan-links a path, .fan-links a circle { fill: transparent; }
+    .legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 3mm 9mm; margin-top: 5mm; font-size: 6mm; }
+    .legend span { display: inline-flex; align-items: center; gap: 2.5mm; }
+    .legend i { width: 6mm; height: 6mm; border-radius: 50%; display: inline-block; border: .3mm solid #2f4527; }
+    .foot { margin-top: auto; font-size: 4.5mm; color: #6e6153; text-align: center; }
+    @media screen { body { padding: 20px; } .sheet { box-shadow: 0 4px 30px rgba(0,0,0,.2); margin: 0 auto; } }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <h1>{config.nazev}</h1>
+    <p class="sub">{stats.ancestors} předků jménem · {stats.generations} generací · {stats.records} zápisů z matrik</p>
+    <div class="fan" set:html={fan} />
+    <div class="legend">{lineList.map((l) => <span><i style={`background:${l.color}`}></i>{l.name}</span>)}</div>
+    <p class="foot">Sestaveno z digitalizovaných matrik a rodinných vzpomínek · stav k roku {rok}</p>
+  </div>
+</body>
+</html>

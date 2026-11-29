@@ -1,0 +1,99 @@
+---
+import Base from '../layouts/Base.astro';
+import { people } from '../lib/data.js';
+// Všichni v rodokmenu mají číslo k (Ahnentafel): otec osoby k je 2k, matka 2k+1, výchozí osoba je 1.
+const list = Object.values(people)
+  .map((p) => ({ k: p.k, s: p.slug, n: p.name, y: p.years, x: p.sex }))
+  .sort((a, b) => a.k - b.k);
+const data = JSON.stringify(list);
+const zive = list.filter((p) => p.k <= 3);
+---
+<Base title="Jak jsme příbuzní?">
+  <h1>Jak jsme příbuzní?</h1>
+  <p class="lead">Vyberte dva lidi z rodokmenu a uvidíte, co jsou si navzájem.</p>
+  <div class="rel-form" data-people={data}>
+    <label>První osoba
+      <select id="rel-a">{list.map((p) => <option value={p.k} selected={p.k === 1}>{p.n}{p.y ? ` (${p.y})` : ''}</option>)}</select>
+    </label>
+    <button type="button" id="rel-swap" class="btn-ghost" aria-label="Prohodit">⇄</button>
+    <label>Druhá osoba
+      <select id="rel-b">{list.map((p) => <option value={p.k}>{p.n}{p.y ? ` (${p.y})` : ''}</option>)}</select>
+    </label>
+    <button type="button" id="rel-rand" class="btn-ghost">Náhodný předek</button>
+  </div>
+  <div class="rel-out" aria-live="polite"></div>
+  <p class="small muted">Rychlá volba první osoby: {zive.map((p, i) => <>{i > 0 && ' · '}<a href="#" data-pick={p.k}>{p.n}</a></>)}</p>
+</Base>
+
+<style>
+  .rel-form { display: flex; flex-wrap: wrap; gap: .8rem; align-items: end; margin: 1rem 0; }
+  .rel-form label { display: flex; flex-direction: column; gap: .25rem; font-size: .9rem; flex: 1 1 240px; }
+  .rel-form select { padding: .45rem; font-size: 1rem; border-radius: 8px; border: 1px solid var(--line); background: #fff; }
+  .btn-ghost { padding: .45rem .8rem; border-radius: 8px; border: 1px solid var(--line); background: #fff; cursor: pointer; font-size: 1rem; }
+  .rel-out { background: #f6f3ea; border-left: 4px solid var(--accent); border-radius: 8px; padding: 1rem 1.2rem; font-size: 1.1rem; line-height: 1.5; min-height: 3rem; }
+  .rel-out .chain { font-size: .9rem; color: var(--muted); margin-top: .6rem; }
+</style>
+
+<script>
+  type P = { k: number; s: string; n: string; y: string; x: string };
+  const box = document.querySelector<HTMLElement>('.rel-form')!;
+  const list: P[] = JSON.parse(box.dataset.people!);
+  const byK = new Map(list.map((p) => [p.k, p]));
+  const A = document.querySelector<HTMLSelectElement>('#rel-a')!;
+  const B = document.querySelector<HTMLSelectElement>('#rel-b')!;
+  const out = document.querySelector<HTMLElement>('.rel-out')!;
+  const esc = (v: unknown) => String(v ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+  const bits = (k: number) => Math.floor(Math.log2(k));
+  const link = (p: P) => `<a href="/osoba/${esc(p.s)}/">${esc(p.n)}</a>`;
+
+  // a je předek b? (a vznikne z b připsáním bitů)
+  const ancestorDist = (a: number, b: number) => { const d = bits(a) - bits(b); return d > 0 && a >> d === b ? d : 0; };
+  const up = (d: number, f: boolean) => d === 1 ? (f ? 'matka' : 'otec') : d === 2 ? (f ? 'babička' : 'dědeček') : 'pra'.repeat(d - 2) + (f ? 'babička' : 'dědeček');
+  const down = (d: number, f: boolean) => d === 1 ? (f ? 'dcera' : 'syn') : d === 2 ? (f ? 'vnučka' : 'vnuk') : 'pra'.repeat(d - 2) + (f ? 'vnučka' : 'vnuk');
+  const ins = (w: string) => w.replace(/otec$/, 'otcem').replace(/matka$/, 'matkou').replace(/babička$/, 'babičkou').replace(/dědeček$/, 'dědečkem')
+    .replace(/syn$/, 'synem').replace(/dcera$/, 'dcerou').replace(/vnuk$/, 'vnukem').replace(/vnučka$/, 'vnučkou');
+  const genWord = (d: number) => d === 1 ? 'rodiče' : d === 2 ? 'prarodiče' : 'pra'.repeat(d - 2) + 'rodiče';
+
+  // řetěz od potomka k předkovi
+  const chain = (from: number, to: number) => { const ks: number[] = []; for (let k = to; k >= from; k >>= 1) { ks.unshift(k); if (k === from) break; } return ks.filter((k) => byK.has(k)); };
+
+  function explain(a: number, b: number): string {
+    const pa = byK.get(a)!, pb = byK.get(b)!;
+    const fa = pa.x === 'F', fb = pb.x === 'F';
+    if (a === b) return `To je jedna a tatáž osoba: ${link(pa)}.`;
+    let d = ancestorDist(a, b);
+    if (d) {
+      const c = chain(b, a).reverse().map((k) => esc(byK.get(k)!.n)).join(' → ');
+      return `Pro osobu ${link(pb)} je ${link(pa)} <strong>${ins(up(d, fa))}</strong>${d >= 3 ? ` (${d}. generace předků)` : ''}.<div class="chain">Linie: ${c}</div>`;
+    }
+    d = ancestorDist(b, a);
+    if (d) {
+      const c = chain(a, b).reverse().map((k) => esc(byK.get(k)!.n)).join(' → ');
+      return `Pro osobu ${link(pb)} je ${link(pa)} <strong>${ins(down(d, fa))}</strong>.<div class="chain">Linie: ${c}</div>`;
+    }
+    // nejsou předek a potomek: najdeme nejbližšího společného potomka (společný začátek čísla)
+    let x = a, y = b;
+    while (bits(x) > bits(y)) x >>= 1;
+    while (bits(y) > bits(x)) y >>= 1;
+    while (x !== y) { x >>= 1; y >>= 1; }
+    const c = x, pc = byK.get(c);
+    const da = bits(a) - bits(c), db = bits(b) - bits(c);
+    if (da === 1 && db === 1) return `${link(pa)} a ${link(pb)} byli <strong>manželé</strong>${pc ? `, rodiče: ${link(pc)}` : ''}.`;
+    if ((a >> 1) === (b ^ 1) && da === db + 1) return `${link(pa)} byl${fa ? 'a' : ''} pro osobu ${link(pb)} <strong>${fa ? 'tchyní' : 'tchánem'}</strong>, ${fa ? 'matka' : 'otec'} ${fb ? 'jejího manžela' : 'jeho manželky'}.`;
+    if ((b >> 1) === (a ^ 1) && db === da + 1) return `${link(pa)} byl${fa ? 'a' : ''} pro osobu ${link(pb)} <strong>${fa ? 'snachou' : 'zetěm'}</strong>, ${fa ? 'manželka' : 'manžel'} ${fb ? 'její' : 'jeho'} ${fa ? 'syna' : 'dcery'}.`;
+    const kids = pc ? `společným potomkem je ${link(pc)}` : 'společného potomka zatím neznáme jménem';
+    const tail = da === db
+      ? `Oba patří mezi ${genWord(da)}${pc ? ` osoby ${esc(pc.n)}` : ''}: ${esc(pa.n)} z otcovy${(a >> (da - 1)) % 2 === 0 ? '' : ''} strany, ${esc(pb.n)} z matčiny.`.replace(/z otcovy strany, (.*) z matčiny/, (m0, n2) => (a >> (da - 1)) % 2 === 0 ? `z otcovy strany, ${n2} z matčiny` : `z matčiny strany, ${n2} z otcovy`)
+      : `${pc ? `Pro osobu ${esc(pc.n)} je` : 'Pro společného potomka je'} ${esc(pa.n)} ${ins(up(da, fa))} a ${esc(pb.n)} ${ins(up(db, fb))}.`;
+    return `${link(pa)} a ${link(pb)} nejsou pokrevní příbuzní. Spojilo je manželství jejich potomků, ${kids}.<div class="chain">${tail}</div>`;
+  }
+
+  const run = () => { out.innerHTML = explain(Number(A.value), Number(B.value)); history.replaceState(null, '', `#${A.value}-${B.value}`); };
+  A.addEventListener('change', run); B.addEventListener('change', run);
+  document.querySelector('#rel-swap')!.addEventListener('click', () => { [A.value, B.value] = [B.value, A.value]; run(); });
+  const rand = () => { const pool = list.filter((p) => p.k >= 8); B.value = String(pool[Math.floor(Math.random() * pool.length)].k); run(); };
+  document.querySelector('#rel-rand')!.addEventListener('click', rand);
+  document.querySelectorAll<HTMLAnchorElement>('[data-pick]').forEach((el) => el.addEventListener('click', (e) => { e.preventDefault(); A.value = el.dataset.pick!; run(); }));
+  const m = location.hash.match(/^#(\d+)-(\d+)$/);
+  if (m && byK.has(+m[1]) && byK.has(+m[2])) { A.value = m[1]; B.value = m[2]; run(); } else rand();
+</script>
