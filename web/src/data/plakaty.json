@@ -75,7 +75,7 @@
    {
     "name": "Šomegovi",
     "color": "#9CD17A",
-    "person": "Štefan Šomega"
+    "person": "Cyril Šomega"
    },
    {
     "name": "Švajčiakovi",
@@ -93,7 +93,7 @@
     "person": "Ludmila Soukupová"
    }
   ],
-  "pocet": 70
+  "pocet": 68
  },
  {
   "k": 7,
@@ -102,16 +102,6 @@
   "rodne": "Alena Machartová",
   "svg": "fan-alena-machartova-1953.svg",
   "rody": [
-   {
-    "name": "Šomegovi",
-    "color": "#9CD17A",
-    "person": "Andrej Šomega"
-   },
-   {
-    "name": "Hančkovi",
-    "color": "#C77DB5",
-    "person": "Anna Hančková"
-   },
    {
     "name": "Švajčiakovi",
     "color": "#E87F7F",
@@ -143,7 +133,7 @@
     "person": "Kateřina Drahná"
    }
   ],
-  "pocet": 44
+  "pocet": 42
  },
  {
   "k": 15,
