@@ -222,7 +222,7 @@ ISSUES = [
     ("Ze které vsi dnešního Orlického Podhůří pocházel Bohuslav Jadrný?", "Vyřešeno: z Kaliště čp. 1 (oddací zápis 1941)."),
     ("Kdo byl otcem babičky Aleny Machartové (* 1953)?", "Vyřešeno: Štěpán Šomega (podle rodiny)."),
     ("Kde a kdy se narodil Štěpán Šomega?", "Podle rodinného rodokmenu 16. 8. 1930 v Haine-Saint-Paul (Belgie); belgická matrika z roku 1930 zatím není veřejná."),
-    ("Kdo byl otec Štěpána Šomegy?", "Podle belgické cizinecké kartotéky Cyril Šomega, * 18. 1. 1897 Liptovská Osada (spis č. 1.565.712, objednat kopii u repro@arch.be). Rodina ho znala jako Štefana. Jeho rodiče zatím neznáme; hledat křest 1897 v matrice Liptovská Osada."),
+    ("Kdo byl otec Štěpána Šomegy?", "Podle belgické cizinecké kartotéky Cyril Šomega, * 18. 1. 1897 Liptovská Osada (spis č. 1.565.712, objednat kopii u repro@arch.be). Rodina ho znala jako Štefana. Jeho rodiče zatím neznáme; hledat křest 1897 v matrice Liptovská Osada. Kandidáti z indexu FamilySearch (páry s dětmi v Osadě do 1894): Andrej Š. × Anna Máliková, Štefan Š. × Mária Krbaťová, Štefan Š. × Anna Krbaťová, Tomáš Š. × Žofia Mráziková, Andrej Š. × Anna Hančková."),
     ("Komu patřila pracovní kniha z Breslau?", "Vyřešeno: Isabelle (Auroře-Izabele) Swětkové, jméno a datum narození jsou na stranách 1 a 3."),
 ]
 
