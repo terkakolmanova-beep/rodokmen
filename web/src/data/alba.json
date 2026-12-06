@@ -233,7 +233,7 @@
  {
   "slug": "rodina-dnes",
   "title": "Rodina dnes",
-  "lead": "Novější fotky z posledních let: oslavy, maturita, výlety a společné chvíle. U fotek zatím chybí jména, doplníme je.",
+  "lead": "Novější fotky z posledních let: oslavy, maturita, cesty, výlety a společné chvíle. U fotek zatím chybí jména, doplníme je.",
   "nums": [
    301,
    302,
@@ -250,7 +250,19 @@
    313,
    314,
    315,
-   316
+   316,
+   317,
+   318,
+   319,
+   320,
+   321,
+   322,
+   323,
+   324,
+   325,
+   326,
+   327,
+   328
   ],
   "caps": [
    "Oslava 18. narozenin na zahradě, duben 2020",
@@ -268,10 +280,22 @@
    "Večer na gauči",
    "Výlet do lesa",
    "Před zámkem",
-   "Podzim na lavičce"
+   "Podzim na lavičce",
+   "V zahradě Majorelle v Marrákeši, únor 2019",
+   "Selfie v zahradě Majorelle, Marrákeš",
+   "Kutná Hora, v pozadí chrám svaté Barbory a jezuitská kolej",
+   "Zimní výlet nad vodou",
+   "Zimní výlet ve velké skupině",
+   "Rodinná návštěva u stolu",
+   "Oslava na zahradě s dortem",
+   "Večeře v Chorvatsku",
+   "Procházka u zamrzlého rybníka pod zámkem Konopiště",
+   "Gratulace s dortem",
+   "Gratulace s kytičkou",
+   "Přípitek u stolu"
   ],
   "people": [],
-  "pages": 16,
+  "pages": 28,
   "chunk": 8,
   "thumbs": [
    [
@@ -337,9 +361,57 @@
    [
     1249,
     48
+   ],
+   [
+    1297,
+    132
+   ],
+   [
+    1429,
+    85
+   ],
+   [
+    1514,
+    85
+   ],
+   [
+    1600,
+    98
+   ],
+   [
+    1698,
+    102
+   ],
+   [
+    1800,
+    85
+   ],
+   [
+    1886,
+    114
+   ],
+   [
+    2000,
+    114
+   ],
+   [
+    2114,
+    85
+   ],
+   [
+    2199,
+    85
+   ],
+   [
+    2285,
+    85
+   ],
+   [
+    2370,
+    85
    ]
   ],
-  "sprite_w": 1297
+  "sprite_w": 2456
  },
  {
   "slug": "bendakovi",
