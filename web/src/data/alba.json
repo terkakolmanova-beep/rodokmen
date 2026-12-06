@@ -231,6 +231,117 @@
   "sprite_w": 2409
  },
  {
+  "slug": "rodina-dnes",
+  "title": "Rodina dnes",
+  "lead": "Novější fotky z posledních let: oslavy, maturita, výlety a společné chvíle. U fotek zatím chybí jména, doplníme je.",
+  "nums": [
+   301,
+   302,
+   303,
+   304,
+   305,
+   306,
+   307,
+   308,
+   309,
+   310,
+   311,
+   312,
+   313,
+   314,
+   315,
+   316
+  ],
+  "caps": [
+   "Oslava 18. narozenin na zahradě, duben 2020",
+   "Srpen 2020",
+   "Maturita, červen 2021",
+   "Oslava pod rozkvetlou magnolií",
+   "Oslava pod rozkvetlou magnolií",
+   "Na zámecké terase",
+   "U moře",
+   "V horské soutěsce",
+   "Při západu slunce u zříceniny hradu",
+   "Zimní procházka se psem",
+   "Společné selfie doma",
+   "Ve vánoční světelné kouli",
+   "Večer na gauči",
+   "Výlet do lesa",
+   "Před zámkem",
+   "Podzim na lavičce"
+  ],
+  "people": [],
+  "pages": 16,
+  "chunk": 8,
+  "thumbs": [
+   [
+    0,
+    132
+   ],
+   [
+    132,
+    48
+   ],
+   [
+    180,
+    81
+   ],
+   [
+    261,
+    97
+   ],
+   [
+    358,
+    73
+   ],
+   [
+    431,
+    48
+   ],
+   [
+    479,
+    85
+   ],
+   [
+    565,
+    85
+   ],
+   [
+    650,
+    85
+   ],
+   [
+    736,
+    85
+   ],
+   [
+    821,
+    85
+   ],
+   [
+    907,
+    85
+   ],
+   [
+    992,
+    85
+   ],
+   [
+    1078,
+    85
+   ],
+   [
+    1163,
+    85
+   ],
+   [
+    1249,
+    48
+   ]
+  ],
+  "sprite_w": 1297
+ },
+ {
   "slug": "bendakovi",
   "title": "Bendákovi",
   "lead": "Fotky z rodiny prababičky Anny, rozené Bendákové. U většiny zatím nevíme, kdo přesně na nich je.",
