@@ -2,7 +2,9 @@
 
 <!-- Každá zajímavost: tučný nadpis a pár vět. Odkazy na osoby: [Jan Novák](/osoba/jan-novak-1850/) – adresa je v web/src/data/site.json. -->
 
-- **Námořník z Boky Kotorské.** [Jan Kolman](/osoba/jan-nepomuk-kolman-1889/) má na parte napsáno „kotorský námořník z r. 1918“ a pod tím verše o Jadranu. V únoru 1918 se v Boce Kotorské vzbouřily posádky asi čtyřiceti lodí rakousko-uherského loďstva a jedním z vůdců byl Čech František Raš. Jestli byl Jan mezi vzbouřenci, zatím nevíme. Rodina si ale schovala i novinový článek o Boce Kotorské z roku 2000.
+- **Námořník z Boky Kotorské.** [Jan Kolman](/osoba/jan-nepomuk-kolman-1889/) má na parte napsáno „kotorský námořník z r. 1918“ a pod tím verše o Jadranu. V únoru 1918 se v Boce Kotorské vzbouřily posádky asi čtyřiceti lodí rakousko-uherského loďstva a jedním z vůdců byl Čech František Raš. Mezi jeho papíry se zachoval strojopis psaný v první osobě o internovaných vzbouřencích, které 20. října 1918 odvezla loď Mátyás Király z Kotoru do Puly. Jestli ho psal Jan sám a byl mezi nimi, zatím s jistotou nevíme.
+
+- **Torpédový instruktor, který mluvil čtyřmi jazyky.** V roce 1913 se Jan Kolman ucházel o místo zámečníka v železničních dílnách v Nymburce. V německy psané žádosti uvedl, že u námořnictva vychodil kurz torpédového instruktora a mluví i píše česky, německy, italsky a chorvatsky. Dílny mu za týden odepsaly, že uchazečů je moc. Za války pak sloužil na křižníku Helgoland.
 
 - **Babička z Ruska.** [Isabella Swětková](/osoba/isabella-swetkova-1925/) se ve skutečnosti jmenovala Aurora-Izabela a narodila se 25. října 1925 ve Stalingradu. Prozradila to její německá pracovní kniha s fotografií: od sedmnácti let byla nuceně nasazená jako služka, v roce 1944 služkou a dělnicí ve Vratislavi a od června 1945 laborantkou v Synthesii v Semtíně. V listopadu 1945 se jí a Miroslavu Kolmanovi narodil syn Miroslav.
 

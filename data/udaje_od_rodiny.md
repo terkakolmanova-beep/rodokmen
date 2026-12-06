@@ -117,3 +117,9 @@ Oba křestní listy vydány v lednu 1921, nejspíš kvůli sňatku Jana a Marie 
 ## 13. 11. 2026 – rodokmen Šomegových od příbuzné ze Slovenska (ručně psaný list)
 - Stará mama Magdaléna Šomegová rod. Svajčiaková, * 24. 1. 1891, † 16. 11. 1974. Byla vdova s dcerou Emílií; první muž Štefan Kollárik padl ve válce 1915 v Polsku. Vdala se za Šomegu a měla s ním 4 děti.
 - Děti: Emília Pavčiaková rod. Kollárikova * 3. 10. 1914, † 2. 12. 1989; Cyril Šomega * 4. 4. 1921; Mária Veselovská rod. Šomegová * 11. 6. 1923, † 5. 3. 1988; **Emil Štefan Šomega * 16. 8. 1930 Haine-Saint-Paul, Belgie, † 2. 1. 1982**; Magdaléna Marošová r. Šomegová * 14. 4. 1932, † 29. 9. 2009.
+
+## 6. 12. 2026 – dokumenty Jana Kolmana (fotografie od Terezy)
+- Žádost Johanna Kolmana, strojního zámečníka v Živanicích, do c. k. dílen v Nymburce 9. 7. 1913 a zamítavá odpověď 16. 7. 1913 (* 26. 7. 1889 Živanice, okr. Přelouč; vyučený zámečník; kurz torpédového instruktora u námořnictva; čeština, němčina, italština, chorvatština; přes 4 roky u námořnictva).
+- Rukopis „Vzpomínka na Split z r. 1915“: celou válku na křižníku Helgoland; 1915 Šibenik, nemocniční loď Kathariena, cesta přes Split a Rijeku do Puly.
+- Strojopisy: o internovaných kotorských námořnících (20. 10. 1918, lodě Katerina Gerolimich a Mátyás Király, Pula, Val di Figo) a projev o rakouském válečném loďstvu; ručně psaný projev ke kamarádům námořníkům; strojopis chorvatských a italských písní.
+- Dekrety a diplom 1948: br. rotmistr Jan Kolman, čs. dobrovolec 1918–1919 (IV. pluk Stráže svobody Plzeň: čestná stříbrná č. 639 a bronzová č. 2020, 24. 10. 1948; pluk Svobody III Brno: pamětní medaile A-2462, 28. 10. 1948).

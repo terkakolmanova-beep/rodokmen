@@ -9,7 +9,7 @@ Nejstarší Kolman, o kterém víme, byl [Václav Kollmann](/osoba/vaclav-kollma
 
 Statek převzal Matějův syn, také [Matěj](/osoba/matej-kolman-1849/), narozený v roce 1849. Když se v roce 1872 ženil s [Kateřinou Freiberkovou](/osoba/katerina-freiberkova-1846/), bylo mu 23 let a podle tehdejších zákonů byl ještě nezletilý. Otec mu proto k svatbě musel dát písemné svolení. V roce 1889 se jim narodil syn [Jan Nepomuk](/osoba/jan-nepomuk-kolman-1889/).
 
-Jan zažil konec monarchie jako námořník v Boce Kotorské na Jadranu, kde se v únoru 1918 vzbouřily posádky lodí. Na jeho parte pak rodina napsala „kotorský námořník z r. 1918“. Po válce se usadil v Rosicích nad Labem, pracoval jako dozorce v cukrovaru a v roce 1920 si vzal [Marii Žabkovou](/osoba/marie-zabkova-1896/). Kolmanovi tím odešli ze vsi do průmyslového okolí Pardubic.
+Jan se vyučil strojním zámečníkem a už před válkou sloužil přes čtyři roky u válečného námořnictva, kde se naučil italsky a chorvatsky. Válku prožil v kotelně rychlého křižníku Helgoland a konec monarchie zažil v Boce Kotorské na Jadranu, kde se v únoru 1918 vzbouřily posádky lodí. Na Jadran pak vzpomínal celý život a psal o něm vzpomínky. Na jeho parte pak rodina napsala „kotorský námořník z r. 1918“. Po válce se usadil v Rosicích nad Labem, pracoval jako dozorce v cukrovaru a v roce 1920 si vzal [Marii Žabkovou](/osoba/marie-zabkova-1896/). Kolmanovi tím odešli ze vsi do průmyslového okolí Pardubic.
 
 ## Žabkovi, hrnčíři a jirchaři z Nechanic
 
