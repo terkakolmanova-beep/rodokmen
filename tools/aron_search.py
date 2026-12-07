@@ -57,4 +57,4 @@ if __name__ == "__main__":
     print("count", cnt)
     for i in sorted(items, key=lambda i: (place(i.get("description")), i["name"])):
         n = i["name"].split(": ", 1)[-1]
-        print(i["id"], "|", n.replace("Sbírka matrik Východočeského kraje, ", ""), "|", (i.get("description") or "")[:220])
+        print(i["id"], "|", n.replace("Sbírka matrik Východočeského kraje, ", ""), "|", (i.get("description") or "")[:int(__import__("os").environ.get("DL","220"))])
