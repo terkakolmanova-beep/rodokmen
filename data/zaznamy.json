@@ -726,7 +726,7 @@
   "druh": "N",
   "datum": "27. 9. 1849",
   "nazev": "Křest Barbory Doležalové, sestry Jana Doležala",
-  "shrnuti": "N Lhota pod Strání 1838–1873 (sign. 116-9), fol. 25, německy: Barbara, * a pokřtěna 27. 9. 1849, Lhota pod Strání čp. 19. Otec Franz Doležal, katolík, manželský syn † Wenzel Doležal (z Třebše, viz křest 1843) N.C. 6 a jeho manželky Barbary roz. Wenzel Šulek (?) z Plotiště (?) N.C. 2. Matka Dorothea, manž. dcera † Johann Piroutek, sedláka (?) z Lhotta Podstraní N.C. 19, a jeho manželky Marie roz. Mathias Dvorský z Lhotta Podstraní N.C. 18. Křtil J. Militký. Rodiče shodní s rodiči Jana Doležala v zápisu z 1869, Barbora je tedy jeho sestra.",
+  "shrnuti": "N Lhota pod Strání 1838–1873 (sign. 116-9), fol. 25, německy: Barbara, * a pokřtěna 27. 9. 1849, Lhota pod Strání čp. 19. Otec Franz Doležal, katolík, manželský syn † Wenzel Doležal (z Třebše, viz křest 1843) N.C. 6 a jeho manželky Barbary roz. Wenzel Sauček z Plotiště (?) N.C. 2. Matka Dorothea, manž. dcera † Johann Piroutek, sedláka (?) z Lhotta Podstraní N.C. 19, a jeho manželky Marie roz. Mathias Dvorský z Lhotta Podstraní N.C. 18. Křtil J. Militký. Rodiče shodní s rodiči Jana Doležala v zápisu z 1869, Barbora je tedy jeho sestra.",
   "odkaz": ""
  },
  {
@@ -736,7 +736,27 @@
   "druh": "N",
   "datum": "26. 2. 1843",
   "nazev": "Křest Jana Doležala v Třebši (synovec Františka)",
-  "shrnuti": "N Třebeš 1838–1873 (sign. 116-11), fol. 20: Johann, * a pokřtěn 26. 2. 1843, Třebeš čp. 6. Otec Johann Doležal, katolík, manž. syn † Wenzel Doležal z Třebše N.C. 6, panství královéhradecké, a jeho manželky Barbary roz. Wenzel Šulek (?) z obce Plotiště N.C. ?. Matka Anna, dcera Nikolause Fiedler (?) z Hradce (?) N.C. 7, bytem v Malšovicích N.C. 16, a Marie roz. Georg Kaček (?). Otec dítěte je bratr Františka Doležala (ze Lhoty pod Strání); zápis určuje rodovou usedlost Doležalů: Třebeš čp. 6. V téže knize fol. 18 (1842) křest Barbory, dcery Matěje Ninky (?) a Barbory roz. Piroutkové z Lhoty pod Strání čp. 19 (sestra Doroty).",
+  "shrnuti": "N Třebeš 1838–1873 (sign. 116-11), fol. 20: Johann, * a pokřtěn 26. 2. 1843, Třebeš čp. 6. Otec Johann Doležal, katolík, manž. syn † Wenzel Doležal z Třebše N.C. 6, panství královéhradecké, a jeho manželky Barbary roz. Wenzel Sauček z obce Plotiště N.C. ?. Matka Anna, dcera Nikolause Fiedler (?) z Hradce (?) N.C. 7, bytem v Malšovicích N.C. 16, a Marie roz. Georg Kaček (?). Otec dítěte je bratr Františka Doležala (ze Lhoty pod Strání); zápis určuje rodovou usedlost Doležalů: Třebeš čp. 6. V téže knize fol. 18 (1842) křest Barbory, dcery Matěje Ninky (?) a Barbory roz. Piroutkové z Lhoty pod Strání čp. 19 (sestra Doroty).",
+  "odkaz": ""
+ },
+ {
+  "klic": "trebes_snatek_frantisek_dolezal_dorota_piroutkova_1841",
+  "svazek": "116-13",
+  "snimek": 282,
+  "druh": "O",
+  "datum": "8. 6. 1841",
+  "nazev": "Sňatek Františka Doležala a Doroty Piroutkové",
+  "shrnuti": "O 1784–1850 (sign. 116-13), oddíl Třebeš, fol. 284 (index O sign. 116-8563): 8. 6. 1841, Třebeš čp. 6. Ženich Franz Doležal, obuvnický tovaryš, 25 let, svobodný, manž. syn † Wenzel Doležal, sedláka (?) z Třebše, panství královéhradecké, a jeho manželky Barbary roz. Wenzel Saucžek, chalupníka z obce Plotiště N. 2. Nevěsta Dorothea, 32 let, svobodná, manž. dcera † Johann Piroutek, sedláka z Lhotta Podstraní N.C. 19, a jeho manželky Marie roz. Mathias Dworský, hospodáře v Lhotta Podstraní N.C. 18. Svědek Matěj Ninka (?), soused z Třebše č. 9.",
+  "odkaz": ""
+ },
+ {
+  "klic": "lhota_snatek_jan_dolezal_anna_josefova_1868",
+  "svazek": "116-15",
+  "snimek": 122,
+  "druh": "O",
+  "datum": "31. 8. 1868",
+  "nazev": "Sňatek Jana Doležala a Anny Josefové",
+  "shrnuti": "O 1846–1872 (sign. 116-15), Nový Hradec Králové, fol. 118: 31. 8. 1868, čp. 81. Ženich Jan Doležal, domkář ze Lhoty Podstrání č. 10, 26 let, svobodný, m. syn Františka Doležala, mistra obuvnického ze Třebše č. 6, a manželky jeho Doroty, rodem † Jana Piroutka, rolníka ze Lhoty Podstrání č. 19. Nevěsta Anna Josefová, 21 let, m. dcera † Aloisa Josefa, souseda na Nov. Hradci č. 81, a manželky jeho Marie, rodem † Josefa Bortlíka, chalupníka ze Slatiny č. 7, okres královéhradecký. Ohlášky v kostele novohradeckém, oddal Václav Janura, farář. Svědci František Dvorský (?), kameník ve Lhotě č. 5, a František Doležal, chalupník ve Lhotě č. 9.",
   "odkaz": ""
  }
 ]
