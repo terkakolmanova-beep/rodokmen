@@ -250,5 +250,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "kladno_snatek_ludvik_jilma_bozena_janouskova_1919": {
+  "boxes": [
+   [
+    0.0,
+    0.12,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
