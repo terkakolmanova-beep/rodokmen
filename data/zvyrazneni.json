@@ -202,5 +202,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "babice_snatek_vaclav_zak_katerina_kucerova_1867": {
+  "boxes": [
+   [
+    0.0,
+    0.04,
+    1.0,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "osice_krest_vaclav_zak_1837": {
+  "boxes": [
+   [
+    0.0,
+    0.02,
+    1.0,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
