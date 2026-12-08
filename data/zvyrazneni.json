@@ -430,5 +430,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "pardubice_krest_marie_knizkova_1866": {
+  "boxes": [
+   [
+    0.03,
+    0.795,
+    0.98,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
