@@ -262,5 +262,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "kladno_krest_ludvik_jilma_1896": {
+  "boxes": [
+   [
+    0.0,
+    0.1,
+    1.0,
+    0.85
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "kladno_krest_bozena_janouskova_1901": {
+  "boxes": [
+   [
+    0.0,
+    0.1,
+    1.0,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
