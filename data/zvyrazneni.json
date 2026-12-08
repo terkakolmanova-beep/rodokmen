@@ -406,5 +406,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "kladno_snatek_vaclav_janousek_anna_feresova_1896": {
+  "boxes": [
+   [
+    0.0,
+    0.05,
+    1.0,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
