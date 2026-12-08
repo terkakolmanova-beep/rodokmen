@@ -466,5 +466,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "bojanov_krest_alzbeta_petrzilkova_1805": {
+  "boxes": [
+   [
+    0.0,
+    0.42,
+    1.0,
+    0.75
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
