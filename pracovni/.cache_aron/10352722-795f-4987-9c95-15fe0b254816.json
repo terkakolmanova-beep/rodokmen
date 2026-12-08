@@ -1,0 +1,400 @@
+{
+  "id" : "10352722-795f-4987-9c95-15fe0b254816",
+  "name" : "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, sign.: 10158 (poř.č. 3158), 1834-1949",
+  "description" : "římskokatolický index ODDANÝCH, farnost (Čeradice, Dolní Roveň, Horní Roveň, Litětiny, Platěnice)",
+  "permalink" : null,
+  "order" : 4951,
+  "published" : false,
+  "depth" : 5,
+  "pos" : 39,
+  "childCnt" : 0,
+  "parent" : {
+    "id" : "a27305b4-1bcc-48c7-b891-e8585f02bd36",
+    "name" : "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, poř. č.: 3119",
+    "description" : "Horní Roveň",
+    "permalink" : null,
+    "order" : 347,
+    "published" : false,
+    "depth" : 4,
+    "pos" : 25,
+    "childCnt" : 40,
+    "parent" : {
+      "id" : "35af95e3-3ac9-494a-9710-74641458baba",
+      "name" : "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, poř. č.: 2322",
+      "description" : "fary H",
+      "permalink" : null,
+      "order" : 14,
+      "published" : false,
+      "depth" : 3,
+      "pos" : 7,
+      "childCnt" : 40,
+      "parent" : {
+        "id" : "58e3736f-c1cc-4a3c-90a9-4005c1bb4ba1",
+        "name" : "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, poř. č.: 2",
+        "description" : "Římskokatolická církev",
+        "permalink" : null,
+        "order" : 2,
+        "published" : false,
+        "depth" : 2,
+        "pos" : 1,
+        "childCnt" : 24,
+        "parent" : {
+          "id" : "1875fe9a-f56e-4735-866e-12f442ac8eb9",
+          "name" : "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje",
+          "description" : null,
+          "permalink" : null,
+          "order" : 1,
+          "published" : false,
+          "depth" : 1,
+          "pos" : 1,
+          "childCnt" : 6,
+          "parent" : null,
+          "parts" : [ {
+            "id" : "aaf68459-b2c1-4c00-919f-41d2be337a0b",
+            "value" : null,
+            "type" : "PT~ARCH~DESC",
+            "childParts" : [ ],
+            "items" : [ {
+              "id" : "9a467b98-feca-4c12-aee7-6c5f0cf5bece",
+              "value" : "{\"from\":\"1587-01-01T00:00:00\",\"valueFromEstimated\":false,\"to\":\"1992-12-31T23:59:59\",\"valueToEstimated\":false,\"format\":\"Y-Y\"}",
+              "visible" : false,
+              "href" : null,
+              "type" : "UNIT~DATE"
+            } ]
+          }, {
+            "id" : "3d0e8e90-8de6-4159-a74e-1986372a0003",
+            "value" : null,
+            "type" : "PT~ARCH~DESC~FUND",
+            "childParts" : [ ],
+            "items" : [ {
+              "id" : "24b7ba1d-8256-41a3-85b6-5a047f4a3356",
+              "value" : "802115df-62e2-4034-8ccb-0e4c1486c2fa",
+              "visible" : true,
+              "href" : null,
+              "type" : "FUND~REF"
+            }, {
+              "id" : "8e6a8bbb-43e6-4a49-a0a2-8ccfd0078776",
+              "value" : "e7e8b114-66f5-43df-9858-3289ae83bf9f",
+              "visible" : true,
+              "href" : null,
+              "type" : "FUND~INST~REF"
+            } ]
+          } ],
+          "attachments" : [ ],
+          "digitalObjects" : [ ],
+          "type" : "ARCH_DESC"
+        },
+        "parts" : [ {
+          "id" : "fa394c49-131f-4586-ad8c-86a28684d587",
+          "value" : null,
+          "type" : "PT~ARCH~DESC",
+          "childParts" : [ ],
+          "items" : [ {
+            "id" : "5871d4cd-2cb0-4911-adf2-6b7647e2965a",
+            "value" : "{\"from\":\"1587-01-01T00:00:00\",\"valueFromEstimated\":false,\"to\":\"1992-12-31T23:59:59\",\"valueToEstimated\":false,\"format\":\"Y-Y\"}",
+            "visible" : false,
+            "href" : null,
+            "type" : "UNIT~DATE"
+          } ]
+        }, {
+          "id" : "7de73bfb-56b9-45cb-9e77-22eb0aa126fd",
+          "value" : null,
+          "type" : "PT~ARCH~DESC~FUND",
+          "childParts" : [ ],
+          "items" : [ {
+            "id" : "9a4404d5-2eca-4aac-8eae-36e1c11b1572",
+            "value" : "802115df-62e2-4034-8ccb-0e4c1486c2fa",
+            "visible" : true,
+            "href" : null,
+            "type" : "FUND~REF"
+          }, {
+            "id" : "5374f5ed-85e3-428c-b050-2295bed7d55c",
+            "value" : "e7e8b114-66f5-43df-9858-3289ae83bf9f",
+            "visible" : true,
+            "href" : null,
+            "type" : "FUND~INST~REF"
+          } ]
+        } ],
+        "attachments" : [ ],
+        "digitalObjects" : [ ],
+        "type" : "ARCH_DESC"
+      },
+      "parts" : [ {
+        "id" : "b711a1ed-8c74-4582-ad34-4531dad645b7",
+        "value" : null,
+        "type" : "PT~ARCH~DESC",
+        "childParts" : [ ],
+        "items" : [ {
+          "id" : "4acf426b-469a-4898-826e-54e3bb0cdeeb",
+          "value" : "{\"from\":\"1624-01-01T00:00:00\",\"valueFromEstimated\":false,\"to\":\"1949-12-31T23:59:59\",\"valueToEstimated\":false,\"format\":\"Y-Y\"}",
+          "visible" : false,
+          "href" : null,
+          "type" : "UNIT~DATE"
+        } ]
+      }, {
+        "id" : "6a5574dc-5e1f-412c-b2b8-d7a8193d2ca6",
+        "value" : null,
+        "type" : "PT~ARCH~DESC~FUND",
+        "childParts" : [ ],
+        "items" : [ {
+          "id" : "99805922-f3d2-4827-92e8-b936d0c1ef77",
+          "value" : "802115df-62e2-4034-8ccb-0e4c1486c2fa",
+          "visible" : true,
+          "href" : null,
+          "type" : "FUND~REF"
+        }, {
+          "id" : "41401437-2fe6-4dbf-a265-3f3eebb1928f",
+          "value" : "e7e8b114-66f5-43df-9858-3289ae83bf9f",
+          "visible" : true,
+          "href" : null,
+          "type" : "FUND~INST~REF"
+        } ]
+      } ],
+      "attachments" : [ ],
+      "digitalObjects" : [ ],
+      "type" : "ARCH_DESC"
+    },
+    "parts" : [ {
+      "id" : "251ee7c4-b064-462d-813b-58b4a07a8095",
+      "value" : null,
+      "type" : "PT~ARCH~DESC",
+      "childParts" : [ ],
+      "items" : [ {
+        "id" : "f63c6e13-0e1e-4da7-a49a-26514d77aba6",
+        "value" : "1a5df5e6-a5c2-486e-9aac-b04119a1386e",
+        "visible" : true,
+        "href" : null,
+        "type" : "ORIGINATOR~REF"
+      }, {
+        "id" : "f2db2ceb-600d-4618-b2b2-c75d285cc091",
+        "value" : "{\"from\":\"1635-01-01T00:00:00\",\"valueFromEstimated\":false,\"to\":\"1660-12-31T23:59:59\",\"valueToEstimated\":false,\"format\":\"Y-Y\"}",
+        "visible" : false,
+        "href" : null,
+        "type" : "UNIT~DATE"
+      }, {
+        "id" : "cd5ed636-aa8a-479e-afdd-57f28db24ba8",
+        "value" : "{\"from\":\"1678-01-01T00:00:00\",\"valueFromEstimated\":false,\"to\":\"1705-12-31T23:59:59\",\"valueToEstimated\":false,\"format\":\"Y-Y\"}",
+        "visible" : false,
+        "href" : null,
+        "type" : "UNIT~DATE"
+      }, {
+        "id" : "73c36dc3-18e4-4ac2-bb1a-bab3ddb87e64",
+        "value" : "{\"from\":\"1706-01-01T00:00:00\",\"valueFromEstimated\":false,\"to\":\"1949-12-31T23:59:59\",\"valueToEstimated\":false,\"format\":\"Y-Y\"}",
+        "visible" : false,
+        "href" : null,
+        "type" : "UNIT~DATE"
+      } ]
+    }, {
+      "id" : "0458d9f0-4ddd-4e15-9c17-38ab746af251",
+      "value" : null,
+      "type" : "PT~ARCH~DESC~FUND",
+      "childParts" : [ ],
+      "items" : [ {
+        "id" : "17ce72de-8c38-4c0c-864b-18f3378c87e6",
+        "value" : "1a5df5e6-a5c2-486e-9aac-b04119a1386e",
+        "visible" : false,
+        "href" : null,
+        "type" : "REG~GROUP~PARTY~REF"
+      }, {
+        "id" : "264d6389-c2f5-4126-91d5-e4b5ff286489",
+        "value" : "rejstřík korporací",
+        "visible" : false,
+        "href" : null,
+        "type" : "REGISTRY~TYPE"
+      }, {
+        "id" : "085c7b92-0e30-4098-a462-afed014d31e5",
+        "value" : "802115df-62e2-4034-8ccb-0e4c1486c2fa",
+        "visible" : true,
+        "href" : null,
+        "type" : "FUND~REF"
+      }, {
+        "id" : "a2fa8c47-990e-4a3f-9593-22ea3ac9a9d4",
+        "value" : "e7e8b114-66f5-43df-9858-3289ae83bf9f",
+        "visible" : true,
+        "href" : null,
+        "type" : "FUND~INST~REF"
+      } ]
+    } ],
+    "attachments" : [ ],
+    "digitalObjects" : [ ],
+    "type" : "ARCH_DESC"
+  },
+  "parts" : [ {
+    "id" : "e69d4d42-718c-45b2-b206-9ff4e03ceb13",
+    "value" : null,
+    "type" : "PT~ARCH~DESC",
+    "childParts" : [ ],
+    "items" : [ {
+      "id" : "98e839e8-8f6a-4640-b2b4-5f370e9164dd",
+      "value" : "úřední kniha",
+      "visible" : true,
+      "href" : null,
+      "type" : "UNIT~TYPE"
+    }, {
+      "id" : "653900a7-f0ef-4e89-87da-f82bb4688a77",
+      "value" : "matrika",
+      "visible" : true,
+      "href" : null,
+      "type" : "UNIT~TYPE"
+    }, {
+      "id" : "9483a8ca-4a38-4826-bb9c-bcfa0f3c0889",
+      "value" : "13188",
+      "visible" : false,
+      "href" : null,
+      "type" : "STORAGE~ID"
+    }, {
+      "id" : "05d97ad6-79ab-4827-bbb2-1aa6cdab07c2",
+      "value" : "13188",
+      "visible" : true,
+      "href" : null,
+      "type" : "STORAGE"
+    }, {
+      "id" : "fa1baebc-8e8e-4c24-b814-7dd2755e72c4",
+      "value" : "10158 (poř.č. 3158)",
+      "visible" : true,
+      "href" : null,
+      "type" : "OTHERID~SIG"
+    }, {
+      "id" : "76f586da-65b9-40fd-8bb8-862751488cb9",
+      "value" : "10158 (poř.č. 3158)",
+      "visible" : false,
+      "href" : null,
+      "type" : "OTHER~ID~PROC~INDEX"
+    }, {
+      "id" : "a3d24477-f187-49f2-a306-5afb36dde519",
+      "value" : "{\"from\":\"1834-01-01T00:00:00\",\"valueFromEstimated\":false,\"to\":\"1949-12-31T23:59:59\",\"valueToEstimated\":false,\"format\":\"Y-Y\"}",
+      "visible" : true,
+      "href" : null,
+      "type" : "UNIT~DATE"
+    }, {
+      "id" : "5de04c83-4261-479a-86a2-d78882c2cd5b",
+      "value" : "1a5df5e6-a5c2-486e-9aac-b04119a1386e",
+      "visible" : true,
+      "href" : null,
+      "type" : "ORIGINATOR~REF"
+    }, {
+      "id" : "fd8822a5-b238-450c-b5fc-8c894cf7c78a",
+      "value" : "25,5x37,5 cm, 52 fol.",
+      "visible" : true,
+      "href" : null,
+      "type" : "SIZE"
+    }, {
+      "id" : "44c5e496-75e8-484e-81fb-8fb44ab9509a",
+      "value" : "vazba: poloplátěná",
+      "visible" : true,
+      "href" : null,
+      "type" : "ITEM~MAT"
+    }, {
+      "id" : "00bdf3ed-a530-478f-8540-f6497f7105c6",
+      "value" : "rejstřík oddaných",
+      "visible" : true,
+      "href" : null,
+      "type" : "RECORD~TYPE"
+    } ]
+  }, {
+    "id" : "48a80b50-05ef-41e3-b6f5-cd14dd7e78a3",
+    "value" : null,
+    "type" : "PT~ENTITY~ROLE",
+    "childParts" : [ ],
+    "items" : [ {
+      "id" : "35242c4e-3532-482b-8fe2-2689e426251d",
+      "value" : "c6accfeb-0742-4e07-81fe-74adddabf8c3",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "ec9b5531-1cd2-4488-9007-e54a83d0d6e2",
+      "value" : "0844da29-2024-4c64-89a8-6b7ed6fcf9aa",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "36960adc-4c0d-4284-846d-29496520cf68",
+      "value" : "c5444308-93c3-4c0f-9b81-7f2fdc97e679",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "321b83f1-944f-4187-bda5-917254bb892e",
+      "value" : "4be50f87-2475-4715-8983-1449342bcf4a",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "46e34044-2cef-4e70-acc2-07b1b92c73f1",
+      "value" : "be6220a4-5344-411e-b8da-aaacff170092",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    } ]
+  }, {
+    "id" : "113c0385-22d2-4ce1-9d5b-30404c2d1f77",
+    "value" : null,
+    "type" : "PT~ARCH~DESC~FUND",
+    "childParts" : [ ],
+    "items" : [ {
+      "id" : "353de06f-6014-446b-9c0a-cb46acca9848",
+      "value" : "1a5df5e6-a5c2-486e-9aac-b04119a1386e",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GROUP~PARTY~REF"
+    }, {
+      "id" : "32876fd9-63fb-40d4-ae97-51fd7f7548ee",
+      "value" : "c6accfeb-0742-4e07-81fe-74adddabf8c3",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "88428660-d362-4b88-abe3-08c90c80cfcc",
+      "value" : "be6220a4-5344-411e-b8da-aaacff170092",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "79f847fb-3537-4f9d-97c9-64440171c6cf",
+      "value" : "4be50f87-2475-4715-8983-1449342bcf4a",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "cb6311d2-ed00-4596-9681-3d96f150550f",
+      "value" : "0844da29-2024-4c64-89a8-6b7ed6fcf9aa",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "8a717b11-e43d-4e08-97b3-7cf48d4dcd85",
+      "value" : "c5444308-93c3-4c0f-9b81-7f2fdc97e679",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "133a783d-0344-4e1f-84e4-d43b937575ef",
+      "value" : "rejstřík zeměpisný",
+      "visible" : false,
+      "href" : null,
+      "type" : "REGISTRY~TYPE"
+    }, {
+      "id" : "ec49882c-b49e-4a71-8324-0456c0c2fff0",
+      "value" : "rejstřík korporací",
+      "visible" : false,
+      "href" : null,
+      "type" : "REGISTRY~TYPE"
+    }, {
+      "id" : "80239d40-dcfe-4ad6-94ab-201b43f18e40",
+      "value" : "802115df-62e2-4034-8ccb-0e4c1486c2fa",
+      "visible" : true,
+      "href" : null,
+      "type" : "FUND~REF"
+    }, {
+      "id" : "8b67150d-f7fc-476f-9bfe-20848f403961",
+      "value" : "e7e8b114-66f5-43df-9858-3289ae83bf9f",
+      "visible" : true,
+      "href" : null,
+      "type" : "FUND~INST~REF"
+    } ]
+  } ],
+  "attachments" : [ ],
+  "digitalObjects" : [ ],
+  "type" : "ARCH_DESC"
+}
