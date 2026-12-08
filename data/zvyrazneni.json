@@ -418,5 +418,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "kladno_snatek_ludvik_feres_josefa_fyrytova_1869": {
+  "boxes": [
+   [
+    0.0,
+    0.08,
+    1.0,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
