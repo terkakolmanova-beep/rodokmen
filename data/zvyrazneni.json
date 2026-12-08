@@ -154,5 +154,53 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "chotec_krest_jan_pospisil_1848": {
+  "boxes": [
+   [
+    0.0,
+    0.05,
+    1.0,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "dritec_krest_anna_nemcova_1848": {
+  "boxes": [
+   [
+    0.0,
+    0.22,
+    1.0,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "babice_krest_katerina_kucerova_1843": {
+  "boxes": [
+   [
+    0.0,
+    0.02,
+    1.0,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "babice_krest_katerina_kofrankova_1844": {
+  "boxes": [
+   [
+    0.0,
+    0.02,
+    1.0,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
