@@ -358,5 +358,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "kladno_snatek_jan_jilma_anna_cernohorska_1891": {
+  "boxes": [
+   [
+    0.0,
+    0.38,
+    1.0,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
