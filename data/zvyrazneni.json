@@ -286,5 +286,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "chotec_krest_frantisek_pospisil_1853": {
+  "boxes": [
+   [
+    0.0,
+    0.02,
+    1.0,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "litetiny_krest_anna_tepla_1866": {
+  "boxes": [
+   [
+    0.0,
+    0.02,
+    1.0,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
