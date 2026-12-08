@@ -456,5 +456,12 @@
   "svazek": "Kladno 35",
   "popis": "římskokatolická matrika NAROZENÝCH, Kladno 1900–1904",
   "url": "https://ebadatelna.soapraha.cz/"
+ },
+ "web_virtualnycintorin": {
+  "archiv": "Obec Liptovská Osada",
+  "portal": "Virtuálny cintorín",
+  "svazek": "Liptovská Osada, hlavný cintorín",
+  "popis": "databáze hrobů a zemřelých",
+  "url": "https://www.virtualnycintorin.sk/en/cintorin/265"
  }
 }
