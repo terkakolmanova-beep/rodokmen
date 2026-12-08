@@ -442,5 +442,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "bojanov_krest_marie_kroutilova_1844": {
+  "boxes": [
+   [
+    0.02,
+    0.69,
+    0.99,
+    0.82
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "bojanov_krest_vaclav_tlapak_1837": {
+  "boxes": [
+   [
+    0.0,
+    0.27,
+    1.0,
+    0.6
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

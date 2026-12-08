@@ -545,5 +545,21 @@
   "svazek": "O Svratka 1868–1893, kniha 16292",
   "popis": "římskokatolická matrika ODDANÝCH s rejstříkem, fara Svratka (mj. Křižánky, České Milovy)",
   "url": "https://www.mza.cz/actapublica/"
+ },
+ "19de77a1": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 840 (poř.č. 322), 1840-1860",
+  "popis": "římskokatolická matrika NAROZENÝCH, Bojanov, Bezděkov, Vršov a další",
+  "snimku": 354,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/19de77a1-15cf-4957-9a44-8ef4db6db208"
+ },
+ "6f2875e4": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 838 (poř.č. 321), 1788-1839",
+  "popis": "římskokatolická matrika NAROZENÝCH, fara Bojanov: Krásné, Libkov, Lupoměchy, Paseky, Polánka, Vršov",
+  "snimku": 205,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/6f2875e4-2511-430c-81f0-6c5f127eab5e"
  }
 }
