@@ -394,5 +394,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "kladno_krest_anna_cernohorska_1870": {
+  "boxes": [
+   [
+    0.0,
+    0.1,
+    1.0,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
