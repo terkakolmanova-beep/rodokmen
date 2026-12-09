@@ -649,5 +649,82 @@
   "svazek": "O Svratka 1820–1867, kniha 16290 (rejstřík kniha 16301)",
   "popis": "římskokatolická matrika ODDANÝCH, fara Svratka (mj. Křižánky, České Milovy)",
   "url": "https://www.mza.cz/actapublica/"
+ },
+ "116-15": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 116-15 (poř.č. 8075), 1846-1872",
+  "popis": "římskokatolická matrika ODDANÝCH, Nový Hradec Králové, Třebeš, Lhota pod Strání a další",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/1031460b-c524-4a00-911e-fa18bdf440ea"
+ },
+ "116-11": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 116-11 (poř.č. 8069), 4.1838-9.1873",
+  "popis": "římskokatolická matrika NAROZENÝCH, Třebeš",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/3d563c85-8cd5-43b6-81cb-24722bc76260"
+ },
+ "116-9": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 116-9 (poř.č. 8067), 9.1838-1873",
+  "popis": "římskokatolická matrika NAROZENÝCH, Lhota pod Strání",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/607a7eb3-d4c8-4a78-90d8-7d094b1f85e6"
+ },
+ "116-7": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 116-7 (poř.č. 8065), 1813-1840",
+  "popis": "římskokatolická matrika NAROZENÝCH, Třebeš, Lhota pod Strání, Kluky, Roudnička",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/658d5787-e7f8-4388-b58d-be02d5c50f30"
+ },
+ "122-7": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 122-7 (poř.č. 8312), 1785-1837",
+  "popis": "římskokatolická matrika ODDANÝCH s indexem, Osice, Osičky, Polizy, Křičeň a další",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/6e7cf1fe-f097-4f15-a34a-f5ab2af20cff"
+ },
+ "122-8": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 122-8 (poř.č. 8313), 1823-1887",
+  "popis": "římskokatolická matrika ODDANÝCH s indexem, Osice, Osičky",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/8d775a80-8ec0-4f0f-b848-d7eddc2eba98"
+ },
+ "116-13": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 116-13 (poř.č. 8072), 1784-1850",
+  "popis": "římskokatolická matrika ODDANÝCH, Nový Hradec Králové, Kluky, Roudnička, Lhota pod Strání, Třebeš",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/ad64f62f-5bf9-4af2-9d96-cc57bcc31e93"
+ },
+ "116-2": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 116-2 (poř.č. 8058), 1784-1814",
+  "popis": "římskokatolická matrika NAROZENÝCH, Nový Hradec Králové, Kluky, Roudnička, Lhota pod Strání, Třebeš",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/ceb7e2c9-3fb4-459c-8a0c-73d7161b818a"
+ },
+ "122-4": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 122-4 (poř.č. 8303), 1785-1833",
+  "popis": "římskokatolická matrika NAROZENÝCH s indexem, Osice, Osičky, Polizy, Křičeň a další",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/ee01ef73-71ac-4512-97c4-fbe560f57e79"
+ },
+ "MZA 16280": {
+  "archiv": "Moravský zemský archiv v Brně – Sbírka matrik",
+  "portal": "Acta Publica (MZA)",
+  "svazek": "N Svratka, kniha 16280",
+  "popis": "římskokatolická matrika NAROZENÝCH, fara Svratka (mj. České Milovy)",
+  "url": "https://www.mza.cz/actapublica/"
+ },
+ "MZA 16274 (?)": {
+  "archiv": "Moravský zemský archiv v Brně – Sbírka matrik",
+  "portal": "Acta Publica (MZA)",
+  "svazek": "N Svratka, kniha 16274 (číslo nejisté)",
+  "popis": "římskokatolická matrika NAROZENÝCH, fara Svratka",
+  "url": "https://www.mza.cz/actapublica/"
  }
 }
