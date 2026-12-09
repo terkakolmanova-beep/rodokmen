@@ -7,7 +7,8 @@ const gens = [...new Set(list.map((p) => p.gen))];
 ---
 <Base title="Předci">
   <h1>Všichni předci</h1>
-  <p class="lead">Všichni předci seřazení po generacích. U každé generace vidíte, kolik předků už známe a kolik jich ještě hledáme. Čísla u jmen jsou rodopisná: otec má číslo 2n, matka 2n + 1. Pokud o někom víte víc, podívejte se, <a href="/hledame/">co ještě hledáme</a>.</p>
+  <p class="lead">Všichni předci po generacích, od rodičů přes prarodiče dál do minulosti. U každé generace vidíte, kolik předků už známe a kolik jich ještě hledáme. Pokud o někom víte víc, podívejte se, <a href="/hledame/">co ještě hledáme</a>.</p>
+  <p class="small muted">Pro badatele: čísla u jmen jsou rodopisná. Tereza má číslo 1, otec člověka s číslem n má 2n a matka 2n + 1.</p>
   {gens.map((g) => (
     <>
       <h2>{genName(g)} <span class="muted small">({list.filter((p) => p.gen === g).length} z {2 ** g})</span></h2>

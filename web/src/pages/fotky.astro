@@ -10,7 +10,7 @@ const altOf = (a, i) => (a.caps && a.caps[i]) ? a.caps[i] : `${a.title}, ${i + 1
 ---
 <Base title="Fotky">
   <h1>Rodinné fotky</h1>
-  <p class="lead">Stará rodinná alba a fotky, které si můžete prolistovat. Šipkami na klávesnici, tlačítky nebo přejetím prstem na telefonu.</p>
+  <p class="lead">Stará rodinná alba k prolistování. Listujete šipkami na klávesnici, tlačítky pod fotkou nebo přejetím prstem na telefonu. Když někoho na fotce poznáte, klikněte na „Vím, kdo to je“.</p>
   <nav class="album-toc">{alba.map((a) => <a href={`#${a.slug}`}>{a.title} <span>({a.pages})</span></a>)}</nav>
   {alba.map((a) => (
     <section class="album" id={a.slug}>

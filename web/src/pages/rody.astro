@@ -6,7 +6,7 @@ const list = Object.values(lines).sort((a, b) => a.k - b.k);
 ---
 <Base title="Rody" wide>
   <h1>{linesTitle(list.length)}</h1>
-  <p class="lead">Rodokmen jsme rozdělili podle Tereziných osmi pradědečků a prababiček. Každý rod je jedna větev se všemi předky, o kterých zatím víme.</p>
+  <p class="lead">Terezini pradědečkové a prababičky jsou čtyři páry, celkem osm lidí. Každý z nich dal jméno jednomu rodu a pod ním najdete všechny jeho předky, o kterých zatím víme.</p>
   {list.length === 0 && <p>Rody se ukážou, až budou v rodokmenu známí pradědečkové a prababičky.</p>}
   <h2>Po otci</h2>
   <div class="grid4">

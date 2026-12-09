@@ -18,11 +18,11 @@ const partnerLine = lineByK[l.k ^ 1];
   <p class="lead">{l.desc}</p>
   <p>V čele rodu: <PersonLink slug={l.root} /> ({people[l.root].rel}).
     {partnerLine && people[l.root].spouse && (
-      <>{people[l.root].sex === 'M' ? ' Jeho manželka ' : ' Její manžel '}<PersonLink slug={people[l.root].spouse} /> je výchozí osobou
-        sousedního rodu <a href={href.line(partnerLine.slug)}>{partnerLine.name}</a>; jejich {people[people[l.root].child].sex === 'M' ? 'syn' : 'dcera'} <PersonLink slug={people[l.root].child} />.</>
+      <>{people[l.root].sex === 'M' ? ' Jeho manželka ' : ' Její manžel '}<PersonLink slug={people[l.root].spouse} /> stojí v čele
+        rodu <a href={href.line(partnerLine.slug)}>{partnerLine.name}</a>. Jejich {people[people[l.root].child].sex === 'M' ? 'syn' : 'dcera'} je <PersonLink slug={people[l.root].child} />.</>
     )}
   </p>
-  <p class="small muted">Rodokmen je rozdělený podle osmi pradědečků a prababiček, takže každý manželský pár patří do dvou sousedních rodů.</p>
+  <p class="small muted">Do rodu patří všichni předci jednoho z Tereziných osmi pradědečků a prababiček, po otci i po matce. Manžel nebo manželka má proto vlastní rod.</p>
 
   {gens.map((g) => (
     <>

@@ -61,10 +61,10 @@ const cards = config.zajimavosti_na_uvodu ?? [];
   </section>
 
   <div class="hratky">
-    <a class="card card-link" href="/pribuznost/"><h3>Jak jsme příbuzní?</h3><p class="small muted">Vyberte dva lidi z rodokmenu a uvidíte, co jste si.</p></a>
-    <a class="card card-link" href="/mapa/"><h3>Mapa v čase</h3><p class="small muted">Posuňte rok a sledujte, kde rodina žila od 18. století po dnešek.</p></a>
+    <a class="card card-link" href="/pribuznost/"><h3>Jak jsme příbuzní?</h3><p class="small muted">Vyberte dva lidi a dozvíte se, co jsou si navzájem.</p></a>
+    <a class="card card-link" href="/mapa/"><h3>Mapa v čase</h3><p class="small muted">Posuňte rok a uvidíte, kde rodina žila od 18. století po dnešek.</p></a>
     <a class="card card-link" href="/fotky/#k-popsani"><h3>Poznáte je?</h3><p class="small muted">146 fotek čeká na popis. U každé je tlačítko „Vím, kdo to je“.</p></a>
-    <a class="card card-link" href="/plakat/"><h3>Plakát k tisku</h3><p class="small muted">Rodokmen jako velký vějíř na zeď, PDF ve formátu A2.</p></a>
+    <a class="card card-link" href="/plakat/"><h3>Plakát k tisku</h3><p class="small muted">Rodokmen jako velký vějíř na zeď. Stačí stáhnout PDF a nechat vytisknout.</p></a>
   </div>
 
   {cards.length > 0 && (
@@ -102,9 +102,9 @@ const cards = config.zajimavosti_na_uvodu ?? [];
   )}
 
   <h2>Rodinný strom</h2>
-  <p class="lead">Ve stromu je nahoře Tereza a pod ní rodiče, prarodiče a další generace. Ve vějíři je Tereza uprostřed. Klikněte na kohokoli a otevře se jeho stránka.</p>
+  <p class="lead">Uprostřed vějíře je Tereza, kolem ní rodiče, prarodiče a další generace. Každá barva je jeden rod. Klikněte na kohokoli a otevře se jeho stránka.</p>
   <div class="fan-preview"><a class="cover" href="/strom/" aria-label="Otevřít rodinný strom"></a><Fragment set:html={fan} /></div>
-  <p><a class="btn" href="/strom/">Otevřít rodinný strom →</a> <a href="/strom-vetve/" style="margin-left:1rem">Strom po větvích</a> <a href="/predci/" style="margin-left:1rem">Seznam předků po generacích</a></p>
+  <p><a class="btn" href="/strom/">Otevřít rodinný strom →</a> <a href="/strom-vetve/" style="margin-left:1rem">Klasický strom</a> <a href="/predci/" style="margin-left:1rem">Seznam předků po generacích</a></p>
 </Base>
 <style>
   .kal { background: #f6f3ea; border-radius: 12px; padding: .8rem 1.1rem; margin: 1.4rem 0; }

@@ -298,14 +298,14 @@ P = {
 # Rody = osm větví podle pradědečků a prababiček (čísla 8–15). Doplňte, jakmile je znáte:
 # 8: ("Novákové", "Jedna věta, kdo to byli a odkud – ukáže se na webu u rodu."),
 LINES = {
-    12: ("Jilmovi", "Rod dědečka Pavla Jilmy. Jeho táta Václav byl pedagogem a naposledy žil v Kladně."),
-    13: ("Bendákovi", "Rod prababičky Anny Bendákové z Hradce Králové. Její táta František byl truhlářem u Petrofa a od roku 1928 měli vlastní domek v Pouchově. Maminka Anna pocházela z rodiny krejčího Tlapáka."),
-    15: ("Machartovi", "Rod prababičky Ludmily. Machartovi pocházeli z Prachatic na Šumavě, Soukupovi a Drahní z Metánova a Vlásenice u Pelhřimova. Josef Machart a Ludmila Soukupová se vzali v roce 1933 ve Zbečně na Křivoklátsku."),
-    14: ("Šomegovi", "Rod pradědečka Emila Štefana Šomegy. Šomegovi a Švajčiakovi pocházeli z Liptovské Osady na Slovensku, Emil Štefan se narodil v roce 1930 v hornické obci v Belgii."),
-    8: ("Kolmanové", "Rod ze Živanic u Bohdanče. Kolmanovi tam hospodařili na statku několik generací, ve 20. století se přestěhovali do Rosic a Semtína u Pardubic. Jan Kolman sloužil za války na křižníku Helgoland a v roce 1918 byl námořníkem v Boce Kotorské."),
-    9: ("Swětkovi", "Rodina prababičky Isabelly (Aurory-Izabely), narozené v roce 1925 ve Stalingradu. Do Pardubic se dostala na konci války z nucených prací ve Vratislavi."),
-    10: ("Jadrní", "Rod z pomezí Čech a Moravy, z Českých Milov a Moravských Křižánek na Vysočině. Václav Jadrný odešel za prací do Kaliště u Ústí nad Orlicí a jeho syn Bohuslav do Pardubic."),
-    11: ("Kuklovi", "Pardubická rodina Alžběty Kuklové. Táta Bohuslav byl řezník a za první světové války voják v Uhrách, maminka Marie pocházela z rodiny hostinského v Chotči."),
+    12: ("Jilmovi", "Maminčina strana. Rod pradědečka Václava Jilmy, pedagoga, který naposledy žil v Kladně. Jeho syn Pavel je Terezin dědeček."),
+    13: ("Bendákovi", "Maminčina strana. Rod prababičky Anny Bendákové z Hradce Králové. Její táta František byl truhlářem u Petrofa a od roku 1928 měli vlastní domek v Pouchově. Maminka Anna pocházela z rodiny krejčího Tlapáka."),
+    15: ("Machartovi", "Maminčina strana. Rod prababičky Ludmily Machartové. Machartovi pocházeli z Prachatic na Šumavě, Soukupovi a Drahní z Metánova a Vlásenice u Pelhřimova. Josef Machart a Ludmila Soukupová se vzali v roce 1933 ve Zbečně na Křivoklátsku."),
+    14: ("Šomegovi", "Maminčina strana. Rod pradědečka Emila Štefana Šomegy. Šomegovi a Švajčiakovi pocházeli z Liptovské Osady na Slovensku, Emil Štefan se narodil v roce 1930 v hornické obci v Belgii."),
+    8: ("Kolmanové", "Tátova strana. Rod ze Živanic u Bohdanče, kde Kolmanovi hospodařili na statku několik generací. Ve 20. století se přestěhovali do Rosic a Semtína u Pardubic. Jan Kolman sloužil za války na křižníku Helgoland a v roce 1918 byl námořníkem v Boce Kotorské."),
+    9: ("Swětkovi", "Tátova strana. Rodina prababičky Isabelly (Aurory-Izabely), narozené v roce 1925 ve Stalingradu. Do Pardubic se dostala na konci války z nucených prací ve Vratislavi."),
+    10: ("Jadrní", "Tátova strana. Rod z pomezí Čech a Moravy, z Českých Milov a Moravských Křižánek. Václav Jadrný odešel za prací do Kaliště u Ústí nad Orlicí a jeho syn Bohuslav do Pardubic."),
+    11: ("Kuklovi", "Tátova strana. Pardubická rodina prababičky Alžběty Kuklové. Její táta Bohuslav byl řezník a za první světové války voják v Uhrách, maminka Marie pocházela z rodiny hostinského v Chotči."),
 }
 
 # Příbuzní mimo přímou linii (sourozenci, strýcové…): k = číslo předka, ke kterému patří.
