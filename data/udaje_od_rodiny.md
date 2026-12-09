@@ -28,7 +28,7 @@ Fa. Meinecke A.G., Breslau, továrna na vodoměry, pomocná dělnice; česky če
 v laboratoři, od 1. 6. 1945 do listopadu 1945. Majitelka tedy přišla z Breslau do Pardubic. Kdo to je, zjistit u rodiny.
 **Pod knížkou další listina** (domovský nebo oddací list?): okresní hejtmanství Pardubice, obydlí „Rosice n/L (?) čp. 143 (?)“, kopulační
 matrika lit. 2 (?), čís. exh. 67; a listina z 6. ledna 1976. Vyfotit celé.
-**Fotka** čtyř mužů různého věku (asi 70. léta) – kdo je kdo, zeptat se.
+**Fotka** čtyř generací Kolmanů (asi 1973): Jan Kolman, jeho syn Miroslav (* 1922), vnuk Miroslav (* 1945) a pravnuk Michal (* 1970), podle Terezy 9. 12. 2026. Lepší sken: dokumenty/foto_ctyri_generace_kolmanu.jpg.
 
 **Export rodinného stromu z MyHeritage** (Tereza: „není vše dobře“) – navíc proti rozhovoru:
 babička Eliška Jadrná (souhlasí s doklady); babička Alena Machartová * 1953; dědeček Pavel Jilma * 7. 11. 1953;

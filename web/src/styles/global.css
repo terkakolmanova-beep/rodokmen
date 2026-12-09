@@ -64,6 +64,9 @@ main.wider { max-width: none; }   /* mapa: přes celou šířku okna (Česko a S
 .st-unk { background: #e8eae1; color: var(--unk); }
 
 .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; }
+.grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+@media (max-width: 1000px) { .grid4 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .grid4 { grid-template-columns: 1fr; } }
 .card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.1rem; }
 .card h3 { margin-top: 0; }
 .facts { margin: 0.3rem 0; padding-left: 1.2rem; }
