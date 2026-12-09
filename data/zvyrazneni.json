@@ -502,5 +502,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "roudnice_snatek_jiri_skala_anna_mrazkova_1788": {
+  "boxes": [
+   [
+    0.01,
+    0.3,
+    0.99,
+    0.48
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "roudnice_krest_anna_chvojkova_1761": {
+  "boxes": [
+   [
+    0.0,
+    0.33,
+    1.0,
+    0.52
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
