@@ -478,5 +478,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "osicky_krest_majdalena_skalova_1792": {
+  "boxes": [
+   [
+    0.02,
+    0.56,
+    0.98,
+    0.85
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

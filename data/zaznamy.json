@@ -796,8 +796,18 @@
   "druh": "N",
   "datum": "5. 2. 1817",
   "nazev": "Křest Matěje Bendáka",
-  "shrnuti": "N 1785–1833 (sign. 122-4), Osíčky, fol. 31: 5. 2. 1817, čp. 16, Matěj, katolík, chlapec, manželský. Otec Jiří (Georg) Bendák, podruh. Matka Magdalena, dcera po † Janu Skálovi, podruhu z Osíček. Kmotři Matěj Košťál (?) a Dorota, dcera po † Antonínu Dulavovi (?), podruhu z Osíček. Křtil Jan Konrád, kaplan. Věk při sňatku 1849 (33) uveden o rok výš.",
+  "shrnuti": "N 1785–1833 (sign. 122-4), Osíčky, fol. 31: 5. 2. 1817, čp. 16, Matěj, katolík, chlapec, manželský. Otec Jiří (Georg) Bendák, podruh. Matka Magdalena, dcera po † Jiřím Skálovi, podruhu z Osíček. Kmotři Matěj Košťál (?) a Dorota, dcera po † Antonínu Dulavovi (?), podruhu z Osíček. Křtil Jan Konrád, kaplan. Věk při sňatku 1849 (33) uveden o rok výš.",
   "odkaz": ""
+ },
+ {
+  "klic": "osicky_krest_majdalena_skalova_1792",
+  "svazek": "ee01ef73",
+  "snimek": 68,
+  "druh": "N",
+  "datum": "13. 3. 1792",
+  "nazev": "Křest Majdaleny Skálové",
+  "shrnuti": "N 1785–1833 (sign. 122-4), Osíčky, fol. 9 (index: „Skala Jiří chalupník, Magdalena 1792, fol. 9“): 13. 3. 1792, Osíčky čp. 9, Magdalena, katolička, dívka, manželská. Otec Jiří Skála, chalupník. Matka Anna, rozená z Jana Chvojky, sedláka z Roudnice. Kmotři Dorota, manželka Jakuba Zikstory (?) z Osíček, a Jan Zgata (?) z Osíček, sedlák. Křtil P. Jan Špatenka (?), kaplan; bába Barbora, manželka Matěje Pánka, podruha z Osíček. Datum a otec odpovídají sňatku 1816 (24 let, dcera po † Jiřím Skálovi, chalupníkovi z Osíček).",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/ee01ef73-71ac-4512-97c4-fbe560f57e79"
  },
  {
   "klic": "osicky_snatek_jiri_bendak_majdalena_skalova_1816",
@@ -806,7 +816,7 @@
   "druh": "O",
   "datum": "1. 10. 1816",
   "nazev": "Sňatek Jiřího Bendáka a Majdaleny Skálové",
-  "shrnuti": "O 1785–1837 (sign. 122-7), Osíčky, fol. 7 (index: „Bendák Jiří podruh z Osic 1816“): 1. 10. 1816, Osíčky čp. 17. Ženich Jiří Bendák, podruh z Osic, katolík, 29 let, svobodný. Nevěsta Magdalena, dcera po Janu Skálovi, chalupníkovi z Osíček, katolička, 24 let, svobodná. Svědci Matěj Půlpán (?) a Václav Čačan (?), sousedé z Osíček. Oddal Thadeus Jelínek, kanovník. Rodiče ženicha neuvedeni.",
+  "shrnuti": "O 1785–1837 (sign. 122-7), Osíčky, fol. 7 (index: „Bendák Jiří podruh z Osic 1816“): 1. 10. 1816, Osíčky čp. 17. Ženich Jiří Bendák, podruh z Osic, katolík, 29 let, svobodný. Nevěsta Magdalena, dcera po † Jiřím Skálovi, chalupníkovi z Osíček, katolička, 24 let, svobodná. Svědci Matěj Půlpán (?) a Václav Čačan (?), sousedé z Osíček. Oddal Thadeus Jelínek, kanovník. Rodiče ženicha neuvedeni.",
   "odkaz": ""
  },
  {
