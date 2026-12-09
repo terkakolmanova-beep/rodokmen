@@ -44,7 +44,7 @@ const friendly = (f) => { const m = f.match(/^([*×†])\s*(.*)$/); if (m) retur
     <p class="note">V rodokmenu je dvakrát, protože je předkem přes {p.children.map((c, i) => <>{i > 0 && ' i přes '}<PersonLink slug={c} /></>)}.
       Podruhé jako {p.also.map((a) => a.rel).join(', ')}.</p>
   )}
-  {p.story && <p class="story">{p.story}</p>}
+  {p.story && <div class="story">{p.story.split(' ¶ ').map((t) => <p>{t}</p>)}</div>}
   {fotky.length > 0 && (
     <div class="osoba-fotky">
       {fotky.map((f) => (
