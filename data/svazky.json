@@ -621,5 +621,33 @@
   "popis": "římskokatolická matrika NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, farnost Libčany",
   "snimku": 334,
   "url": "https://aron.vychodoceskearchivy.cz/apu/aaeb8e61-c7c9-4d3c-b986-fdf8e3f48432"
+ },
+ "122-5": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 122-5 (poř.č. 8304), 3.1814-5.1862",
+  "popis": "římskokatolická matrika NAROZENÝCH s indexem, Osice",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/976be638-ef95-4195-9e46-f0e8ee6120a5"
+ },
+ "1893": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1893 (poř.č. 12007), 1784-1851",
+  "popis": "římskokatolická matrika ODDANÝCH s indexem, fara Vápno (Vápno, Přepychy, Chýšť, Strašov, Malé Výkleky, Újezd u Přelouče)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/44923324-0a4f-4632-8773-77142cc38020"
+ },
+ "DigiArchiv 2580": {
+  "archiv": "Státní oblastní archiv v Třeboni",
+  "portal": "DigiArchiv",
+  "svazek": "Sbírka matrik Jihočeského kraje, Častrov, O 1854–1904",
+  "popis": "římskokatolická matrika ODDANÝCH, farnost Častrov (mj. Metánov)",
+  "url": "https://digi.ceskearchivy.cz/2580"
+ },
+ "MZA 16290": {
+  "archiv": "Moravský zemský archiv v Brně – Sbírka matrik",
+  "portal": "Acta Publica (MZA)",
+  "svazek": "O Svratka 1820–1867, kniha 16290 (rejstřík kniha 16301)",
+  "popis": "římskokatolická matrika ODDANÝCH, fara Svratka (mj. Křižánky, České Milovy)",
+  "url": "https://www.mza.cz/actapublica/"
  }
 }
