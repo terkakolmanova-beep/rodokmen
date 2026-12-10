@@ -168,10 +168,8 @@ def fill(k):
         return EMPTY
     if g == 0:
         return "#5B4A3A"
-    if g <= 2:   # rodiče a prarodiče: smíšená barva rodů, které z nich vycházejí
-        rods = [BASE[r] for r in range(k << (3 - g), (k + 1) << (3 - g)) if r in BASE]
-        rgb = [sum(int(c[i:i + 2], 16) for c in rods) / len(rods) for i in (1, 3, 5)]
-        return mix("#%02X%02X%02X" % tuple(round(v) for v in rgb), {1: 0.45, 2: 0.2}[g])
+    if g <= 2:   # rodiče a prarodiče: světlejší barva rodu po přímé mužské linii
+        return mix(BASE[k << (3 - g)], {1: 0.55, 2: 0.3}[g])
     c = mix(BASE[k >> (g - 3)], LIGHT[g])
     return mix(c, 0.45) if p.get("st") in ("prob", "mh") else c
 
