@@ -168,8 +168,10 @@ def fill(k):
         return EMPTY
     if g == 0:
         return "#5B4A3A"
-    if g <= 2:
-        return SIDE_COL[(k >> (g - 1)) & 1]
+    if g <= 2:   # rodiče a prarodiče: smíšená barva rodů, které z nich vycházejí
+        rods = [BASE[r] for r in range(k << (3 - g), (k + 1) << (3 - g)) if r in BASE]
+        rgb = [sum(int(c[i:i + 2], 16) for c in rods) / len(rods) for i in (1, 3, 5)]
+        return mix("#%02X%02X%02X" % tuple(round(v) for v in rgb), {1: 0.45, 2: 0.2}[g])
     c = mix(BASE[k >> (g - 3)], LIGHT[g])
     return mix(c, 0.45) if p.get("st") in ("prob", "mh") else c
 
@@ -314,6 +316,14 @@ svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBo
        f'{title}{"".join(paths)}{"".join(texts)}{"".join(legend)}{footer}</svg>')
 _R = RINGS[max(gen(k) for k in slots)][1] + 12   # u menšího rodokmenu (--root) ořízni prázdné vnější prstence
 VB = f"0 0 {W} {H}" if "--root" not in sys.argv else f"{CX - _R:.0f} {CY - _R:.0f} {2 * _R:.0f} {2 * _R:.0f}"
+if "--crop" in sys.argv:   # tisk: ořízni na skutečně nakreslené výseče, rozložení vějíře se nemění
+    xs, ys = [], []
+    for k in slots:
+        g = gen(k); r1 = RINGS[g][1]
+        a0, a1 = (0, 360) if g == 0 else angles(k)
+        for i in range(9):
+            x, y = pt(r1, a0 + (a1 - a0) * i / 8); xs.append(x); ys.append(y)
+    VB = f"{min(xs) - 10:.0f} {min(ys) - 10:.0f} {max(xs) - min(xs) + 20:.0f} {max(ys) - min(ys) + 20:.0f}"
 if WEB:
     open(OUT, "w", encoding="utf-8", newline="\n").write(
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{VB}" font-family="{FONT}" class="fan">'

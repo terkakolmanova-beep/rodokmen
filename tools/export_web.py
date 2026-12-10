@@ -420,10 +420,12 @@ def main():
     json.dump({k: f"/osoba/{s}/" for k, s in slugs.items()}, open(hrefs, "w", encoding="utf-8", newline="\n"))
     subprocess.run([sys.executable, "-I", "-X", "utf8", os.path.join(TOOLS, "fan_chart.py"),
                     os.path.join(gen_dir, "fan.svg"), "--web", hrefs], check=True, capture_output=True)
+    subprocess.run([sys.executable, "-I", "-X", "utf8", os.path.join(TOOLS, "fan_chart.py"),
+                    os.path.join(gen_dir, "fanprint.svg"), "--web", hrefs, "--crop"], check=True, capture_output=True)
     # plakáty z pohledu dalších (žijících) členů rodiny: web.json „plakat_koreny“ = čísla k
-    plakaty = [{"k": 1, "slug": slugs[1], "name": P[1]["n"], "svg": "fan.svg"}]
+    plakaty = [{"k": 1, "slug": slugs[1], "name": P[1]["n"], "svg": "fan.svg", "tisk": "fanprint.svg"}]
     for f in os.listdir(gen_dir):
-        if f.startswith("fan-") and f.endswith(".svg"):
+        if f.startswith(("fan-", "fanprint-")) and f.endswith(".svg"):
             os.remove(os.path.join(gen_dir, f))
     for rk in cfg.get("plakat_koreny", []):
         if rk not in P:
@@ -434,9 +436,12 @@ def main():
                         os.path.join(gen_dir, name), "--web", hrefs, "--root", str(rk), "--name", shown,
                         "--legend", os.path.join(gen_dir, "legenda.json"), "--colors", os.path.join(DATA, "rod_barvy.json")],
                        check=True, capture_output=True)
+        subprocess.run([sys.executable, "-I", "-X", "utf8", os.path.join(TOOLS, "fan_chart.py"),
+                        os.path.join(gen_dir, "fanprint-" + slugs[rk] + ".svg"), "--web", hrefs, "--root", str(rk), "--name", shown,
+                        "--colors", os.path.join(DATA, "rod_barvy.json"), "--crop"], check=True, capture_output=True)
         lines8 = json.load(open(os.path.join(gen_dir, "legenda.json"), encoding="utf-8"))
         os.remove(os.path.join(gen_dir, "legenda.json"))
-        plakaty.append({"k": rk, "slug": slugs[rk], "name": shown, "rodne": P[rk]["n"] if shown != P[rk]["n"] else "", "svg": name, "rody": lines8,
+        plakaty.append({"k": rk, "slug": slugs[rk], "name": shown, "rodne": P[rk]["n"] if shown != P[rk]["n"] else "", "svg": name, "tisk": "fanprint-" + slugs[rk] + ".svg", "rody": lines8,
                         "pocet": sum(1 for x in P if x > rk and x >> (x.bit_length() - rk.bit_length()) == rk)})
     write(os.path.join(WEB, "src", "data", "plakaty.json"), json.dumps(plakaty, ensure_ascii=False, indent=1))
 

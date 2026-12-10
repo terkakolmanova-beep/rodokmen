@@ -1,5 +1,5 @@
 ---
-// Samostatná tisková stránka plakátu (A2 na výšku); z ní se dělá public/plakat.pdf.
+// Samostatná tisková stránka plakátu (A3 na výšku); z ní se dělá public/plakat.pdf.
 import '@fontsource/alegreya/700.css';
 import '@fontsource/source-sans-3/400.css';
 import plakaty from '../../../data/plakaty.json';
@@ -9,7 +9,7 @@ export function getStaticPaths() {
   return plakaty.map((p, i) => ({ params: { koho: i === 0 ? undefined : p.slug }, props: { p } }));
 }
 const { p } = Astro.props;
-const fan = svgs[`../../../generated/${p.svg}`];
+const fan = svgs[`../../../generated/${p.tisk || p.svg}`];
 const lineList = p.k === 1 ? Object.values(lines).sort((a, b) => a.k - b.k).map((l) => ({ name: l.name, color: l.color })) : p.rody;
 const nadpis = p.k === 1 ? config.nazev : `Předci: ${p.name}`;
 const sub = p.k === 1 ? `${stats.ancestors} předků jménem · ${stats.generations} generací · ${stats.records} zápisů z matrik`
@@ -23,19 +23,19 @@ const rok = new Date().getFullYear();
   <meta name="robots" content="noindex, nofollow" />
   <title>Plakát · {p.name}</title>
   <style is:global>
-    @page { size: 420mm 594mm; margin: 0; }
+    @page { size: 297mm 420mm; margin: 0; }
     html, body { margin: 0; background: #fbfaf4; }
-    .sheet { width: 420mm; height: 594mm; box-sizing: border-box; padding: 22mm 20mm 16mm; display: flex; flex-direction: column; align-items: center; font-family: 'Source Sans 3', sans-serif; color: #2f3a28; }
-    h1 { font-family: 'Alegreya', serif; font-size: 34mm; line-height: 1; margin: 0; letter-spacing: .5mm; color: #3E5A33; }
-    h1.h-small { font-size: 26mm; }
-    .sub { font-size: 7mm; margin: 4mm 0 6mm; color: #6e6153; }
-    .fan { width: 372mm; height: auto; flex: 0 0 auto; }
-    .fan svg { width: 100%; height: auto; display: block; }
+    .sheet { width: 297mm; height: 420mm; box-sizing: border-box; padding: 12mm 6mm 7mm; display: flex; flex-direction: column; align-items: center; font-family: 'Source Sans 3', sans-serif; color: #2f3a28; }
+    h1 { font-family: 'Alegreya', serif; font-size: 22mm; line-height: 1; margin: 0; letter-spacing: .3mm; color: #3E5A33; }
+    h1.h-small { font-size: 17mm; }
+    .sub { font-size: 5mm; margin: 3mm 0 2mm; color: #6e6153; }
+    .fan { width: 285mm; flex: 0 1 auto; margin: auto 0; display: flex; justify-content: center; min-height: 0; }
+    .fan svg { width: 100%; height: auto; max-height: 330mm; display: block; }
     .fan-links a path, .fan-links a circle { fill: transparent; }
-    .legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 3mm 9mm; margin-top: 5mm; font-size: 6mm; }
-    .legend span { display: inline-flex; align-items: center; gap: 2.5mm; }
-    .legend i { width: 6mm; height: 6mm; border-radius: 50%; display: inline-block; border: .3mm solid #2f4527; }
-    .foot { margin-top: auto; font-size: 4.5mm; color: #6e6153; text-align: center; }
+    .legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 2mm 6mm; margin-top: 3mm; font-size: 4.4mm; }
+    .legend span { display: inline-flex; align-items: center; gap: 1.8mm; }
+    .legend i { width: 4.4mm; height: 4.4mm; border-radius: 50%; display: inline-block; border: .25mm solid #2f4527; }
+    .foot { margin: 3mm 0 0; font-size: 3.2mm; color: #6e6153; text-align: center; }
     @media screen { body { padding: 20px; } .sheet { box-shadow: 0 4px 30px rgba(0,0,0,.2); margin: 0 auto; } }
   </style>
 </head>
