@@ -120,11 +120,12 @@ if "--root" in sys.argv:
         if sn.endswith(("a", "e")): return sn[:-1] + "ovi"
         return sn + "ovi"
     _known = {_rod(_old[k]["n"]): (LINES[k][0], BASE[k]) for k in range(8, 16) if k in _old and k in LINES}
-    _extra = ["#E87F7F", "#5FB3D9", "#C79A6B", "#9C8CE0", "#F2C14E", "#4FBF9F", "#E58FD0", "#8FA9C7", "#B7C95A", "#F29B5E", "#7FD1E0", "#C77DB5", "#A3A3A3", "#6E9E5E"]
+    _extra = list(BASE.values())   # jen pastelová paleta hlavního vějíře
+    _palset = set(_extra)
     # --colors soubor.json: barvy nových rodů sdílené mezi plakáty, aby měl stejný rod všude stejnou barvu
     _cpath = sys.argv[sys.argv.index("--colors") + 1] if "--colors" in sys.argv else None
     _cmap = json.load(open(_cpath, encoding="utf-8")) if _cpath and os.path.exists(_cpath) else {}
-    _pal = [c for c in _extra if c not in {c for _, c in _known.values()}]
+    _pal = list(_extra)
     LINES, _base, _here = {}, {}, set()
     _keys = {k: _rod(P[k]["n"]) for k in range(8, 16) if k in P and P[k].get("st") != "unk"}
     for k, key in _keys.items():
@@ -134,7 +135,7 @@ if "--root" in sys.argv:
         if key in _known:
             continue
         col = _cmap.get(key)
-        if not col or col in _here:
+        if not col or col in _here or col not in _palset:
             taken = set(_cmap.values())
             def _dist(c1, c2):
                 a1 = [int(c1[i:i + 2], 16) for i in (1, 3, 5)]; a2 = [int(c2[i:i + 2], 16) for i in (1, 3, 5)]
