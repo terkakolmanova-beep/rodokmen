@@ -3,8 +3,7 @@
   "k": 1,
   "slug": "tereza-anna-kolmanova-2002",
   "name": "Tereza Anna Kolmanová",
-  "svg": "fan.svg",
-  "tisk": "fanprint.svg"
+  "svg": "fan.svg"
  },
  {
   "k": 2,
@@ -12,7 +11,6 @@
   "name": "Michal Kolman",
   "rodne": "",
   "svg": "fan-michal-kolman-1970.svg",
-  "tisk": "fanprint-michal-kolman-1970.svg",
   "rody": [
    {
     "name": "Kolmanové",
@@ -63,7 +61,6 @@
   "name": "Alena Kolmanová",
   "rodne": "Alena Jilmová",
   "svg": "fan-alena-jilmova-1972.svg",
-  "tisk": "fanprint-alena-jilmova-1972.svg",
   "rody": [
    {
     "name": "Jilmovi",
@@ -114,7 +111,6 @@
   "name": "Alena Jilmová",
   "rodne": "Alena Machartová",
   "svg": "fan-alena-machartova-1953.svg",
-  "tisk": "fanprint-alena-machartova-1953.svg",
   "rody": [
    {
     "name": "Švajčiakovi",
@@ -155,7 +151,6 @@
   "name": "Ludmila Volná",
   "rodne": "Ludmila Machartová",
   "svg": "fan-ludmila-machartova-1934.svg",
-  "tisk": "fanprint-ludmila-machartova-1934.svg",
   "rody": [
    {
     "name": "Machartovi",

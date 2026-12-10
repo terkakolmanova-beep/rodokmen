@@ -25,7 +25,6 @@ exec(open(os.path.join(ROOT, "data", "osoby.py"), encoding="utf-8-sig").read(), 
 P, LINES = ns["P"], ns.get("LINES", {})
 WEBCFG = json.load(open(os.path.join(ROOT, "data", "web.json"), encoding="utf-8-sig")) if os.path.exists(os.path.join(ROOT, "data", "web.json")) else {}
 
-PRINT = "--print" in sys.argv   # tiskový plakát A3: menší střed, hlubší vnější prstence, úhly podle počtu známých předků
 W, H = (4520, 4520) if WEB else (4600, 5650)
 CX, CY = (2260, 2260) if WEB else (W / 2, 2760)
 RINGS = [(0, 240), (240, 440), (440, 650), (650, 880), (880, 1100), (1100, 1380),
@@ -37,11 +36,6 @@ SIDE_COL = {0: "#E9DFCF", 1: "#D6E2EC"}          # father / mother half, generat
 EMPTY, FONT = "#ECE8E0", "Helvetica Neue, Helvetica, Arial, sans-serif"
 MINF = {5: 15, 6: 13, 7: 11, 8: 9.5, 9: 8.5, 10: 7.5}
 MAXF = {5: 26, 6: 22, 7: 18, 8: 14, 9: 11, 10: 9}
-if PRINT:
-    RINGS = [(0, 130), (130, 250), (250, 370), (370, 500), (500, 660), (660, 890),
-             (890, 1160), (1160, 1500), (1500, 1840), (1840, 2060), (2060, 2240)]
-    MINF = {g: 6 for g in range(5, 11)}
-    MAXF = {5: 40, 6: 36, 7: 33, 8: 31, 9: 29, 10: 27}
 
 
 def mix(hex_, t):
@@ -162,36 +156,7 @@ if "--root" in sys.argv:
                   open(sys.argv[sys.argv.index("--legend") + 1], "w", encoding="utf-8"), ensure_ascii=False)
 
 
-_W, _A = {}, {}
-
-
-def _known(k):
-    return k in P and P[k].get("st") != "unk"
-
-
-def weight(k):
-    """Tiskový vějíř: šířka výseče podle počtu známých předků; prázdné místo po neznámém rodiči je úzké."""
-    if k not in _W:
-        if not _known(k):
-            _W[k] = 0.3
-        elif gen(k) >= len(RINGS) - 1:
-            _W[k] = 1.0
-        else:
-            _W[k] = max(1.0, weight(2 * k) + weight(2 * k + 1))
-    return _W[k]
-
-
 def angles(k):
-    if PRINT:
-        if k not in _A:
-            if k == 1:
-                _A[k] = (180.0, 540.0)
-            else:
-                b0, b1 = angles(k // 2)
-                wl, wr = weight(k & ~1), weight(k | 1)
-                mid = b0 + (b1 - b0) * wl / (wl + wr)
-                _A[k] = (b0, mid) if k % 2 == 0 else (mid, b1)
-        return _A[k]
     g = gen(k); n = 2 ** g; i = k - n
     span = 360 / n
     return 180 + i * span, 180 + (i + 1) * span
@@ -216,13 +181,9 @@ def fit(text, avail, fmax, fmin):
 paths, defs, texts, links = [], [], [], []
 slots = sorted({k for k in P if gen(k) < len(RINGS)} |   # vějíř má 11 prstenců (generace 0–10); starší předky vynech
                {c for k in P for c in (2 * k, 2 * k + 1) if gen(c) <= 10 and k in P})
-if PRINT:   # prázdná místa jen o jeden prstenec za posledním známým předkem
-    slots = [k for k in slots if k == 1 or _known(k) or _known(k // 2)]
 for k in slots:
     g = gen(k)
     r0, r1 = RINGS[g]
-    if PRINT and k != 1 and not _known(k):   # neznámý předek: jen tenký šedý okraj
-        r1 = r0 + min(45, r1 - r0)
     a0, a1 = (0, 360) if g == 0 else angles(k)
     if g == 0:
         paths.append(f'<circle cx="{CX}" cy="{CY}" r="{r1}" fill="{fill(k)}" stroke="#fff" stroke-width="3"/>')
@@ -241,9 +202,8 @@ for k in slots:
         if "--name" in sys.argv:
             name = sys.argv[sys.argv.index("--name") + 1]
         short = " ".join([name.split()[0], name.split()[-1]]) if len(name.split()) > 2 else name   # střed vějíře: jen jméno a příjmení, celé jméno je v popisku
-        fc = min(44, (2 * r1 - 40) / (0.56 * max(len(short), 1)))
-        texts.append(f'<text x="{CX}" y="{CY - fc * 0.2:.1f}" text-anchor="middle" font-size="{fc:.1f}" font-weight="700" fill="#FFF8EE">{html.escape(short)}</text>')
-        texts.append(f'<text x="{CX}" y="{CY + fc * 0.95:.1f}" text-anchor="middle" font-size="{fc * 0.77:.1f}" fill="#F1E3CF">{html.escape(yrs)}</text>')
+        texts.append(f'<text x="{CX}" y="{CY - 8}" text-anchor="middle" font-size="44" font-weight="700" fill="#FFF8EE">{html.escape(short)}</text>')
+        texts.append(f'<text x="{CX}" y="{CY + 46}" text-anchor="middle" font-size="34" fill="#F1E3CF">{html.escape(yrs)}</text>')
         continue
     am = (a0 + a1) / 2
     if g <= 4:   # tangential text on arcs
@@ -292,33 +252,7 @@ for k in slots:
         rot = am - 90 if (am % 360) < 180 else am + 90
         x, y = pt(rm, am)
         tw = f'transform="translate({x:.1f},{y:.1f}) rotate({rot:.2f})"'
-        if PRINT:   # vyber nejčitelnější rozložení: jméno na jednom nebo dvou řádcích, roky pod ním
-            parts = name.split()
-            opts = [[name]] + ([[" ".join(parts[:-1]), parts[-1]]] if len(parts) > 1 else [])
-            best = None
-            for nl in opts:
-                rows = [(t, True) for t in nl] + ([(yrs, False)] if yrs else [])
-                fs = [min(MAXF[g] * (1 if nm else 0.8), depth / (0.56 * max(len(t), 1))) for t, nm in rows]
-                hsum = sum(fs) * 1.12
-                sc = min(1.0, arc * 0.9 / hsum) if hsum else 1
-                fs = [f * sc for f in fs]
-                if yrs and fs[-1] < 5.5 and len(rows) > 1:   # roky se nevejdou – vynech je
-                    rows, fs = rows[:-1], fs[:-1]
-                    hsum = sum(fs) * 1.12; sc = min(1.0, arc * 0.9 / hsum)
-                    fs = [min(MAXF[g], depth / (0.56 * max(len(t), 1))) for t, _ in rows]
-                    fs = [f * min(1.0, arc * 0.9 / (sum(fs) * 1.12)) for f in fs]
-                score = min(f for f, (_, nm) in zip(fs, rows) if nm)
-                if best is None or score > best[0] + 0.5:
-                    best = (score, rows, fs)
-            _, rows, fs = best
-            h = sum(fs) * 1.12
-            yy = -h / 2
-            parts_svg, BOLD = [], ' font-weight="600"'
-            for (t, nm), f in zip(rows, fs):
-                yy += f * 1.12
-                parts_svg.append(f'<text y="{yy - f * 0.27:.1f}" text-anchor="middle" font-size="{f:.1f}"{BOLD if nm else ""} {style}>{html.escape(t)}</text>')
-            texts.append(f'<g {tw}>{"".join(parts_svg)}</g>')
-        elif two:
+        if two:
             h = (f1 + f2) * 1.08
             texts.append(f'<g {tw}><text y="{-h / 2 + f1 * 0.85:.1f}" text-anchor="middle" font-size="{f1:.1f}" font-weight="600" {style}>{html.escape(name)}</text>'
                          f'<text y="{h / 2 - f2 * 0.15:.1f}" text-anchor="middle" font-size="{f2:.1f}" {style}>{html.escape(yrs)}</text></g>')
@@ -380,17 +314,6 @@ svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBo
        f'{title}{"".join(paths)}{"".join(texts)}{"".join(legend)}{footer}</svg>')
 _R = RINGS[max(gen(k) for k in slots)][1] + 12   # u menšího rodokmenu (--root) ořízni prázdné vnější prstence
 VB = f"0 0 {W} {H}" if "--root" not in sys.argv else f"{CX - _R:.0f} {CY - _R:.0f} {2 * _R:.0f} {2 * _R:.0f}"
-if PRINT:   # ořízni na skutečně nakreslené výseče, ať vějíř zaplní papír
-    xs, ys = [], []
-    for k in slots:
-        g = gen(k); r0, r1 = RINGS[g]
-        if k != 1 and not _known(k):
-            r1 = r0 + min(45, r1 - r0)
-        a0, a1 = (0, 360) if g == 0 else angles(k)
-        for i in range(9):
-            x, y = pt(r1, a0 + (a1 - a0) * i / 8); xs.append(x); ys.append(y)
-    m = 15
-    VB = f"{min(xs) - m:.0f} {min(ys) - m:.0f} {max(xs) - min(xs) + 2 * m:.0f} {max(ys) - min(ys) + 2 * m:.0f}"
 if WEB:
     open(OUT, "w", encoding="utf-8", newline="\n").write(
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{VB}" font-family="{FONT}" class="fan">'

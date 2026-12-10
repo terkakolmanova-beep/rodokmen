@@ -5,17 +5,17 @@ const items = plakaty.map((p, i) => ({ ...p, pdf: i === 0 ? '/plakat.pdf' : `/pl
 ---
 <Base title="Plakát k tisku" wide>
   <h1>Rodokmen jako plakát</h1>
-  <p class="lead">Rodokmen jako velký vějíř se jmény a barvami rodů, připravený k tisku ve formátu A3 (29,7 × 42 cm). Vyberte, kdo má být uprostřed.</p>
+  <p class="lead">Rodokmen jako velký vějíř se jmény a barvami rodů, připravený k tisku ve formátu A2 (42 × 59,4 cm). Vyberte, kdo má být uprostřed.</p>
   <div class="plakat-volba" role="tablist">
     {items.map((p, i) => <button type="button" role="tab" class={i === 0 ? 'on' : ''} data-i={i}>{p.name}</button>)}
   </div>
   {items.map((p, i) => (
     <section class="plakat" data-i={i} hidden={i !== 0}>
-      <p><a class="btn" href={p.pdf} download={`rodokmen-${p.slug}-A3.pdf`}>Stáhnout PDF: {p.name} (A3)</a> <a href={p.tisk} style="margin-left:1rem">Zobrazit náhled</a></p>
+      <p><a class="btn" href={p.pdf} download={`rodokmen-${p.slug}-A2.pdf`}>Stáhnout PDF: {p.name} (A2)</a> <a href={p.tisk} style="margin-left:1rem">Zobrazit náhled</a></p>
       <a href={p.tisk}><img src={p.img} alt={`Náhled plakátu, uprostřed ${p.name}`} loading={i === 0 ? 'eager' : 'lazy'} /></a>
     </section>
   ))}
-  <p class="small muted">Plakát je připravený na A3, kterou vytiskne i běžná kancelářská tiskárna. Doporučujeme matný papír 170 g a víc. PDF je vektorové, takže jde zvětšit i na A2 nebo A1 bez ztráty kvality.</p>
+  <p class="small muted">Tisk na A2 zvládne každé copy centrum nebo fotolab. Doporučujeme matný papír 170 g a víc. PDF je vektorové, takže jde zvětšit i na A1 bez ztráty kvality.</p>
 </Base>
 <style>
   .plakat-volba { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
