@@ -1186,7 +1186,7 @@
   "druh": "O",
   "datum": "8. 2. 1875",
   "nazev": "Sňatek Josefa Kubíka a Františky Hašťánkové",
-  "shrnuti": "Acta Publica, MZA, O Svratka 1868–1893 (kniha 16292), str. 279 (snímek od Terezy 8. 12. 2026): 8. 2. 1875, Křižánky čp. 32. Ženich Josef Kubík, katolík, domkář z Moravských Křižánek č. 2, 23 let, svobodný, syn † Františka Kubíka, domkáře tamtéž č. 2, a Josefy roz. Veselé (?) z Moravských Křižánek. Nevěsta Františka, katolička, 27 let, svobodná, dcera Josefa Hašťánka, domkáře z Křižánek č. 32, a Františky roz. Bednářové (?) z Chlumu č. 1 (na Moravě), evang. helv. vyznání. Ženich prohlášen za zletilého okresním soudem v Novém Městě na Moravě 23. 1. 1875.",
+  "shrnuti": "Acta Publica, MZA, O Svratka 1868–1893 (kniha 16292), str. 279 (snímek od Terezy 8. 12. 2026): 8. 2. 1875, Křižánky čp. 32. Ženich Josef Kubík, katolík, domkář z Moravských Křižánek č. 2, 23 let, svobodný, syn † Františka Kubíka, domkáře tamtéž č. 2, a Josefy roz. Veselé (?) z Moravských Křižánek. Nevěsta Františka, katolička, 27 let, svobodná, dcera Josefa Hašťánka, domkáře z Křižánek č. 32, a Františky roz. Bednářové z Chlumu č. 1 (na Moravě), evang. helv. vyznání. Ženich prohlášen za zletilého okresním soudem v Novém Městě na Moravě 23. 1. 1875.",
   "odkaz": ""
  },
  {
@@ -1308,5 +1308,15 @@
   "nazev": "Křest Josefa Žáka",
   "shrnuti": "Osice čp. 8, 8. 8. 1810: Josef, katolík, chlapec, manželský. Otec Václav Žák, sedlák. Matka Anna, dcera † Jana Čury (?) ze Lhoty pod Libčany (?). Kmotři Matěj Šulc (?), sedlák, a Dorota, manželka † Jakuba Šulce (?), selka, oba z Osic.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/ee01ef73-71ac-4512-97c4-fbe560f57e79"
+ },
+ {
+  "klic": "sulkovec_krest_frantiska_bednarova_1824",
+  "svazek": "mza16265",
+  "snimek": null,
+  "druh": "N",
+  "datum": "24. 8. 1824",
+  "nazev": "Křest Františky Bednářové",
+  "shrnuti": "Acta Publica, MZA, Sulkovec 1783–1837 (kniha 16265), část Chlum (snímek od Terezy 11. 12. 2026): narozena 24. 8., pokřtěna 29. 8. 1824, Chlum čp. 1. Františka, manželská dcera Františka Bednáře a Josefy, dcery † Šimona Pinky (?), sedláka ve Veselí (?). Kmotři Pavel Bednář, sedlák v Chlumu, a jeho manželka Terezie. Porodní bába táž jako výše (čp. 8).",
+  "odkaz": ""
  }
 ]

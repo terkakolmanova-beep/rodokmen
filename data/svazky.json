@@ -733,5 +733,26 @@
   "svazek": "O Herálec 1790–1834, kniha 15576",
   "popis": "římskokatolická matrika ODDANÝCH, fara Herálec (mj. Křižánky)",
   "url": "https://www.mza.cz/actapublica/"
+ },
+ "mza16265": {
+  "archiv": "Moravský zemský archiv v Brně – Sbírka matrik",
+  "portal": "Acta Publica (MZA)",
+  "svazek": "N, O, Z Sulkovec 1783–1837, kniha 16265",
+  "popis": "římskokatolická matrika fary Sulkovec (mj. Chlum u Rovečného), řazená po obcích",
+  "url": "https://www.mza.cz/actapublica/"
+ },
+ "mza16266": {
+  "archiv": "Moravský zemský archiv v Brně – Sbírka matrik",
+  "portal": "Acta Publica (MZA)",
+  "svazek": "N Sulkovec 1838–1896, kniha 16266",
+  "popis": "římskokatolická matrika NAROZENÝCH fary Sulkovec, řazená po obcích",
+  "url": "https://www.mza.cz/actapublica/"
+ },
+ "mza16268": {
+  "archiv": "Moravský zemský archiv v Brně – Sbírka matrik",
+  "portal": "Acta Publica (MZA)",
+  "svazek": "O Sulkovec 1838–1949, kniha 16268",
+  "popis": "římskokatolická matrika ODDANÝCH fary Sulkovec, řazená po obcích (Chlum snímky 107–112)",
+  "url": "https://www.mza.cz/actapublica/"
  }
 }
