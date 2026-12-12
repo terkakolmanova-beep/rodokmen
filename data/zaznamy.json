@@ -1056,7 +1056,7 @@
   "druh": "N",
   "datum": "29. 7. 1853",
   "nazev": "Křest Františka Pospíšila",
-  "shrnuti": "Narozen 29. 7., pokřtěn 30. 7. 1853 v Chotči čp. 12, František, katolík, manželský; křtil kaplan Matěj Kopista (?), bába Františka Bláhová (?) ze Sezemic čp. 39. Otec Jan Pospíšil, sedlák v Chotči čp. 12, syn Jana Pospíšila, sedláka z Libišan čp. 4 (okr. Hradec Králové), a Kateřiny roz. Blažkové (?) z Lochenic čp. 2. Matka Anna, dcera Matěje Sedláčka, chalupníka z Chotče čp. 12, a Anny roz. Machařové (?) z Chotče čp. 22. Kmotři Jan Lantoš (?), sedlák z Čepí čp. 9, a Anna, vdova po † Václavu Chvalovi (?), sedlákovi z Čepí čp. 27. Poznámka: oddán v Sezemicích 18. 9. 1910 s Annou Teplou.",
+  "shrnuti": "Narozen 29. 7., pokřtěn 30. 7. 1853 v Chotči čp. 12, František, katolík, manželský; křtil kaplan Matěj Kopista (?), bába Františka Bláhová (?) ze Sezemic čp. 39. Otec Jan Pospíšil, sedlák v Chotči čp. 12, syn Jana Pospíšila, sedláka z Libišan čp. 4 (okr. Hradec Králové), a Kateřiny roz. Blažkové (?) z Lochenic čp. 2. Matka Anna, dcera Matěje Sedláčka, chalupníka z Chotče čp. 12, a Anny roz. Machařové (?) [správně Macháčové, viz sňatek 1825] z Chotče čp. 22. Kmotři Jan Lantoš (?), sedlák z Čepí čp. 9, a Anna, vdova po † Václavu Chvalovi (?), sedlákovi z Čepí čp. 27. Poznámka: oddán v Sezemicích 18. 9. 1910 s Annou Teplou.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/b03cec23-9491-4104-96af-8ddf867045a4/dao/b03cec23-9491-4104-96af-8ddf867045a4/file/1a63f800-05d5-4dc8-ad80-b2ee5e7eaae1"
  },
  {
@@ -1328,5 +1328,15 @@
   "nazev": "Úmrtí Josefa Krausmana",
   "shrnuti": "ARON, Z Boharyně 1815–1867 (sign. 7-7), pag. 3 (sn. 6): zemřel 3. 1., pohřben 5. 1. 1821, Boharyně čp. 12, Josef Krausman, výminkář, katolík, muž, asi 68 let (číslice nejistá), nemoc stáří. Zaopatřil a pohřbil kaplan Ignác Horák. Ve stejném domě zemřela 9. 1. 1818 Kateřina, vdova po † Matěji Krausmanovi (?), 77 let; od 1820 se v čp. 12 rodí děti Jiřího Krausmana (zřejmě syn a nástupce).",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/20af34ac-9dfa-4554-9d97-016dd0632154"
+ },
+ {
+  "klic": "chotec_snatek_matej_sedlacek_anna_machacova_1825",
+  "svazek": "97220746",
+  "snimek": 62,
+  "druh": "O",
+  "datum": "23. 5. 1825",
+  "nazev": "Sňatek Matěje Sedláčka a Anny Macháčové",
+  "shrnuti": "ARON, O Sezemice 1785–1826 (sign. 1555), fol. 59, Choteč (sn. 62): oddáni 23. 5. 1825, Choteč čp. 9. Ženich Matěj, vlastní syn po † otci Martinu Sedláčkovi, sedlákovi z Chotče, a matce Anně, dceři Petra Pospíšila, sedláka z Libišan; katolík, 23 let, svobodný. Nevěsta Anna, vlastní dcera Josefa Macháče, sedláka z Chotče, a Doroty, dcery Františka Gabriela (?), sedláka z Chotče; katolička, 19 let, svobodná. Svědci Václav Hrníček (?) z Časů a Jakub Klaušek (?). Oddával Josef Macháč, novokněz, bratr nevěsty, s povolením místního faráře.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/97220746-ed52-4dc5-a835-432573bf0e30"
  }
 ]
