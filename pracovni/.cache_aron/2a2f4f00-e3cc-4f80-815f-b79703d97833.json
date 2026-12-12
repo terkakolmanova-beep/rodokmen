@@ -1,0 +1,1330 @@
+{
+  "id" : "2a2f4f00-e3cc-4f80-815f-b79703d97833",
+  "name" : "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, sign.: 1434 (poř.č. 5615), 1822-1868",
+  "description" : "římskokatolický index ODDANÝCH, farnost (Brozany, Hradiště na Písku, Kunětice, Němčice, Nové Hradiště, Ráby, Srch, Staré Hradiště)",
+  "permalink" : null,
+  "order" : 7319,
+  "published" : false,
+  "depth" : 5,
+  "pos" : 33,
+  "childCnt" : 0,
+  "parent" : {
+    "id" : "a79b8948-6132-40d9-b142-8e07024a8827",
+    "name" : "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, poř. č.: 5582",
+    "description" : "Kunětice",
+    "permalink" : null,
+    "order" : 424,
+    "published" : false,
+    "depth" : 4,
+    "pos" : 25,
+    "childCnt" : 36,
+    "parent" : {
+      "id" : "4a47fe56-58e8-4ff3-9975-afdd3f45c5fc",
+      "name" : "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, poř. č.: 4897",
+      "description" : "fary K",
+      "permalink" : null,
+      "order" : 17,
+      "published" : false,
+      "depth" : 3,
+      "pos" : 10,
+      "childCnt" : 28,
+      "parent" : {
+        "id" : "58e3736f-c1cc-4a3c-90a9-4005c1bb4ba1",
+        "name" : "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, poř. č.: 2",
+        "description" : "Římskokatolická církev",
+        "permalink" : null,
+        "order" : 2,
+        "published" : false,
+        "depth" : 2,
+        "pos" : 1,
+        "childCnt" : 24,
+        "parent" : {
+          "id" : "1875fe9a-f56e-4735-866e-12f442ac8eb9",
+          "name" : "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje",
+          "description" : null,
+          "permalink" : null,
+          "order" : 1,
+          "published" : false,
+          "depth" : 1,
+          "pos" : 1,
+          "childCnt" : 6,
+          "parent" : null,
+          "parts" : [ {
+            "id" : "aaf68459-b2c1-4c00-919f-41d2be337a0b",
+            "value" : null,
+            "type" : "PT~ARCH~DESC",
+            "childParts" : [ ],
+            "items" : [ {
+              "id" : "9a467b98-feca-4c12-aee7-6c5f0cf5bece",
+              "value" : "{\"from\":\"1587-01-01T00:00:00\",\"valueFromEstimated\":false,\"to\":\"1992-12-31T23:59:59\",\"valueToEstimated\":false,\"format\":\"Y-Y\"}",
+              "visible" : false,
+              "href" : null,
+              "type" : "UNIT~DATE"
+            } ]
+          }, {
+            "id" : "3d0e8e90-8de6-4159-a74e-1986372a0003",
+            "value" : null,
+            "type" : "PT~ARCH~DESC~FUND",
+            "childParts" : [ ],
+            "items" : [ {
+              "id" : "24b7ba1d-8256-41a3-85b6-5a047f4a3356",
+              "value" : "802115df-62e2-4034-8ccb-0e4c1486c2fa",
+              "visible" : true,
+              "href" : null,
+              "type" : "FUND~REF"
+            }, {
+              "id" : "8e6a8bbb-43e6-4a49-a0a2-8ccfd0078776",
+              "value" : "e7e8b114-66f5-43df-9858-3289ae83bf9f",
+              "visible" : true,
+              "href" : null,
+              "type" : "FUND~INST~REF"
+            } ]
+          } ],
+          "attachments" : [ ],
+          "digitalObjects" : [ ],
+          "type" : "ARCH_DESC"
+        },
+        "parts" : [ {
+          "id" : "fa394c49-131f-4586-ad8c-86a28684d587",
+          "value" : null,
+          "type" : "PT~ARCH~DESC",
+          "childParts" : [ ],
+          "items" : [ {
+            "id" : "5871d4cd-2cb0-4911-adf2-6b7647e2965a",
+            "value" : "{\"from\":\"1587-01-01T00:00:00\",\"valueFromEstimated\":false,\"to\":\"1992-12-31T23:59:59\",\"valueToEstimated\":false,\"format\":\"Y-Y\"}",
+            "visible" : false,
+            "href" : null,
+            "type" : "UNIT~DATE"
+          } ]
+        }, {
+          "id" : "7de73bfb-56b9-45cb-9e77-22eb0aa126fd",
+          "value" : null,
+          "type" : "PT~ARCH~DESC~FUND",
+          "childParts" : [ ],
+          "items" : [ {
+            "id" : "9a4404d5-2eca-4aac-8eae-36e1c11b1572",
+            "value" : "802115df-62e2-4034-8ccb-0e4c1486c2fa",
+            "visible" : true,
+            "href" : null,
+            "type" : "FUND~REF"
+          }, {
+            "id" : "5374f5ed-85e3-428c-b050-2295bed7d55c",
+            "value" : "e7e8b114-66f5-43df-9858-3289ae83bf9f",
+            "visible" : true,
+            "href" : null,
+            "type" : "FUND~INST~REF"
+          } ]
+        } ],
+        "attachments" : [ ],
+        "digitalObjects" : [ ],
+        "type" : "ARCH_DESC"
+      },
+      "parts" : [ {
+        "id" : "5f3db3c1-f0e1-4d74-b5ae-b0f369314955",
+        "value" : null,
+        "type" : "PT~ARCH~DESC",
+        "childParts" : [ ],
+        "items" : [ {
+          "id" : "43508ed2-8fd5-4a5b-be33-e63cf1834db1",
+          "value" : "{\"from\":\"1614-01-01T00:00:00\",\"valueFromEstimated\":false,\"to\":\"1992-12-31T23:59:59\",\"valueToEstimated\":false,\"format\":\"Y-Y\"}",
+          "visible" : false,
+          "href" : null,
+          "type" : "UNIT~DATE"
+        } ]
+      }, {
+        "id" : "c51254e6-f9d7-463d-b269-435a3b8c7239",
+        "value" : null,
+        "type" : "PT~ARCH~DESC~FUND",
+        "childParts" : [ ],
+        "items" : [ {
+          "id" : "b3f7097c-42b1-4501-a679-de5d4f8b2acc",
+          "value" : "802115df-62e2-4034-8ccb-0e4c1486c2fa",
+          "visible" : true,
+          "href" : null,
+          "type" : "FUND~REF"
+        }, {
+          "id" : "1ddea888-37a5-4b36-804f-6272ee616c90",
+          "value" : "e7e8b114-66f5-43df-9858-3289ae83bf9f",
+          "visible" : true,
+          "href" : null,
+          "type" : "FUND~INST~REF"
+        } ]
+      } ],
+      "attachments" : [ ],
+      "digitalObjects" : [ ],
+      "type" : "ARCH_DESC"
+    },
+    "parts" : [ {
+      "id" : "24de0903-201d-485b-94d8-38bd8b6e9f10",
+      "value" : null,
+      "type" : "PT~ARCH~DESC",
+      "childParts" : [ ],
+      "items" : [ {
+        "id" : "4e147ac1-7dd8-42e9-a6fb-49484406912a",
+        "value" : "287d03e7-25c2-4a97-b09c-4202f51d3995",
+        "visible" : true,
+        "href" : null,
+        "type" : "ORIGINATOR~REF"
+      }, {
+        "id" : "e57c9085-a1bf-4e59-a13c-74823f9e4a92",
+        "value" : "0f73ee86-bdac-4975-8fbf-77f70b570d90",
+        "visible" : true,
+        "href" : null,
+        "type" : "ORIGINATOR~REF"
+      }, {
+        "id" : "775149d7-03dc-40cf-9ad0-f3ec3ed4b6e0",
+        "value" : "{\"from\":\"1785-01-01T00:00:00\",\"valueFromEstimated\":false,\"to\":\"1949-12-31T23:59:59\",\"valueToEstimated\":false,\"format\":\"Y-Y\"}",
+        "visible" : false,
+        "href" : null,
+        "type" : "UNIT~DATE"
+      } ]
+    }, {
+      "id" : "ef8eeab9-ccf5-444e-b4e8-109c95be4e61",
+      "value" : null,
+      "type" : "PT~ARCH~DESC~FUND",
+      "childParts" : [ ],
+      "items" : [ {
+        "id" : "7de05576-44bb-4255-b3e7-609428ddcf48",
+        "value" : "0f73ee86-bdac-4975-8fbf-77f70b570d90",
+        "visible" : false,
+        "href" : null,
+        "type" : "REG~GROUP~PARTY~REF"
+      }, {
+        "id" : "50e1ed94-2eab-45c6-b14c-6e622af69dea",
+        "value" : "287d03e7-25c2-4a97-b09c-4202f51d3995",
+        "visible" : false,
+        "href" : null,
+        "type" : "REG~GROUP~PARTY~REF"
+      }, {
+        "id" : "d21b6c72-2485-4a4d-8343-29cc4779a21e",
+        "value" : "rejstřík korporací",
+        "visible" : false,
+        "href" : null,
+        "type" : "REGISTRY~TYPE"
+      }, {
+        "id" : "30262041-a375-4bad-8469-8980cc38a4b2",
+        "value" : "802115df-62e2-4034-8ccb-0e4c1486c2fa",
+        "visible" : true,
+        "href" : null,
+        "type" : "FUND~REF"
+      }, {
+        "id" : "f761b126-ea10-4003-8ef8-d0ecb299ebf7",
+        "value" : "e7e8b114-66f5-43df-9858-3289ae83bf9f",
+        "visible" : true,
+        "href" : null,
+        "type" : "FUND~INST~REF"
+      } ]
+    } ],
+    "attachments" : [ ],
+    "digitalObjects" : [ ],
+    "type" : "ARCH_DESC"
+  },
+  "parts" : [ {
+    "id" : "9c8144c7-3da7-49fe-95d6-dcfeebae691f",
+    "value" : null,
+    "type" : "PT~ARCH~DESC",
+    "childParts" : [ ],
+    "items" : [ {
+      "id" : "e2a89a8a-fbdf-41c2-9727-90fa9d9ab189",
+      "value" : "úřední kniha",
+      "visible" : true,
+      "href" : null,
+      "type" : "UNIT~TYPE"
+    }, {
+      "id" : "da0c4880-0cdb-4255-b250-3fc7ba9ae2ab",
+      "value" : "matrika",
+      "visible" : true,
+      "href" : null,
+      "type" : "UNIT~TYPE"
+    }, {
+      "id" : "4f0ea2b8-9f79-4059-b530-d2907447b541",
+      "value" : "4841",
+      "visible" : false,
+      "href" : null,
+      "type" : "STORAGE~ID"
+    }, {
+      "id" : "f2f71bc3-1235-4600-9a13-f44a9e29a4a5",
+      "value" : "4841",
+      "visible" : true,
+      "href" : null,
+      "type" : "STORAGE"
+    }, {
+      "id" : "69f38289-95a8-4c2d-97b3-d9859c8e1529",
+      "value" : "1434 (poř.č. 5615)",
+      "visible" : true,
+      "href" : null,
+      "type" : "OTHERID~SIG"
+    }, {
+      "id" : "bdfd5265-8f9c-49c5-bf28-4e46ca5d2043",
+      "value" : "1434 (poř.č. 5615)",
+      "visible" : false,
+      "href" : null,
+      "type" : "OTHER~ID~PROC~INDEX"
+    }, {
+      "id" : "8e6609f7-83da-495f-ac11-d0711e7328ff",
+      "value" : "4841",
+      "visible" : true,
+      "href" : null,
+      "type" : "OTHERID~OLDID"
+    }, {
+      "id" : "26b6a86b-eebb-48cd-a263-ecf749c8a73e",
+      "value" : "4841",
+      "visible" : false,
+      "href" : null,
+      "type" : "OTHER~ID~PROC~INDEX"
+    }, {
+      "id" : "60e58907-9388-4898-8154-76aabc9bb1e9",
+      "value" : "{\"from\":\"1822-01-01T00:00:00\",\"valueFromEstimated\":false,\"to\":\"1868-12-31T23:59:59\",\"valueToEstimated\":false,\"format\":\"Y-Y\"}",
+      "visible" : true,
+      "href" : null,
+      "type" : "UNIT~DATE"
+    }, {
+      "id" : "419636f6-f4d2-48db-b894-ec9e4374aa2c",
+      "value" : "287d03e7-25c2-4a97-b09c-4202f51d3995",
+      "visible" : true,
+      "href" : null,
+      "type" : "ORIGINATOR~REF"
+    }, {
+      "id" : "298387da-b7b7-40c6-93fd-6a129e693024",
+      "value" : "číslo mikrofilmu: 474",
+      "visible" : true,
+      "href" : null,
+      "type" : "EXISTING~COPY"
+    }, {
+      "id" : "d99b34c2-4fe2-4868-9267-c9c116ee6e49",
+      "value" : "25x27 cm, 24 fol.",
+      "visible" : true,
+      "href" : null,
+      "type" : "SIZE"
+    }, {
+      "id" : "48d7310e-5f69-46dc-90da-68e9218466df",
+      "value" : "vazba: polokožená",
+      "visible" : true,
+      "href" : null,
+      "type" : "ITEM~MAT"
+    }, {
+      "id" : "68f6b598-3691-4ac7-9ede-e18667d31450",
+      "value" : "rejstřík oddaných",
+      "visible" : true,
+      "href" : null,
+      "type" : "RECORD~TYPE"
+    }, {
+      "id" : "162cbb25-00e6-4254-a96c-da82264c8007",
+      "value" : "Stáhnout všechny snímky",
+      "visible" : true,
+      "href" : "https://storage.vychodoceskearchivy.cz/matriky/M/CZ_215000010_00190_MBOSQLRM_sign-1434.zip",
+      "type" : "URL"
+    }, {
+      "id" : "ddde3e02-53e3-4686-b381-22e5375cdd61",
+      "value" : "Ano",
+      "visible" : false,
+      "href" : null,
+      "type" : "DIGITAL"
+    } ]
+  }, {
+    "id" : "cb6bda96-e214-439a-9729-c7abccf40d6a",
+    "value" : null,
+    "type" : "PT~ENTITY~ROLE",
+    "childParts" : [ ],
+    "items" : [ {
+      "id" : "b2970632-1543-4f31-ae0c-ca76e551c0c5",
+      "value" : "cb60b1f1-3322-4add-a8f8-4fc5c7668fef",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "b5b2d109-c948-40fb-86e1-58ffeafe42e1",
+      "value" : "6d040fbf-07f6-49cb-9a5f-e9b06924cff6",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "fa95d073-0fbb-492e-9ad6-ab3621a1b485",
+      "value" : "8a3c378c-b7b4-4591-927a-78a6eb58eeed",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "82275065-6e30-4447-a193-68e199c47679",
+      "value" : "eb3b25a3-4d62-41e0-a46d-11a7b326365b",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "4a691a19-7e57-4a11-9f99-2c2139e69b16",
+      "value" : "f249c08a-a3b2-4cf7-933f-84b3bedeff6c",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "e2adae51-cbf1-4398-8d57-92b3b424aef7",
+      "value" : "746f3ab4-ee9d-4bee-92fa-d8090aa6471d",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "c879eeb8-eb2b-4789-a900-81250fe8f991",
+      "value" : "58d536ae-9ae0-4715-8720-4c19a72fba52",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    }, {
+      "id" : "dbeb308c-52ee-41ab-bec8-ec0be65218fc",
+      "value" : "9a45fa17-e2ef-492f-ab13-a78dcc3eead3",
+      "visible" : true,
+      "href" : null,
+      "type" : "ENTITY~ROLE~82"
+    } ]
+  }, {
+    "id" : "b3cf4707-eea8-431b-93a1-f0f3f901b386",
+    "value" : null,
+    "type" : "PT~ARCH~DESC~FUND",
+    "childParts" : [ ],
+    "items" : [ {
+      "id" : "18bf82b9-e1fa-4193-98c5-15356ce2fd0b",
+      "value" : "eb3b25a3-4d62-41e0-a46d-11a7b326365b",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "2c9c3d83-a6ad-4cf2-bcb7-489861aa4510",
+      "value" : "f249c08a-a3b2-4cf7-933f-84b3bedeff6c",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "358b5c40-c969-436f-8d56-ba19ed4e04e4",
+      "value" : "6d040fbf-07f6-49cb-9a5f-e9b06924cff6",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "ccc2d55e-bff3-4e97-9b46-a2bfa6d1ca6a",
+      "value" : "58d536ae-9ae0-4715-8720-4c19a72fba52",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "221c3633-a5a4-4f18-bb78-8a19e5255a0d",
+      "value" : "287d03e7-25c2-4a97-b09c-4202f51d3995",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GROUP~PARTY~REF"
+    }, {
+      "id" : "8c92e6e4-1026-45da-a58e-644a6a883f2c",
+      "value" : "cb60b1f1-3322-4add-a8f8-4fc5c7668fef",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "205fb3df-fdd8-4ec9-97a2-49bfb49403b5",
+      "value" : "746f3ab4-ee9d-4bee-92fa-d8090aa6471d",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "1c430039-aad0-46a4-ae8f-3573db34d98e",
+      "value" : "9a45fa17-e2ef-492f-ab13-a78dcc3eead3",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "4988b1e5-7457-4d5a-930d-571cd0b51486",
+      "value" : "8a3c378c-b7b4-4591-927a-78a6eb58eeed",
+      "visible" : false,
+      "href" : null,
+      "type" : "REG~GEO~REF"
+    }, {
+      "id" : "16c4838d-7b5a-42b6-8718-484870640334",
+      "value" : "rejstřík zeměpisný",
+      "visible" : false,
+      "href" : null,
+      "type" : "REGISTRY~TYPE"
+    }, {
+      "id" : "bff434ee-fc3b-4bb8-a039-b4e8af937614",
+      "value" : "rejstřík korporací",
+      "visible" : false,
+      "href" : null,
+      "type" : "REGISTRY~TYPE"
+    }, {
+      "id" : "89cde6aa-8d08-411a-a518-f849454d49a6",
+      "value" : "802115df-62e2-4034-8ccb-0e4c1486c2fa",
+      "visible" : true,
+      "href" : null,
+      "type" : "FUND~REF"
+    }, {
+      "id" : "55656fd2-f3ec-400f-bb18-21d798fd0a57",
+      "value" : "e7e8b114-66f5-43df-9858-3289ae83bf9f",
+      "visible" : true,
+      "href" : null,
+      "type" : "FUND~INST~REF"
+    } ]
+  } ],
+  "attachments" : [ ],
+  "digitalObjects" : [ {
+    "id" : "2a2f4f00-e3cc-4f80-815f-b79703d97833",
+    "name" : null,
+    "permalink" : null,
+    "order" : 1,
+    "files" : [ {
+      "id" : "f06a076a-e8cd-42cd-aafe-f18951eb72d9",
+      "permalink" : null,
+      "order" : 1,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00001_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00001_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 887036,
+      "selected" : null
+    }, {
+      "id" : "e6400bf6-e17b-4b61-b0b7-972cc4462add",
+      "permalink" : null,
+      "order" : 2,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00002_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00002_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 2294142,
+      "selected" : null
+    }, {
+      "id" : "f14af7ae-2c38-4459-be4f-3089b45d861c",
+      "permalink" : null,
+      "order" : 3,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00003_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00003_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1209844,
+      "selected" : null
+    }, {
+      "id" : "1d4f446e-7fdd-45ca-b07d-cacf3bb4b5ba",
+      "permalink" : null,
+      "order" : 4,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00004_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00004_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1308250,
+      "selected" : null
+    }, {
+      "id" : "e7acc696-1470-466f-b028-aba98029d276",
+      "permalink" : null,
+      "order" : 5,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00005_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00005_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1590734,
+      "selected" : null
+    }, {
+      "id" : "fc076e86-6b56-42e2-8abf-5e0827aee2a5",
+      "permalink" : null,
+      "order" : 6,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00006_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00006_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1556733,
+      "selected" : null
+    }, {
+      "id" : "12cdd4cf-20e6-4040-a649-01a9408fff3c",
+      "permalink" : null,
+      "order" : 7,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00007_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00007_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1557688,
+      "selected" : null
+    }, {
+      "id" : "629c29ae-084f-4a82-a34f-e9491e561a49",
+      "permalink" : null,
+      "order" : 8,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00008_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00008_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1374857,
+      "selected" : null
+    }, {
+      "id" : "735b2503-6ef1-4d74-a4b5-380847e22b0e",
+      "permalink" : null,
+      "order" : 9,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00009_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00009_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1469515,
+      "selected" : null
+    }, {
+      "id" : "e3611720-7d2d-4e8d-b719-b4f2e37df3f0",
+      "permalink" : null,
+      "order" : 10,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00010_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00010_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1414473,
+      "selected" : null
+    }, {
+      "id" : "73381e93-b411-440c-9406-9735ac0cf873",
+      "permalink" : null,
+      "order" : 11,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00011_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00011_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1588274,
+      "selected" : null
+    }, {
+      "id" : "ab59e80a-98c2-4089-839f-4e99783b719b",
+      "permalink" : null,
+      "order" : 12,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00012_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00012_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1831823,
+      "selected" : null
+    }, {
+      "id" : "8901cc54-cb5a-4e93-a55f-ccd33cb69572",
+      "permalink" : null,
+      "order" : 13,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00013_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00013_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1560078,
+      "selected" : null
+    }, {
+      "id" : "264b236c-8bde-409c-9010-93658e14c343",
+      "permalink" : null,
+      "order" : 14,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00014_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00014_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1939568,
+      "selected" : null
+    }, {
+      "id" : "8b9b139c-9280-4d18-838e-78eb4f5a1508",
+      "permalink" : null,
+      "order" : 15,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00015_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00015_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1573744,
+      "selected" : null
+    }, {
+      "id" : "bdfe2fd1-088e-4f46-8a7e-3b01593e2c91",
+      "permalink" : null,
+      "order" : 16,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00016_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00016_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1567775,
+      "selected" : null
+    }, {
+      "id" : "5fca915c-d0a8-4634-a099-fb3ba25557cb",
+      "permalink" : null,
+      "order" : 17,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00017_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00017_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1846345,
+      "selected" : null
+    }, {
+      "id" : "4b32e7f1-fae6-40b1-8106-a566c1ea6381",
+      "permalink" : null,
+      "order" : 18,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00018_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00018_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1368571,
+      "selected" : null
+    }, {
+      "id" : "2cbd7933-7604-412f-b9bc-f7e217141efe",
+      "permalink" : null,
+      "order" : 19,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00019_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00019_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1559326,
+      "selected" : null
+    }, {
+      "id" : "ae4be1bc-82a4-45cd-8d6c-dd2dce36f8e1",
+      "permalink" : null,
+      "order" : 20,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00020_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00020_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1918314,
+      "selected" : null
+    }, {
+      "id" : "b6a379ff-8250-4422-9c88-298b16f9c9b1",
+      "permalink" : null,
+      "order" : 21,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00021_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00021_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1544817,
+      "selected" : null
+    }, {
+      "id" : "f3504553-18d5-478d-bb94-1b489feb2f17",
+      "permalink" : null,
+      "order" : 22,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00022_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00022_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1907872,
+      "selected" : null
+    }, {
+      "id" : "2f15f5d4-b80e-4d77-998a-725e50ba7a10",
+      "permalink" : null,
+      "order" : 23,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00023_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00023_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1438953,
+      "selected" : null
+    }, {
+      "id" : "92373bd0-ff5f-4508-bd30-3a4984d168f4",
+      "permalink" : null,
+      "order" : 24,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00024_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00024_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1695010,
+      "selected" : null
+    }, {
+      "id" : "a75a0c63-8ca8-4894-b459-c1a59bccb12d",
+      "permalink" : null,
+      "order" : 25,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00025_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00025_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1655841,
+      "selected" : null
+    }, {
+      "id" : "10ae56b3-22d7-4889-866f-146445fe7a3c",
+      "permalink" : null,
+      "order" : 26,
+      "type" : "PUBLISHED",
+      "file" : null,
+      "name" : "CZ_215000010_00190_MBOSQLRM_00026_sign-1434.jpg",
+      "referencedFile" : "/mnt/images/M/BOSQLRM/CZ_215000010_00190_MBOSQLRM_00026_sign-1434.jpg",
+      "contentType" : "image/jpeg",
+      "size" : 1346025,
+      "selected" : null
+    }, {
+      "id" : "95b45681-1ba7-43cc-b860-3bcd85e58e57",
+      "permalink" : null,
+      "order" : 1,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "95b45681-1ba7-43cc-b860-3bcd85e58e57.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/95/b4/95b45681-1ba7-43cc-b860-3bcd85e58e57.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "c5db2c7d-b5d6-4ecb-82f4-cf4b2b0c6c32",
+      "permalink" : null,
+      "order" : 2,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "c5db2c7d-b5d6-4ecb-82f4-cf4b2b0c6c32.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/c5/db/c5db2c7d-b5d6-4ecb-82f4-cf4b2b0c6c32.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "ed1ed2c1-8c48-4661-9e90-cf7b91d19b62",
+      "permalink" : null,
+      "order" : 3,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "ed1ed2c1-8c48-4661-9e90-cf7b91d19b62.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/ed/1e/ed1ed2c1-8c48-4661-9e90-cf7b91d19b62.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "1283ba17-a82c-41a7-9e6c-e81c13cad5ac",
+      "permalink" : null,
+      "order" : 4,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "1283ba17-a82c-41a7-9e6c-e81c13cad5ac.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/12/83/1283ba17-a82c-41a7-9e6c-e81c13cad5ac.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "baf4da22-fb49-4f34-b4e0-40fee892ae1e",
+      "permalink" : null,
+      "order" : 5,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "baf4da22-fb49-4f34-b4e0-40fee892ae1e.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/ba/f4/baf4da22-fb49-4f34-b4e0-40fee892ae1e.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "ad641682-c2e1-495e-bfd1-99099357193f",
+      "permalink" : null,
+      "order" : 6,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "ad641682-c2e1-495e-bfd1-99099357193f.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/ad/64/ad641682-c2e1-495e-bfd1-99099357193f.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "5922319f-8169-4ae6-9d2b-bfd538afdab1",
+      "permalink" : null,
+      "order" : 7,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "5922319f-8169-4ae6-9d2b-bfd538afdab1.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/59/22/5922319f-8169-4ae6-9d2b-bfd538afdab1.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "56838e18-49eb-4259-8c61-122ea12a792a",
+      "permalink" : null,
+      "order" : 8,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "56838e18-49eb-4259-8c61-122ea12a792a.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/56/83/56838e18-49eb-4259-8c61-122ea12a792a.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "e9bdec31-58fb-44ea-bedf-af35710cc5aa",
+      "permalink" : null,
+      "order" : 9,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "e9bdec31-58fb-44ea-bedf-af35710cc5aa.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/e9/bd/e9bdec31-58fb-44ea-bedf-af35710cc5aa.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "f858659a-bc46-4183-a6e0-39af6dd07c84",
+      "permalink" : null,
+      "order" : 10,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "f858659a-bc46-4183-a6e0-39af6dd07c84.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/f8/58/f858659a-bc46-4183-a6e0-39af6dd07c84.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "ba480bdf-6ffc-40de-8561-cab7798c10cf",
+      "permalink" : null,
+      "order" : 11,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "ba480bdf-6ffc-40de-8561-cab7798c10cf.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/ba/48/ba480bdf-6ffc-40de-8561-cab7798c10cf.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "7c9f8533-add3-42de-bbe3-ff4c9d1b4edb",
+      "permalink" : null,
+      "order" : 12,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "7c9f8533-add3-42de-bbe3-ff4c9d1b4edb.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/7c/9f/7c9f8533-add3-42de-bbe3-ff4c9d1b4edb.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "be5d4c91-1452-4ee0-bbb0-f36e206ad5bf",
+      "permalink" : null,
+      "order" : 13,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "be5d4c91-1452-4ee0-bbb0-f36e206ad5bf.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/be/5d/be5d4c91-1452-4ee0-bbb0-f36e206ad5bf.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "14b75fcf-d9a5-43cb-ba63-46f9cdf0ad99",
+      "permalink" : null,
+      "order" : 14,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "14b75fcf-d9a5-43cb-ba63-46f9cdf0ad99.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/14/b7/14b75fcf-d9a5-43cb-ba63-46f9cdf0ad99.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "260b850e-0280-42ff-8a03-b1fdda9e08f6",
+      "permalink" : null,
+      "order" : 15,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "260b850e-0280-42ff-8a03-b1fdda9e08f6.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/26/0b/260b850e-0280-42ff-8a03-b1fdda9e08f6.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "795d885e-3958-4996-bac6-872d0fe6ea0c",
+      "permalink" : null,
+      "order" : 16,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "795d885e-3958-4996-bac6-872d0fe6ea0c.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/79/5d/795d885e-3958-4996-bac6-872d0fe6ea0c.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "fccb385f-76ee-48cf-bcd5-4c5e3d4e199d",
+      "permalink" : null,
+      "order" : 17,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "fccb385f-76ee-48cf-bcd5-4c5e3d4e199d.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/fc/cb/fccb385f-76ee-48cf-bcd5-4c5e3d4e199d.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "73d1c1a6-4fe0-40ab-8fb9-3915f43efc5b",
+      "permalink" : null,
+      "order" : 18,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "73d1c1a6-4fe0-40ab-8fb9-3915f43efc5b.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/73/d1/73d1c1a6-4fe0-40ab-8fb9-3915f43efc5b.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "48a25e43-7542-4f22-9ef7-2c1e2cddedfe",
+      "permalink" : null,
+      "order" : 19,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "48a25e43-7542-4f22-9ef7-2c1e2cddedfe.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/48/a2/48a25e43-7542-4f22-9ef7-2c1e2cddedfe.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "d20d4099-e665-407d-9686-46589254d79c",
+      "permalink" : null,
+      "order" : 20,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "d20d4099-e665-407d-9686-46589254d79c.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/d2/0d/d20d4099-e665-407d-9686-46589254d79c.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "bdb1c63d-4956-430f-838f-b0e46bae4216",
+      "permalink" : null,
+      "order" : 21,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "bdb1c63d-4956-430f-838f-b0e46bae4216.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/bd/b1/bdb1c63d-4956-430f-838f-b0e46bae4216.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "2224b5e5-c5a3-4ff6-a6f9-c911c6983093",
+      "permalink" : null,
+      "order" : 22,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "2224b5e5-c5a3-4ff6-a6f9-c911c6983093.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/22/24/2224b5e5-c5a3-4ff6-a6f9-c911c6983093.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "b274b159-9a83-452b-9b83-fb241f196836",
+      "permalink" : null,
+      "order" : 23,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "b274b159-9a83-452b-9b83-fb241f196836.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/b2/74/b274b159-9a83-452b-9b83-fb241f196836.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "8bf64d64-eb8c-45ad-b4ea-9590ba4889f1",
+      "permalink" : null,
+      "order" : 24,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "8bf64d64-eb8c-45ad-b4ea-9590ba4889f1.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/8b/f6/8bf64d64-eb8c-45ad-b4ea-9590ba4889f1.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "a6e6ff01-19cd-46e9-bcd4-4f804db4da74",
+      "permalink" : null,
+      "order" : 25,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "a6e6ff01-19cd-46e9-bcd4-4f804db4da74.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/a6/e6/a6e6ff01-19cd-46e9-bcd4-4f804db4da74.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "2c16e589-850e-41dd-8761-eb20a8c4c7fa",
+      "permalink" : null,
+      "order" : 26,
+      "type" : "THUMBNAIL",
+      "file" : null,
+      "name" : "2c16e589-850e-41dd-8761-eb20a8c4c7fa.jpg",
+      "referencedFile" : "/opt/aron/data/thumbnails/2c/16/2c16e589-850e-41dd-8761-eb20a8c4c7fa.jpg",
+      "contentType" : "image/jpeg",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "2f4281d5-4d97-455e-9fc6-1a3a3296460d",
+      "permalink" : null,
+      "order" : 1,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/2f/42/2f4281d5-4d97-455e-9fc6-1a3a3296460d/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "6a3d2c85-5e79-4596-b442-78ea3d114c5a",
+      "permalink" : null,
+      "order" : 2,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/6a/3d/6a3d2c85-5e79-4596-b442-78ea3d114c5a/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "ff26c6a0-f68e-4986-bdb3-77314b586096",
+      "permalink" : null,
+      "order" : 3,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/ff/26/ff26c6a0-f68e-4986-bdb3-77314b586096/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "f6fdf2fe-8816-4b4c-887b-f456a3a575b1",
+      "permalink" : null,
+      "order" : 4,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/f6/fd/f6fdf2fe-8816-4b4c-887b-f456a3a575b1/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "dd00a4cc-22ac-4842-8a1a-0defc744b50a",
+      "permalink" : null,
+      "order" : 5,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/dd/00/dd00a4cc-22ac-4842-8a1a-0defc744b50a/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "835ff552-0aeb-468e-9d87-0c1e2649b81a",
+      "permalink" : null,
+      "order" : 6,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/83/5f/835ff552-0aeb-468e-9d87-0c1e2649b81a/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "4cd43757-2a49-4db6-ba15-9396055776ac",
+      "permalink" : null,
+      "order" : 7,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/4c/d4/4cd43757-2a49-4db6-ba15-9396055776ac/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "0bd02568-55ce-4f42-8aa7-a6b2bd91b35a",
+      "permalink" : null,
+      "order" : 8,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/0b/d0/0bd02568-55ce-4f42-8aa7-a6b2bd91b35a/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "9b86b289-2a57-412d-8023-994f110ef86d",
+      "permalink" : null,
+      "order" : 9,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/9b/86/9b86b289-2a57-412d-8023-994f110ef86d/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "7082b0fa-3dbc-448c-be3e-9a55ba7e2ec0",
+      "permalink" : null,
+      "order" : 10,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/70/82/7082b0fa-3dbc-448c-be3e-9a55ba7e2ec0/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "dbb0180c-3964-44f1-a756-6f8bd964577a",
+      "permalink" : null,
+      "order" : 11,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/db/b0/dbb0180c-3964-44f1-a756-6f8bd964577a/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "8ae81a41-3484-4780-9017-2d0aff2679c9",
+      "permalink" : null,
+      "order" : 12,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/8a/e8/8ae81a41-3484-4780-9017-2d0aff2679c9/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "7b19c416-4257-44a4-a4b4-ce2fab332235",
+      "permalink" : null,
+      "order" : 13,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/7b/19/7b19c416-4257-44a4-a4b4-ce2fab332235/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "56c4e387-70a0-41ad-b7ec-801413e4a37c",
+      "permalink" : null,
+      "order" : 14,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/56/c4/56c4e387-70a0-41ad-b7ec-801413e4a37c/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "f7c4313d-8715-4035-b393-ebd0a1a3c770",
+      "permalink" : null,
+      "order" : 15,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/f7/c4/f7c4313d-8715-4035-b393-ebd0a1a3c770/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "f6d75071-621e-469c-8440-f52f1ea9ab79",
+      "permalink" : null,
+      "order" : 16,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/f6/d7/f6d75071-621e-469c-8440-f52f1ea9ab79/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "d201d5e1-dccc-48cf-80ff-b41c6253ac26",
+      "permalink" : null,
+      "order" : 17,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/d2/01/d201d5e1-dccc-48cf-80ff-b41c6253ac26/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "9eb1c26d-4b2f-4578-bc97-3750ff1fb93e",
+      "permalink" : null,
+      "order" : 18,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/9e/b1/9eb1c26d-4b2f-4578-bc97-3750ff1fb93e/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "5ce24572-4faa-4e60-92eb-7be47a68c3be",
+      "permalink" : null,
+      "order" : 19,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/5c/e2/5ce24572-4faa-4e60-92eb-7be47a68c3be/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "cd586cbf-cd24-457d-bcbb-e3475444a5fe",
+      "permalink" : null,
+      "order" : 20,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/cd/58/cd586cbf-cd24-457d-bcbb-e3475444a5fe/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "8a35ef26-4e21-4337-9ac9-bc478b65feaf",
+      "permalink" : null,
+      "order" : 21,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/8a/35/8a35ef26-4e21-4337-9ac9-bc478b65feaf/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "813c40ca-666c-4c47-b221-1dfcf277bd40",
+      "permalink" : null,
+      "order" : 22,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/81/3c/813c40ca-666c-4c47-b221-1dfcf277bd40/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "b8d1419f-8ea1-4549-bf34-d6cb3fb5bcf0",
+      "permalink" : null,
+      "order" : 23,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/b8/d1/b8d1419f-8ea1-4549-bf34-d6cb3fb5bcf0/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "478e7010-a7be-403f-bb07-01305cad3aec",
+      "permalink" : null,
+      "order" : 24,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/47/8e/478e7010-a7be-403f-bb07-01305cad3aec/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "e8644dc2-52bd-4157-9b5a-0380af815285",
+      "permalink" : null,
+      "order" : 25,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/e8/64/e8644dc2-52bd-4157-9b5a-0380af815285/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    }, {
+      "id" : "64674d20-fd86-4979-bed3-75c0b6339647",
+      "permalink" : null,
+      "order" : 26,
+      "type" : "TILE",
+      "file" : null,
+      "name" : null,
+      "referencedFile" : "https://imgx.vychodoceskearchivy.cz/tiles/64/67/64674d20-fd86-4979-bed3-75c0b6339647/image.dzi",
+      "contentType" : "application/octetstream",
+      "size" : null,
+      "selected" : null
+    } ]
+  } ],
+  "type" : "ARCH_DESC"
+}
