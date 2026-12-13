@@ -15,6 +15,14 @@
   {
    "src": "ctyri-generace-kolmanu.jpg",
    "cap": "Čtyři generace Kolmanů: Jan Kolman (1889–1975), jeho syn Miroslav (* 1922), vnuk Miroslav (1945–2021) a pravnuk Michal (* 1970), asi 1973"
+  },
+  {
+   "src": "miroslav-a-filipek.jpg",
+   "cap": "Dědeček Miroslav Kolman s pejskem Filípkem"
+  },
+  {
+   "src": "eliska-a-miroslav-2013.jpg",
+   "cap": "Babička Eliška a dědeček Miroslav Kolmanovi u bazénu, 2013"
   }
  ],
  "michal-kolman-1970": [
@@ -39,6 +47,14 @@
   {
    "src": "rodina-dnes-309.jpg",
    "cap": "Mamka Alena (fotka č. 309)"
+  },
+  {
+   "src": "mamka-narozeniny-2014.jpg",
+   "cap": "Mamčiny narozeniny 2014: prababička Lída, babička Alenka a mamka Alena"
+  },
+  {
+   "src": "mamka-narozeniny-2014-rodina.jpg",
+   "cap": "Mamčiny narozeniny 2014: prababička Lída, mamka Alena a babička Alenka"
   }
  ],
  "alena-machartova-1953": [
@@ -53,6 +69,26 @@
   {
    "src": "lida-a-alenka-90.jpg",
    "cap": "S maminkou, prababičkou Lídou, na oslavě jejích 90. narozenin"
+  },
+  {
+   "src": "alenka-nove-hrady-2014.jpg",
+   "cap": "Babička Alenka na zámku Nové Hrady, léto 2014"
+  },
+  {
+   "src": "lida-a-alenka-2013.jpg",
+   "cap": "Prababička Lída a babička Alenka, 2013"
+  },
+  {
+   "src": "mamka-narozeniny-2014.jpg",
+   "cap": "Mamčiny narozeniny 2014: prababička Lída, babička Alenka a mamka Alena"
+  },
+  {
+   "src": "mamka-narozeniny-2014-rodina.jpg",
+   "cap": "Mamčiny narozeniny 2014: prababička Lída, mamka Alena a babička Alenka"
+  },
+  {
+   "src": "proksuv-pramen-2015.jpg",
+   "cap": "Babička Alenka a prababička Lída s dětmi u Prokšova pramene, 2015"
   }
  ],
  "pavel-jilma-1953": [
@@ -77,12 +113,42 @@
   {
    "src": "lida-a-alenka-90.jpg",
    "cap": "S dcerou, babičkou Alenkou, na oslavě 90. narozenin"
+  },
+  {
+   "src": "lida-2013.jpg",
+   "cap": "Prababička Lída, 2013"
+  },
+  {
+   "src": "lida-a-alenka-2013.jpg",
+   "cap": "Prababička Lída a babička Alenka, 2013"
+  },
+  {
+   "src": "mamka-narozeniny-2014.jpg",
+   "cap": "Mamčiny narozeniny 2014: prababička Lída, babička Alenka a mamka Alena"
+  },
+  {
+   "src": "mamka-narozeniny-2014-rodina.jpg",
+   "cap": "Mamčiny narozeniny 2014: prababička Lída, mamka Alena a babička Alenka"
+  },
+  {
+   "src": "proksuv-pramen-2015.jpg",
+   "cap": "Babička Alenka a prababička Lída s dětmi u Prokšova pramene, 2015"
   }
  ],
  "ludmila-soukupova-1912": [
   {
    "src": "alena-a-pavel-149.jpg",
    "cap": "Čtyři generace žen: Alenka, Alena, Lída a Lída"
+  }
+ ],
+ "eliska-jadrna-1945": [
+  {
+   "src": "eliska-krizovka.jpg",
+   "cap": "Babička Eliška Kolmanová"
+  },
+  {
+   "src": "eliska-a-miroslav-2013.jpg",
+   "cap": "Babička Eliška a dědeček Miroslav Kolmanovi u bazénu, 2013"
   }
  ]
 }
