@@ -1,10 +1,41 @@
 ---
 import Base from '../layouts/Base.astro';
 import FamilyMap from '../components/FamilyMap.astro';
+import pribeh from '../data/mapa_pribeh.json';
 ---
 <Base title="Mapa rodu" wider>
   <h1>Kde žili naši předci</h1>
-  <p class="lead">Každá kulička je obec, kde žili naši předci. Barva patří rodu a čím větší kulička, tím víc předků tam žilo. Klikněte na kuličku a uvidíte jména. Posuvníkem pod mapou vyberete rok, tlačítko Přehrát ukáže, jak se rodina během staletí stěhovala. Místa, kde se rodina právě objevila, mají červený okraj. Rody můžete v legendě schovat a zase zobrazit.</p>
-  <FamilyMap height="calc(100vh - 290px)" timeline />
+  <p class="lead">Každá kulička je obec, kde žili naši předci. Barva patří rodu a čím větší kulička, tím víc předků tam žilo. Klikněte na kuličku a uvidíte jména. Posuvníkem pod mapou vyberete rok, tlačítko Přehrát ukáže, jak se rodina během staletí stěhovala. Místa, kde se rodina právě objevila, mají červený okraj. Rody můžete v legendě schovat a zase zobrazit. Pod mapou je k tomu <a href="#vyvoj">krátké vyprávění</a>.</p>
+  <div id="mapa-top"><FamilyMap height="calc(100vh - 290px)" timeline /></div>
   <p class="small muted">Polohy obcí jsou z OpenStreetMap. Průhledná kulička s čárkovaným okrajem znamená, že to zatím jen předpokládáme.</p>
+
+  <section class="mapa-pribeh" id="vyvoj">
+    <h2>{pribeh.nadpis}</h2>
+    <p class="lead">{pribeh.uvod}</p>
+    {pribeh.oddily.map((o) => (
+      <div class="mp-oddil">
+        <h3>{o.h}</h3>
+        {o.p.map((t) => <p>{t}</p>)}
+        <button type="button" class="btn mp-rok" data-rok={o.rok}>Ukázat mapu v roce {o.rok} ↑</button>
+      </div>
+    ))}
+  </section>
 </Base>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.mp-rok').forEach((b) => b.addEventListener('click', () => {
+    const range = document.querySelector<HTMLInputElement>('.fmap-year');
+    if (!range) return;
+    range.value = b.dataset.rok!;
+    range.dispatchEvent(new Event('input'));
+    document.getElementById('mapa-top')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }));
+</script>
+
+<style>
+  #mapa-top { scroll-margin-top: 90px; }
+  .mapa-pribeh { max-width: 46rem; margin-top: 2.5rem; }
+  .mp-oddil { border-left: 3px solid var(--line); padding: .2rem 0 .8rem 1rem; margin: 1.4rem 0; }
+  .mp-oddil h3 { margin-top: 0; }
+  .mp-rok { font-size: .9rem; }
+</style>

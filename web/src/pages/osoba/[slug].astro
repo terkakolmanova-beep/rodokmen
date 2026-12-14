@@ -70,7 +70,14 @@ const friendly = (f) => { const m = f.match(/^([*×†])\s*(.*)$/); if (m) retur
     <section class="pribeh-osoby">
       <h2>{pribeh.nadpis}</h2>
       <p class="lead">{pribeh.uvod}</p>
-      {pribeh.oddily.map((o) => (<><h3>{o.h}</h3>{o.p.map((t) => <p>{t}</p>)}</>))}
+      {pribeh.oddily.map((o) => (<><h3>{o.h}</h3>{o.p.map((t) => <p>{t}</p>)}
+        {o.obr && (
+          <div class="pribeh-obr">
+            {o.obr.map((g) => (
+              <a href={g.src} target="_blank" rel="noopener"><img src={g.src} alt={g.cap} loading="lazy" /><span>{g.cap}</span></a>
+            ))}
+          </div>
+        )}</>))}
       {pribeh.galerie && (
         <div class="dok-galerie">
           {pribeh.galerie.map((g) => (
@@ -135,6 +142,9 @@ const friendly = (f) => { const m = f.match(/^([*×†])\s*(.*)$/); if (m) retur
 <style>
   .pribeh-osoby { clear: both; margin: 1.6rem 0; }
   .pribeh-osoby h3 { margin: 1.3rem 0 .4rem; color: var(--accent); }
+  .pribeh-obr { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: .9rem; margin: .8rem 0 1.6rem; }
+  .pribeh-obr a { text-decoration: none; color: var(--muted); font-size: .8rem; line-height: 1.3; }
+  .pribeh-obr img { width: 100%; height: 200px; object-fit: cover; object-position: center top; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,.15); display: block; margin-bottom: .3rem; }
   .dok-galerie { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .8rem; margin: 1.2rem 0; }
   .dok-galerie a { text-decoration: none; color: var(--muted); font-size: .8rem; line-height: 1.3; }
   .dok-galerie img { width: 100%; aspect-ratio: 3/4; object-fit: cover; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,.15); display: block; margin-bottom: .3rem; }

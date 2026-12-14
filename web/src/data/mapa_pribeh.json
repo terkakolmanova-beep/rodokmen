@@ -1,0 +1,21 @@
+{
+ "nadpis": "Jak se rodina během staletí stěhovala",
+ "uvod": "Mapa ukazuje, kde naši předci žili, a posuvník pod ní, kdy tam žili. Tady je k tomu krátké vyprávění. U každé části je tlačítko, které mapu nastaví na daný rok.",
+ "oddily": [
+  {"rok": 1785, "h": "Vesnice kolem Pardubic a Hradce (18. století)",
+   "p": ["Nejstarší záznamy, které máme, pocházejí z druhé poloviny 18. století a skoro všechny z Polabí mezi Pardubicemi a Hradcem Králové. Kolmanovi předci žili v Živanicích u Bohdanče a v Kunčicích, Kuklovi v Chotči a v Přepychách, Žabkovi v městečku Nechanice. Byli to sedláci, chalupníci a podruzi, ve městečkách řemeslníci.",
+    "Tehdy se lidé stěhovali málo. Za ženou nebo za mužem se chodilo do sousední vesnice, nanejvýš pár hodin cesty pěšky. Proto se na mapě v té době kuličky drží v malém shluku."]},
+  {"rok": 1835, "h": "Osm rodů, osm krajů (první polovina 19. století)",
+   "p": ["Na začátku 19. století už vidíme všechny větve a jsou rozeseté po celé zemi. Jadrní žili na Vysočině v Křižánkách a Českých Milovech, na pomezí Čech a Moravy. Soukupovi na Pelhřimovsku v Metánově, Bendákovi a Žákovi u Hradce v Osicích, Babicích a Kratonohách, Šomegovi a Švajčiakovi až na Slovensku v Liptovské Osadě.",
+    "Každá rodina přitom pořád žila v okruhu několika sousedních vesnic. Kolmanovi se posunuli jen o kousek, když se Matěj Kolman z Břehů v roce 1836 přiženil do Živanic."]},
+  {"rok": 1880, "h": "Za prací do měst a továren (druhá polovina 19. století)",
+   "p": ["Po zrušení roboty v roce 1848 se lidé mohli volně stěhovat a začali odcházet tam, kde byla práce. Jilmovi se usadili v Kladně, kde rostly doly a železárny. Žabkovi odešli z Nechanic do Rosic nad Labem, kde František dělal dozorce v cukrové rafinerii. Václav Jadrný odešel z Vysočiny za prací do Kaliště u Ústí nad Orlicí.",
+    "Machartovi žili na Šumavě kolem Prachatic, v Jelemku, Žernovicích a Nebahovech. Kuklovi se z vesnic přesunuli do Sezemic a do Pardubic."]},
+  {"rok": 1930, "h": "Války a dlouhé cesty (první polovina 20. století)",
+   "p": ["Ve 20. století se cesty prodloužily. Jan Kolman strávil mládí u námořnictva na Jadranu a po válce se usadil v Rosicích. Magdaléna a Cyril Šomegovi odešli z Liptova za prací do belgických dolů, kde se jim v roce 1930 v Haine-Saint-Paul narodil syn Emil Štefan. Isabella Swětková se narodila ve Stalingradu a za války ji odvezli na nucené práce do Německa. Od roku 1945 pracovala v Semtíně u Pardubic.",
+    "Machartovi a Soukupovi se mezitím přesunuli do středních Čech, do Račic a Zbečna. Ludmila Machartová se narodila v roce 1934 na Křivoklátě a její maminka Ludmila později žila v domku ve Zdechovicích. Bendákovi si v roce 1928 koupili domek v Pouchově u Hradce Králové."]},
+  {"rok": 1975, "h": "Všechno se sbíhá v Pardubicích (po roce 1945)",
+   "p": ["Po válce se většina větví sešla v Pardubicích a okolí. Kolmanovi bydleli v Rosicích, v Semtíně a v Pardubicích. Jadrní a Kuklovi bydleli přímo ve městě, a tak se tu v roce 1964 vzali Miroslav Kolman a Eliška Jadrná.",
+    "Pavel Jilma se narodil v roce 1953 v Kladně. V roce 1971 si v Pardubicích vzal Alenu Machartovou, která bydlela ve Zdechovicích. Tím se tátova i maminčina strana rodokmenu dostaly na jedno místo. Rodiny, které kdysi žily od Šumavy po Liptov, mají dnes domov v Pardubicích."]}
+ ]
+}
