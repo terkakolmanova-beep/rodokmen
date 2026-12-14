@@ -12,13 +12,19 @@ import pribeh from '../data/mapa_pribeh.json';
   <section class="mapa-pribeh" id="vyvoj">
     <h2>{pribeh.nadpis}</h2>
     <p class="lead">{pribeh.uvod}</p>
+    <div class="mp-tl">
     {pribeh.oddily.map((o) => (
-      <div class="mp-oddil">
+      <div class="mp-item">
+        <span class="mp-obdobi">{o.obdobi}</span>
         <h3>{o.h}</h3>
         {o.p.map((t) => <p>{t}</p>)}
+        <ul class="mp-mil">
+          {o.milniky.map(([y, t]) => <li><span class="mp-y">{y}</span>{t}</li>)}
+        </ul>
         <button type="button" class="btn mp-rok" data-rok={o.rok}>Ukázat mapu v roce {o.rok} ↑</button>
       </div>
     ))}
+    </div>
     <div class="mp-oddil mp-pocty">
       <h3>{pribeh.pocty.h}</h3>
       {pribeh.pocty.p.map((t) => <p>{t}</p>)}
@@ -44,6 +50,18 @@ import pribeh from '../data/mapa_pribeh.json';
 <style>
   #mapa-top { scroll-margin-top: 90px; }
   .mapa-pribeh { margin-top: 2.5rem; max-width: 62rem; }
+  .mp-tl { --g: 8.5rem; --l: 7rem; position: relative; padding-left: var(--g); margin-top: 1.5rem; }
+  .mp-tl::before { content: ''; position: absolute; left: var(--l); top: .4rem; bottom: 1rem; width: 3px; background: linear-gradient(var(--accent), var(--ochre, #b98a2e)); border-radius: 2px; }
+  .mp-item { position: relative; margin: 0 0 2.4rem; }
+  .mp-item::before { content: ''; position: absolute; left: calc(var(--l) - var(--g) + 1.5px - 9px); top: .3rem; width: 18px; height: 18px; border-radius: 50%; background: var(--accent); border: 3px solid var(--bg, #f1f0e8); box-shadow: 0 0 0 2px var(--accent); }
+  .mp-obdobi { position: absolute; left: calc(-1 * var(--g)); width: calc(var(--l) - .9rem); text-align: right; top: .25rem; font-weight: 700; color: var(--accent); font-size: .95rem; line-height: 1.2; }
+  .mp-item h3 { margin-top: 0; }
+  .mp-mil { list-style: none; padding: 0; margin: .9rem 0 1rem; }
+  .mp-mil li { position: relative; margin: .3rem 0; font-size: .95rem; }
+  .mp-mil li::before { content: ''; position: absolute; left: calc(var(--l) - var(--g) + 1.5px - 5px); top: .45rem; width: 10px; height: 10px; border-radius: 50%; background: var(--bg, #f1f0e8); border: 2px solid var(--accent); box-sizing: border-box; }
+  .mp-y { position: absolute; left: calc(-1 * var(--g)); width: calc(var(--l) - .9rem); text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; font-size: .88rem; }
+  .mp-pocty { margin-top: 1rem; }
+  @media (max-width: 560px) { .mp-tl { --g: 4.6rem; --l: 3.6rem; } .mp-obdobi { font-size: .72rem; } .mp-y { font-size: .75rem; } }
   .mp-gen { display: grid; gap: .35rem; margin: .8rem 0 0; }
   .mp-row { display: grid; grid-template-columns: 11rem 1fr 7rem; gap: .8rem; align-items: center; font-size: .92rem; }
   .mp-bar { background: var(--accent-soft); border-radius: 4px; height: .8rem; overflow: hidden; }
