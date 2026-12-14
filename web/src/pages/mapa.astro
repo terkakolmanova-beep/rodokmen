@@ -12,6 +12,7 @@ import pribeh from '../data/mapa_pribeh.json';
   <section class="mapa-pribeh" id="vyvoj">
     <h2>{pribeh.nadpis}</h2>
     <p class="lead">{pribeh.uvod}</p>
+    <div class="mp-grid">
     {pribeh.oddily.map((o) => (
       <div class="mp-oddil">
         <h3>{o.h}</h3>
@@ -19,6 +20,7 @@ import pribeh from '../data/mapa_pribeh.json';
         <button type="button" class="btn mp-rok" data-rok={o.rok}>Ukázat mapu v roce {o.rok} ↑</button>
       </div>
     ))}
+    </div>
   </section>
 </Base>
 
@@ -34,7 +36,8 @@ import pribeh from '../data/mapa_pribeh.json';
 
 <style>
   #mapa-top { scroll-margin-top: 90px; }
-  .mapa-pribeh { max-width: 46rem; margin-top: 2.5rem; }
+  .mapa-pribeh { margin-top: 2.5rem; }
+  .mp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 0 2rem; }
   .mp-oddil { border-left: 3px solid var(--line); padding: .2rem 0 .8rem 1rem; margin: 1.4rem 0; }
   .mp-oddil h3 { margin-top: 0; }
   .mp-rok { font-size: .9rem; }
