@@ -14,13 +14,14 @@ const names = {};
 for (const pl of site.places) for (const l of pl.lines) for (const s of l.people) names[s] = [people[s].name, people[s].years, href.person(s)];
 const fy = {};
 for (const s of Object.keys(names)) fy[s] = firstYear(people[s]);
+const minY = Math.min(1700, Math.floor(Math.min(...Object.values(fy).filter((y) => typeof y === 'number' && y > 1000)) / 10) * 10);
 const payload = JSON.stringify({ places: site.places, lines, names, compact, zeme, fy, timeline });
 ---
 <div class="fmap" style={`height:${height}`} data-map={payload}></div>
 {timeline && (
   <div class="fmap-time">
     <button type="button" class="fmap-play">▶ Přehrát</button>
-    <input type="range" class="fmap-year" min="1700" max="2026" value="2026" step="1" aria-label="Rok" />
+    <input type="range" class="fmap-year" min={minY} max="2026" value="2026" step="1" aria-label="Rok" />
     <output class="fmap-yearout">2026</output>
     <span class="fmap-yearinfo small muted"></span>
   </div>

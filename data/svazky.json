@@ -858,5 +858,782 @@
   "svazek": "Bohutín, N (1820–1830)",
   "popis": "římskokatolická matrika narozených fary Bohutín („Kniha pokřtěných“), zápisy obcí chronologicky",
   "url": ""
+ },
+ "db369eb6": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 8493 (poř.č. 532), 1898-1939",
+  "popis": "Z Brandýs nad Orlicí 1898–1939 (sign. 8493)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/db369eb6-44ea-4926-a5a1-9e3e60b4dd84"
+ },
+ "mza5475": {
+  "archiv": "Moravský zemský archiv v Brně",
+  "portal": "Acta Publica",
+  "svazek": "Herálec N 1842–1875, kniha 15571; části: Herálec 1–102, Moravské Křižánky 102–144, Moravská Svratka 145–155 …; rejstřík N Herálec 1790–1924 = kniha 15584 (detail 978), N = sn. 48–189, K 1848–1858 = sn. 103",
+  "popis": "N Herálec 1842–1875 (MZA",
+  "url": "https://www.mza.cz/actapublica/matrika/detail/5475?image=216000010-000253-003380-000000-015571-000000-00-B08566-01140.jp2"
+ },
+ "mza7108": {
+  "archiv": "Moravský zemský archiv v Brně",
+  "portal": "Acta Publica",
+  "svazek": "Svratka N 1845–1860, kniha 16279 (5 obcí); části: Chlumětín 2–44, České Milovy 45–53 a 68–128, Česká Cikánka 54–67 a 168–170, České Křižánky 129–161 (1849–), Karlštejn 162–167",
+  "popis": "MZA",
+  "url": "https://www.mza.cz/actapublica/matrika/detail/7108?image=216000010-000253-003380-000000-016279-000000-00-B07316-01300.jp2"
+ },
+ "1a8015ee": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1423 (poř.č. 5584), 1797-1821",
+  "popis": "N Kunětice 1797–1821 (sign. 1423)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/1a8015ee-282a-485a-a49a-26d742c74817"
+ },
+ "a6f4997a": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 6576 (poř.č. 5932), 1841-1900",
+  "popis": "Rejstřík zemřelých fary Bohdaneč 1841–1900 (sign. 6576)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/a6f4997a-d805-4f9f-a92e-df820ecf22b5"
+ },
+ "49cd01f1": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 108-8005 (poř.č. 7726), 4.1898-7.1930",
+  "popis": "Z Nechanice 4/1898–7/1930 (sign. 108-8005)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/49cd01f1-6fd4-48d3-9868-9c484408d6fa"
+ },
+ "mza5539": {
+  "archiv": "Moravský zemský archiv v Brně",
+  "portal": "Acta Publica",
+  "svazek": "Herálec, kniha č. 15576, O 1790–1834",
+  "popis": "O Herálec 1790–1834 (MZA",
+  "url": "https://www.mza.cz/actapublica/matrika/detail/5539?image=216000010-000253-003380-000000-015576-000000-00-B08018-00600.jp2"
+ },
+ "mza7113": {
+  "archiv": "Moravský zemský archiv v Brně",
+  "portal": "Acta Publica",
+  "svazek": "Svratka O 1820–1867, kniha 16290; části: Svratka 2–51, Svratouch 52–106, Chlumětín 107–125, Č. Cikánka 126–131, Karlštejn 132–134, Č. Křižánky 135–147, Č. Milovy 148–156, Herálecká Huť 157–162",
+  "popis": "O Svratka 1820–1867 (MZA",
+  "url": "https://www.mza.cz/actapublica/matrika/detail/7113?image=216000010-000253-003380-000000-016290-000000-00-B07321-01460.jp2"
+ },
+ "f27c4a14": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1424 (poř.č. 5585), 1821-1842",
+  "popis": "N fara Kunětice 1821–1842 (sign. 1424)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/f27c4a14-5a38-4581-83ae-69a77b2cd3d4"
+ },
+ "da8200c4": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1522 (poř.č. 8447), 1832-1862",
+  "popis": "O Pardubice 1832–1862 (sign. 1522)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/da8200c4-768e-4686-b5b5-3341d2bbaac4"
+ },
+ "f761e077": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1484 (poř.č. 10604), 8.1820-3.1866",
+  "popis": "N Libišany 1820–1866 (sign. 1484",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/f761e077-c608-4c15-8149-4667b3c1aa74"
+ },
+ "5c4f06a2": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1557 (poř.č. 10130), 1796-1851",
+  "popis": "O Sezemice – vsi 1796–1851 (sign. 1557)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/5c4f06a2-857c-4670-80fd-5d142c425352"
+ },
+ "2f5ea8da": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1551 (poř.č. 10119), 1792-1838",
+  "popis": "N Počaply",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/2f5ea8da-2213-41a9-bdf4-9686fe213a49"
+ },
+ "5fcc2507": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1562 (poř.č. 10595), 1785-1826",
+  "popis": "N Staré Ždánice 1785–1826 (sign. 1562)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/5fcc2507-5809-4f72-bd48-f14acbf29fe2"
+ },
+ "28ffee55": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1426 (poř.č. 5596), 1785-1821",
+  "popis": "O Kunětice 1785–1821 (sign. 1426)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/28ffee55-b62f-4998-8adf-6b59c93313d4"
+ },
+ "53b9e44f": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1422 (poř.č. 5583), 1785-1797",
+  "popis": "N Kunětice 1785–1797 (sign. 1422)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/53b9e44f-8ea9-42fa-ac5a-1ad36aef19b0"
+ },
+ "d1c6f748": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1383 (poř.č. 5888), 1820-1840",
+  "popis": "N Živanice aj. 1820–1840 (sign. 1383)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/d1c6f748-a3f0-4b7b-926b-eb9f1fe426a0"
+ },
+ "b1d31fe0": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 417 (poř.č. 1562), 1765-1791",
+  "popis": "NOZ fara Dašice 1765–1791 (sign. 417)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/b1d31fe0-a363-43cf-aa61-8f999ad771c4"
+ },
+ "a40bcfa6": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1379 (poř.č. 5885), 1785-1800",
+  "popis": "N Živanice aj. 1785–1800 (sign. 1379)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/a40bcfa6-382f-4fd0-a531-e29bc1f9203a"
+ },
+ "6e7cf1fe": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 122-7 (poř.č. 8312), 1785-1837",
+  "popis": "O Osice aj. 1785–1837 (sign. 122-7)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/6e7cf1fe-f097-4f15-a34a-f5ab2af20cff"
+ },
+ "b6348411": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 108-13 (poř.č. 7713), 1834-11.1845",
+  "popis": "O Nechanice 1834–11/1845 (sign. 108-13)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/b6348411-eb1f-4c49-a87c-d09f7daad31e"
+ },
+ "bd57ecd6": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 108-3641 (poř.č. 7724), 1846-1944",
+  "popis": "Z Nechanice 1846–1944 (sign. 108-3641)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/bd57ecd6-dea9-4944-9bb5-b45a5517e3f0"
+ },
+ "52a8d75c": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 108-16 (poř.č. 7722), 1834-7.1844",
+  "popis": "Z Nechanice 1834–7/1844 (sign. 108-16)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/52a8d75c-e17c-4f43-8c94-a923bf85d62f"
+ },
+ "a02aee83": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 42-8 (poř.č. 2850), 1798-1812",
+  "popis": "N Smiřice aj. 1798–1812 (sign. 42-8)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/a02aee83-9674-44ba-b7c5-018298c47903"
+ },
+ "21951eef": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 42-21 (poř.č. 2870), 1812-1853",
+  "popis": "O Smiřice 1812–1853 (sign. 42-21)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/21951eef-82f8-4c0b-a786-458f548b01be"
+ },
+ "2144d661": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1-2 (poř.č. 9), 1804-1836",
+  "popis": "N Babice",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/2144d661-449d-482e-bb2e-56725c4e0689"
+ },
+ "eff36f11": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1838 (poř.č. 9335), 1823-1836",
+  "popis": "N Rohovládova Bělá aj. 1823–1836 (sign. 1838)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/eff36f11-712e-4329-8d1c-58bed81ff302"
+ },
+ "ac79704c": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1132 (poř.č. 5703), 1773-1787",
+  "popis": "NZ Lanškroun 1773–1787 (sign. 1132)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/ac79704c-5ef3-4d49-961e-ae599f57360f"
+ },
+ "6c1c8b64": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1429 (poř.č. 5605), 1785-1821",
+  "popis": "Z fara Kunětice 1785–1821 (sign. 1429)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/6c1c8b64-d512-4024-91d6-4347af4ad643"
+ },
+ "407a78b7": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1427 (poř.č. 5597), 1822-1846",
+  "popis": "O fara Kunětice 1822–1846 (sign. 1427)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/407a78b7-7d94-4b60-a9e2-adbd64916b09"
+ },
+ "5cfa5bf7": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 2625 (poř.č. 5607), 1837-1874",
+  "popis": "Z fara Kunětice 1837–1874 (sign. 2625)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/5cfa5bf7-c8ac-4316-bac9-46eec227f8bb"
+ },
+ "1de4944a": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1428 (poř.č. 5598), 1843-1868",
+  "popis": "O fara Kunětice 1843–1868 (sign. 1428)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/1de4944a-5e55-4aca-b74f-d18b8b572e81"
+ },
+ "6773a988": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1497 (poř.č. 8400), 1784-1798",
+  "popis": "N Pardubice 1784–1798 (sign. 1497)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/6773a988-68e4-478f-896a-99497a732b84"
+ },
+ "18dc0785": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1549 (poř.č. 10113), 1785-1814",
+  "popis": "N Sezemice 1785–1814 (sign. 1549)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/18dc0785-04e3-42ed-a9cd-f9e296ce632a"
+ },
+ "d29808b8": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 521 (poř.č. 3127), 1801-1832",
+  "popis": "N Dolní a Horní Roveň",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/d29808b8-68a9-4344-976c-9401edf4923f"
+ },
+ "a7a86eda": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 424 (poř.č. 1573), 1784-1836",
+  "popis": "N/O/Z Komárov 1784–1836 (sign. 424",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/a7a86eda-6cfe-4f07-a76b-34cd2c64954d"
+ },
+ "2167e491": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 2153 (poř.č. 4236), 1784-1800",
+  "popis": "N Chroustovice 1784–1800 (sign. 2153)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/2167e491-6594-499e-ae6a-3ac035a74639"
+ },
+ "f2f015cf": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 2154 (poř.č. 4237), 1801-1830",
+  "popis": "N Chroustovice 1801–1830 (sign. 2154)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/f2f015cf-3be6-4319-83b0-1111101e04e9"
+ },
+ "27ecee7d": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1567 (poř.č. 10606), 1785-1830",
+  "popis": "O Staré Ždánice 1785–1830 (sign. 1567)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/27ecee7d-3e12-46b4-a5ec-2e6a3b84f94b"
+ },
+ "975b9add": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1561 (poř.č. 10593), 1756-1784",
+  "popis": "N/Z/O Staré Ždánice 1756–1784 (sign. 1561)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/975b9add-7ee4-4a40-adc3-51ed9d82b5ef"
+ },
+ "5418d9bc": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1376 (poř.č. 5881), 1747-1765",
+  "popis": "N/Z/O Lázně Bohdaneč 1747–1765 (sign. 1376)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/5418d9bc-af6b-4cd5-adc4-46d21e586c90"
+ },
+ "68323fca": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1554 (poř.č. 10124), 1741-1784",
+  "popis": "Z/O Sezemice 1741–1784 (sign. 1554)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/68323fca-6c1d-4299-94cd-5c2d3231dccc"
+ },
+ "c8627f6e": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1548 (poř.č. 10112), 1741-1784",
+  "popis": "N Sezemice 1741–1784 (sign. 1548)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/c8627f6e-e3a5-4c06-9949-25ad7c3cad39"
+ },
+ "c6865786": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1386 (poř.č. 5900), 1771-11.1784",
+  "popis": "O fara Bohdaneč 1771–1784 (sign. 1386)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/c6865786-3668-4bd8-8cea-d9223e04f053"
+ },
+ "5addac57": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 415 (poř.č. 1560), 1711-1764",
+  "popis": "NOZ fara Dašice 1711–1764 (sign. 415)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/5addac57-3c22-4eae-999c-d561f393cc37"
+ },
+ "0022b5b8": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 416 (poř.č. 1561), 1765-7.1787",
+  "popis": "N fara Dašice 1765–7/1787 (sign. 416)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/0022b5b8-c7bb-4a7b-bb61-392183e99ef2"
+ },
+ "e3ef2fbd": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 122-3 (poř.č. 8300), 1756-1784",
+  "popis": "N/O/Z Osice aj. 1756–1784 (sign. 122-3)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/e3ef2fbd-44fa-4b85-94ab-1e79733b1dbb"
+ },
+ "8156395c": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 122-6767 (poř.č. 8316), 1785-1879",
+  "popis": "Z Osice aj. 1785–1879 (sign. 122-6767)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/8156395c-9254-4aaf-8836-0fb912a775e8"
+ },
+ "40862a5d": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 108-15 (poř.č. 7721), 11.1809-1833",
+  "popis": "Z Nechanice 11/1809–1833 (sign. 108-15)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/40862a5d-ebf5-469d-b164-a94ccfa5c0c7"
+ },
+ "48b72a27": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 108-3 (poř.č. 7696), 1730-1762",
+  "popis": "N Nechanice 1730–1762 (sign. 108-3)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/48b72a27-af9b-4016-b35c-280abbc6ab4e"
+ },
+ "92a484fc": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 42-20 (poř.č. 2869), 1784-1812",
+  "popis": "O Smiřice 1784–1812 (sign. 42-20)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/92a484fc-a739-4d2e-b189-43fe70148023"
+ },
+ "1768af81": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 88-9 (poř.č. 6110), 1714-1767",
+  "popis": "N/Z/O filiálka Boharyně 1714–1767 (sign. 88-9)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/1768af81-cf52-4bba-b91f-8a532b844cbc"
+ },
+ "b1729d27": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 7-4 (poř.č. 284), 1787-1815",
+  "popis": "O Boharyně aj. 1787–1815 (sign. 7-4)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/b1729d27-ca12-4ba7-96b7-5315a98d7528"
+ },
+ "882de7f7": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 7-6 (poř.č. 287), 1787-1815",
+  "popis": "Z Boharyně aj. 1787–1815 (sign. 7-6)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/882de7f7-6cc7-4d52-b200-dd14766a5270"
+ },
+ "45e34012": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 108-14 (poř.č. 7720), 1784-1809",
+  "popis": "Z Nechanice aj. 1784–1809 (sign. 108-14)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/45e34012-5c4b-4629-a127-600ac916c8dc"
+ },
+ "837e62b3": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 108-6 (poř.č. 7699), 11.1809-1822",
+  "popis": "N Nechanice 11/1809–1822 (sign. 108-6)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/837e62b3-074c-4187-9e7f-a0c694147bdd"
+ },
+ "93abb79b": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 115-8 (poř.č. 8001), 1784-1796",
+  "popis": "N Nový Bydžov 1784–1796 (sign. 115-8)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/93abb79b-a034-4d72-8d2d-7361697d4167"
+ },
+ "eb50971a": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1130 (poř.č. 5701), 1735-1758",
+  "popis": "N/Z/O Lanškroun 1735–1758 (sign. 1130)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/eb50971a-7d2f-4a5b-bfab-6cf420d6b93d"
+ },
+ "7fe2547d": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1131 (poř.č. 5702), 1759-1772",
+  "popis": "N/Z/O Lanškroun 1759–1772 (sign. 1131)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/7fe2547d-86ab-45f7-8a64-52284f8b01f6"
+ },
+ "ff734f74": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1518 (poř.č. 8445), 1784-1807",
+  "popis": "O Pardubice 1784–1807 (sign. 1518)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/ff734f74-cff4-4158-8345-65a3fafd5964"
+ },
+ "be64d6ae": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1499 (poř.č. 8401), 1798-1807",
+  "popis": "N Pardubice 1798–1807 (sign. 1499)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/be64d6ae-4e2c-4211-bcbc-2ea8c94053cd"
+ },
+ "868d8059": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1495 (poř.č. 8397), 1766-1778",
+  "popis": "N Pardubice 1766–1778 (sign. 1495)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/868d8059-ac05-49fa-913e-1b44d2887b28"
+ },
+ "4979c036": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1478 (poř.č. 8197), 1769-1784",
+  "popis": "N/O/Z Opatovice nad Labem 1769–1784 (sign. 1478)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/4979c036-23bb-4932-852a-fe20cd8ac2e4"
+ },
+ "f62f7ac6": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 51-8 (poř.č. 3511), 1753-1770",
+  "popis": "N/O/Z Hradec Králové 1753–1770 (sign. 51-8)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/f62f7ac6-03f6-4e49-9fed-5a912b47c5a9"
+ },
+ "325d5046": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1804 (poř.č. 9116), 9.1773-4.1784",
+  "popis": "N Přelouč 1773–1784 (sign. 1804)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/325d5046-6391-4afa-8b83-a50f979d2e25"
+ },
+ "d8cdf2e7": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 517 (poř.č. 3122), 1706-1780",
+  "popis": "N/O/Z Horní Roveň 1706–1780 (sign. 517)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/d8cdf2e7-3972-478e-a29b-616801efa265"
+ },
+ "8e10fffd": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 527 (poř.č. 3146), 1785-1835",
+  "popis": "Z Horní Roveň 1785–1835 (sign. 527)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/8e10fffd-3f46-474f-a8cf-6083ea66551d"
+ },
+ "ef81337f": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 930 (poř.č. 4189), 1784-1804",
+  "popis": "O Chrast 1784–1804 (sign. 930)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/ef81337f-0da4-43ba-8012-201cddf17c5c"
+ },
+ "e725ddab": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 919 (poř.č. 4166), 1784-1792",
+  "popis": "N Chrast 1784–1792 (sign. 919)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/e725ddab-6cc4-416f-9ef3-bb2b95c77372"
+ },
+ "cd464ee8": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 2151 (poř.č. 4234), 1742-1778",
+  "popis": "N/O/Z Chroustovice 1742–1778 (sign. 2151)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/cd464ee8-4216-4e03-9c35-c519aae58d7a"
+ },
+ "2da47200": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 2158 (poř.č. 4247), 1784-1800",
+  "popis": "O Chroustovice 1784–1800 (sign. 2158)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/2da47200-5978-4bb8-a74e-64e810246fad"
+ },
+ "5396b7be": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1412 (poř.č. 4755), 1784-1800",
+  "popis": "N Jezbořice 1784–1800 (sign. 1412)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/5396b7be-5bb8-4fcc-b74e-d8c27fce7d2e"
+ },
+ "54db01a8": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 122-2 (poř.č. 8299), 1740-1755",
+  "popis": "N/O/Z Osice 1740–1755 (sign. 122-2)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/54db01a8-8643-417c-913c-24120bea8f4e"
+ },
+ "cd5fca4f": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1517 (poř.č. 8444), 2.1737-10.1784",
+  "popis": "O Pardubice 1737–1784 (sign. 1517)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/cd5fca4f-3a4d-4849-b8c6-41eab60f22d8"
+ },
+ "711eb978": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1493 (poř.č. 8396), 1737-2.1766",
+  "popis": "N Pardubice 1737–1766 (sign. 1493)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/711eb978-8cf1-45ec-a0db-2d300dbb2cc2"
+ },
+ "dc158181": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1802 (poř.č. 9114), 1729-1752",
+  "popis": "N/Z/O Přelouč 1729–1752 (sign. 1802)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/dc158181-d937-4ad5-aca7-c06863948496"
+ },
+ "a1eb62e1": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1375 (poř.č. 5880), 1716-1747",
+  "popis": "N/O/Z Rohovládova Bělá 1716–1747 (sign. 1375)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/a1eb62e1-5a4c-4f06-877d-446616425dd7"
+ },
+ "13375c8e": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1547 (poř.č. 10111), 1700-1740",
+  "popis": "N/O/Z Sezemice 1700–1740 (sign. 1547)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/13375c8e-3f1c-48a2-af1b-2227d72df26a"
+ },
+ "732fed7f": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 51-5 (poř.č. 3508), 1715-1733",
+  "popis": "N/O/Z Hradec Králové 1715–1733 (sign. 51-5)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/732fed7f-a0ea-4bcd-8365-b5632f386054"
+ },
+ "a7ff77e1": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 428 (poř.č. 1578), 1784-1836",
+  "popis": "NOZ Lány u Dašic 1784–1836 (sign. 428)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/a7ff77e1-2bbc-428d-9ef5-da487df376b6"
+ },
+ "1146592b": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1392 (poř.č. 5916), 1785-1810",
+  "popis": "Z Nerad",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/1146592b-67ad-4259-b1aa-ab1b723261df"
+ },
+ "0533ab83": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 122-1 (poř.č. 8298), 1653-1739",
+  "popis": "N/O/Z Osice 1653–1739 (sign. 122-1)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/0533ab83-5811-4d76-81c6-f6d57379d159"
+ },
+ "d6a16708": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 115-6 (poř.č. 7999), 1752-1774",
+  "popis": "N/O Nový Bydžov 1752–1774 (sign. 115-6)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/d6a16708-3a03-4cef-bd29-2f4d55fbce61"
+ },
+ "b56a0681": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 125-10 (poř.č. 8592), 1784-1797",
+  "popis": "O Petrovice 1784–1797 (sign. 125-10)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/b56a0681-db56-46a7-98fd-a4787b3c1efc"
+ },
+ "f158817d": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1492 (poř.č. 8395), 1702-1736",
+  "popis": "N Pardubice 1702–1736 (sign. 1492)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/f158817d-7eba-4cfa-8e2e-0c0015cd5d88"
+ },
+ "2ea18431": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1411 (poř.č. 4754), 1769-4.1784",
+  "popis": "N/O/Z Jezbořice 1769–1784 (sign. 1411)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/2ea18431-ee11-4e6d-b47c-5a2e495e5cf4"
+ },
+ "2d611a32": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1453 (poř.č. 7006), 1737-1755",
+  "popis": "N Mikulovice 1737–1755 (sign. 1453)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/2d611a32-ea26-42be-83b7-e3c5c961190a"
+ },
+ "ef164d17": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1803 (poř.č. 9115), 1750-1773",
+  "popis": "N/O/Z Přelouč 1750–1773 (sign. 1803)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/ef164d17-3e91-4128-a397-30214135d93f"
+ },
+ "767f132a": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 915 (poř.č. 4163), 1709-1743",
+  "popis": "N/O/Z Chrast 1709–1743 (sign. 915)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/767f132a-516b-4bc0-9d59-105e90d5566e"
+ },
+ "971bbf29": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 916 (poř.č. 4164), 1744-1784",
+  "popis": "N/O/Z Chrast 1744–1784 (sign. 916)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/971bbf29-aead-48a3-9d92-693cbf6c0f88"
+ },
+ "71ba947e": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 2150 (poř.č. 4233), 1712-1742",
+  "popis": "N/O/Z Chroustovice 1712–1742 (sign. 2150)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/71ba947e-1150-4b84-8ee1-0ebc9795db91"
+ },
+ "6eb6db26": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 108-2 (poř.č. 7695), 1705-1729",
+  "popis": "N/Z/O Nechanice 1705–1729 (sign. 108-2)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/6eb6db26-2aac-4b9c-8821-bf4979291435"
+ },
+ "5c6c8442": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 115-5 (poř.č. 7998), 1728-1751",
+  "popis": "N/O/Z Nový Bydžov 1728–1751 (sign. 115-5)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/5c6c8442-b43f-4888-b0bb-23c7ebe5ebf9"
+ },
+ "82e4b964": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1516 (poř.č. 8443), 1702-1736",
+  "popis": "O/Z Pardubice 1702–1736 (sign. 1516)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/82e4b964-8c46-4f19-8b92-4bacc714907c"
+ },
+ "fd79d456": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 51-3 (poř.č. 3506), 1690-1702",
+  "popis": "N/O/Z Hradec Králové 1690–1702 (sign. 51-3)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/fd79d456-c92b-4bb6-a942-844acaf69e8b"
+ },
+ "ea3178de": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 51-1 (poř.č. 3504), 1667-1679",
+  "popis": "N/O Hradec Králové 1667–1679 (sign. 51-1)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/ea3178de-4e7a-459c-aa6c-2c4bc9de0986"
+ },
+ "c240c192": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 51-4 (poř.č. 3507), 1700-1714",
+  "popis": "N/O/Z Hradec Králové 1700–1714 (sign. 51-4)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/c240c192-cecd-45e4-975c-a317ffbb5bd5"
+ },
+ "a926a7da": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 51-7 (poř.č. 3510), 1734-1753",
+  "popis": "N/O/Z Hradec Králové 1734–1753 (sign. 51-7)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/a926a7da-8edf-4145-b2ff-f25d6f84301b"
+ },
+ "7e221298": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1452 (poř.č. 7005), 1720-1737",
+  "popis": "N Mikulovice 1720–1737 (sign. 1452)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/7e221298-4d28-4e1c-8bc3-461b205dcbff"
+ },
+ "7bb731ba": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1444 (poř.č. 5803), 1797-1819",
+  "popis": "Z Lány na Důlku 1797–1819 (sign. 1444)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/7bb731ba-1352-4eec-994b-681c11dfa6f1"
+ },
+ "9ee4db97": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 2149 (poř.č. 4232), 1665-1711",
+  "popis": "N/O/Z Chroustovice 1665–1711 (sign. 2149)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/9ee4db97-3991-44a3-9adc-5f343b4d7205"
+ },
+ "72dd79fe": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1490 (poř.č. 8392), 1633-1702",
+  "popis": "N/O/Z Pardubice 1633–1702 (sign. 1490)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/72dd79fe-4df6-48d6-b467-f6fe90ca5013"
+ },
+ "58ba4171": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 108-1 (poř.č. 7694), 1678-1704",
+  "popis": "N/Z/O Nechanice 1678–1704 (sign. 108-1)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/58ba4171-d490-41e5-bd76-05c40fd5392a"
+ },
+ "1e0da61f": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 115-3 (poř.č. 7996), 1679-1711",
+  "popis": "N/O/Z Nový Bydžov 1679–1711 (sign. 115-3)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/1e0da61f-dea7-4587-8694-8259c1dd5437"
+ },
+ "dfd18b9f": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1418 (poř.č. 4767), 1784-1800",
+  "popis": "Z Jezbořice 1784–1800 (sign. 1418)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/dfd18b9f-db90-448a-aa1c-b6bad7921c1a"
+ },
+ "6d25cf58": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 414 (poř.č. 1559), 1677-10.1711",
+  "popis": "N/O/Z Dašice 1677–1711 (sign. 414)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/6d25cf58-63ae-4f45-82e7-943566cad8c4"
+ },
+ "e5d85d89": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 516 (poř.č. 3121), 1678-1705",
+  "popis": "N/O/Z Horní Roveň 1678–1705 (sign. 516)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/e5d85d89-dc8e-40cc-9224-f6662bc6f3cc"
+ },
+ "834d0c0e": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 115-1 (poř.č. 7994), 1650-1659",
+  "popis": "N/O Nový Bydžov 1650–1659 (sign. 115-1)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/834d0c0e-91dd-4eb5-a06f-073688eea281"
+ },
+ "01a361e0": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 115-2 (poř.č. 7995), 1659-1679",
+  "popis": "N/O/Z Nový Bydžov 1659–1679 (sign. 115-2)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/01a361e0-ccb3-4e8f-86b3-3908e55cb6d0"
+ },
+ "ae7c4844": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 413 (poř.č. 1558), 1652-1676",
+  "popis": "N/O/Z Dašice 1652–1676 (sign. 413)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/ae7c4844-2c0b-43d7-becf-e1557cab8bae"
+ },
+ "b578d826": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 515 (poř.č. 3120), 1635-1660",
+  "popis": "N/O/Z Horní Roveň 1635–1660 (sign. 515)",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/b578d826-3c48-483d-a636-34778ae43976"
  }
 }

@@ -299,5 +299,208 @@
   "lat": 49.0284,
   "lon": 14.0393,
   "osm": "Žernovice, okres Prachatice, Jihočeský kraj, Česko"
+ },
+ "Libišany": {
+  "re": "Libiš",
+  "dotaz": "Libišany, Česko",
+  "lat": 50.1563,
+  "lon": 15.7538,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Lochenice": {
+  "re": "Loche",
+  "dotaz": "Lochenice, Česko",
+  "lat": 50.2722,
+  "lon": 15.8195,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Trnava": {
+  "re": "Trnav",
+  "dotaz": "Trnava, Česko",
+  "lat": 50.1889,
+  "lon": 15.604,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Boharyně": {
+  "re": "Bohar",
+  "dotaz": "Boharyně, Česko",
+  "lat": 50.2038,
+  "lon": 15.6307,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Chýšť": {
+  "re": "Chýšť",
+  "dotaz": "Chýšť, Česko",
+  "lat": 50.1349,
+  "lon": 15.5686,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Prachovice": {
+  "re": "Prachov",
+  "dotaz": "Prachovice, Česko",
+  "lat": 50.0243,
+  "lon": 15.9386,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Turov": {
+  "re": "Turov",
+  "dotaz": "Turov, Česko",
+  "lat": 49.9888,
+  "lon": 15.996,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Malé Výkleky": {
+  "re": "Malé\\w* Výkl",
+  "dotaz": "Malé Výkleky, Česko",
+  "lat": 50.1195,
+  "lon": 15.5386,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Puchlovice": {
+  "re": "Puchl",
+  "dotaz": "Puchlovice, Česko",
+  "lat": 50.1975,
+  "lon": 15.6455,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Brozany": {
+  "re": "Broza",
+  "dotaz": "Brozany, Česko",
+  "lat": 50.0654,
+  "lon": 15.7988,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Habřinka": {
+  "re": "Habři",
+  "dotaz": "Habřinka, Česko",
+  "lat": 50.1034,
+  "lon": 15.6358,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Komárov": {
+  "re": "Komár",
+  "dotaz": "Komárov, Česko",
+  "lat": 50.03,
+  "lon": 15.9679,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Lány": {
+  "re": "Lán(y|ech|ů) u Daš|Lány\\b",
+  "dotaz": "Lány, Česko",
+  "lat": 50.0435,
+  "lon": 15.8891,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Srch": {
+  "re": "Srch",
+  "dotaz": "Srch, Česko",
+  "lat": 50.0849,
+  "lon": 15.7634,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Stéblová": {
+  "re": "Stébl",
+  "dotaz": "Stéblová, Česko",
+  "lat": 50.092,
+  "lon": 15.7462,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Lohenice": {
+  "re": "Lohen",
+  "dotaz": "Lohenice, Česko",
+  "lat": 50.0445,
+  "lon": 15.5956,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Praskačka": {
+  "re": "Prask",
+  "dotaz": "Praskačka, Česko",
+  "lat": 50.1726,
+  "lon": 15.7426,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Semín": {
+  "re": "Semín",
+  "dotaz": "Semín, Česko",
+  "lat": 50.0533,
+  "lon": 15.5194,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Bezděkov": {
+  "re": "Bezdě",
+  "dotaz": "Bezděkov, Česko",
+  "lat": 50.0065,
+  "lon": 15.6488,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Urbanice": {
+  "re": "Urbanic",
+  "dotaz": "Urbanice, Česko",
+  "lat": 50.1802,
+  "lon": 15.7281,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Hvozdnice": {
+  "re": "Hvozd",
+  "dotaz": "Hvozdnice, Česko",
+  "lat": 50.1901,
+  "lon": 15.7167,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Pohřebačka": {
+  "re": "Pohře",
+  "dotaz": "Pohřebačka, Česko",
+  "lat": 50.1598,
+  "lon": 15.7837,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Jezbořice": {
+  "re": "Jezbo",
+  "dotaz": "Jezbořice, Česko",
+  "lat": 49.9842,
+  "lon": 15.6913,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Litětiny": {
+  "re": "Litět",
+  "dotaz": "Litětiny, Česko",
+  "lat": 50.0206,
+  "lon": 16.0176,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Horní Roveň": {
+  "re": "Horn\\w* Rove",
+  "dotaz": "Horní Roveň, Česko",
+  "lat": 50.0257,
+  "lon": 15.9956,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Herálec": {
+  "re": "Herál",
+  "dotaz": "Herálec, Česko",
+  "lat": 49.6892,
+  "lon": 15.9943,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Moravské Křižánky": {
+  "re": "Mora\\w* Křiž",
+  "dotaz": "Moravské Křižánky, Česko",
+  "lat": 49.681,
+  "lon": 16.056,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Svratka": {
+  "re": "Svrat",
+  "dotaz": "Svratka, Česko",
+  "lat": 49.7111,
+  "lon": 16.0316,
+  "osm": "převzato z rodokmenu Tůmových"
+ },
+ "Blatiny": {
+  "re": "Blati",
+  "dotaz": "Blatiny, Česko",
+  "lat": 49.6546,
+  "lon": 16.083,
+  "osm": "převzato z rodokmenu Tůmových"
  }
 }

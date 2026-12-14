@@ -9,7 +9,7 @@ Rodokmen vychází od Terezy. Její táta je [Michal Kolman](/osoba/michal-kolma
 
 ## Kolmanové ze Živanic
 
-Nejstarší Kolman, o kterém víme, byl [Václav Kollmann](/osoba/vaclav-kollmann/), chalupník ve Břehách u Přelouče. Jeho syn [Matěj](/osoba/matej-kolman-1813/) se v létě 1836 jako osmnáctiletý přiženil do nedalekých Živanic u Bohdanče. Vzal si [Dorotu](/osoba/dorota-kolarova-1807/), o hodně starší vdovu po sedlákovi Matěji Kučerovi, a s ní i selský statek čp. 27. Na něm pak Kolmanovi hospodařili několik generací.
+Nejstarší Kolman, o kterém víme, byl [Václav Kolman](/osoba/vaclav-kolman/), v letech 1787 až 1790 rychtář ve Veselí. Jeho syn [Matěj](/osoba/matej-kolman-1771/) byl chalupníkem a šenkýřem ve Stéblové u Pardubic a vnuk [Václav Kollmann](/osoba/vaclav-kollmann-1796/) chalupníkem v nedalekém Srchu. Václavův syn [Matěj](/osoba/matej-kolman-1818/) se v létě 1836 jako sotva osmnáctiletý přiženil do Živanic u Bohdanče. Vzal si [Dorotu](/osoba/dorota-kolarova-1807/), o hodně starší vdovu po sedlákovi Matěji Kučerovi, a s ní i selský statek čp. 27. Na něm pak Kolmanovi hospodařili několik generací.
 
 Statek převzal Matějův syn, také [Matěj](/osoba/matej-kolman-1849/). Když se v roce 1872 ženil s [Kateřinou Freiberkovou](/osoba/katerina-freiberkova-1846/), bylo mu 23 let. Tehdy to ještě znamenalo být nezletilý, a tak mu otec musel k svatbě dát písemné svolení. V roce 1889 se jim narodil syn [Jan Nepomuk](/osoba/jan-nepomuk-kolman-1889/), Terezin prapradědeček.
 

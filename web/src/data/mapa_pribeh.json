@@ -3,17 +3,29 @@
  "uvod": "Mapa ukazuje, kde naši předci žili, a posuvník pod ní, kdy tam žili. Tady je k tomu vyprávění od nejstaršího předka, kterého známe, až po dnešek. U každé části je tlačítko, které mapu nastaví na daný rok.",
  "oddily": [
   {
-   "rok": 1743,
-   "h": "Konec 17. století: nejstarší předek, kterého známe",
+   "rok": 1690,
+   "obdobi": "1600–1700",
+   "h": "17. století: nejstarší předci, které známe",
    "p": [
-    "Nejdál do minulosti se zatím dostáváme po maminčině straně, v rodu Bendákových. Jan Danihelka žil v Roudnici u Libčan nedaleko Hradce Králové. Narodil se nejspíš na konci 17. století, tedy jen pár desítek let po třicetileté válce, a zemřel před rokem 1743. Víme o něm jen díky svatbě jeho dcery Doroty, protože v zápisu je uvedena jako dcera „nebožtíka Jana Danihelky z Roudnice“.",
-    "Je to jedenáctá generace před Terezou. V té době patřila většina venkovanů vrchnosti, museli na ni pracovat a bez jejího svolení se nesměli odstěhovat ani oženit jinam."
+    "Nejdál do minulosti se dostáváme po tátově straně. Nejstarším předkem, kterého známe jménem, je Jiří Stejskal ze Lhotky u Nového Bydžova. Narodil se kolem roku 1602, ještě před třicetiletou válkou, a zemřel v roce 1680 ve věku 78 let. O málo mladší byl Jan Nechvíle ze Srnojed u Pardubic, který se v roce 1658 v Pardubicích oženil s vdovou Dorotou, a Pavel Štěpánek z Křičeně, kterého v roce 1696 zabil blesk.",
+    "Je to třináctá generace před Terezou. Matriky se tehdy vedly teprve krátce, mnohé shořely za války, a tak o lidech té doby víme jen to, kdy se ženili, kdy jim pokřtili děti a kdy zemřeli. Většina venkovanů patřila vrchnosti, museli na ni pracovat a bez jejího svolení se nesměli odstěhovat ani oženit jinam."
    ],
-   "obdobi": "kolem 1700",
    "milniky": [
     [
-     "† před 1743",
-     "umírá Jan Danihelka v Roudnici u Libčan"
+     "asi 1602",
+     "narodil se Jiří Stejskal, Lhotka u Nového Bydžova"
+    ],
+    [
+     "1658",
+     "Jan Nechvíle se v Pardubicích žení s vdovou Dorotou"
+    ],
+    [
+     "1680",
+     "umírá Jiří Stejskal"
+    ],
+    [
+     "1696",
+     "Pavla Štěpánka z Křičeně zabil blesk"
     ]
    ]
   },
@@ -21,7 +33,7 @@
    "rok": 1785,
    "h": "18. století: sedláci a chalupníci v Polabí",
    "p": [
-    "V 18. století se v matrikách objevují další rody a skoro všechny žijí na úrodném Polabí mezi Pardubicemi a Hradcem Králové. Dorota Danihelková se v roce 1743 vdala za Jana Chvojku, sedláka v Roudnici. Jejich dcera Anna se v roce 1788 přivdala do sousedních Osíček. Kolmanovi předci žili ve Břehách u Přelouče, Kuklovi v Chotči, Žabkovi v městečku Nechanice.",
+    "V 18. století se v matrikách objevuje čím dál víc rodů a skoro všechny žijí na úrodném Polabí mezi Pardubicemi a Hradcem Králové. Po maminčině straně je nejstarší Jan Danihelka z Roudnice u Libčan, který zemřel před rokem 1743. Jeho dcera Dorota se v roce 1743 vdala za Jana Chvojku, sedláka v Roudnici. Kolmanovi předci žili ve Stéblové a v Srchu u Pardubic, kde Matěj Kolman dělal chalupníka a šenkýře. Kuklovi žili v Chotči, Žabkovi v městečku Nechanice.",
     "Lidé se tehdy stěhovali málo. Za ženou nebo za mužem se chodilo do sousední vesnice, nanejvýš pár hodin cesty pěšky. Proto se kuličky na mapě v té době drží v malém shluku."
    ],
    "obdobi": "1700–1800",
@@ -31,12 +43,16 @@
      "Dorota Danihelková si bere Jana Chvojku"
     ],
     [
-     "1761",
-     "narodila se Anna Chvojková"
+     "1787",
+     "Václav Kolman je rychtářem ve Veselí"
     ],
     [
-     "1788",
-     "Anna se přivdala do Osíček"
+     "1789",
+     "Matěj Kolman si bere Kateřinu Prorokovou"
+    ],
+    [
+     "1796",
+     "ve Stéblové pokřtěn Václav Kollmann"
     ]
    ]
   },
@@ -45,7 +61,7 @@
    "h": "Do roku 1848: osm rodů v osmi krajích",
    "p": [
     "Na začátku 19. století už vidíme všechny větve a jsou rozeseté od Šumavy po Tatry. Jadrní žili na Vysočině v Křižánkách a Českých Milovech, Soukupovi na Pelhřimovsku v Metánově, Machartovi na Šumavě u Prachatic, Bendákovi jako podruzi v Osíčkách a Osicích u Hradce, Šomegovi a Švajčiakovi v Liptovské Osadě na Slovensku.",
-    "Každá rodina přitom pořád žila v okruhu několika sousedních vesnic. Kolmanovi se posunuli jen o kousek, když se osmnáctiletý Matěj Kolman z Břehů v roce 1836 přiženil do Živanic u Bohdanče. Tam pak rod hospodařil na statku čp. 27 několik generací."
+    "Každá rodina přitom pořád žila v okruhu několika sousedních vesnic. Kolmanovi se posunuli jen o kousek, když se osmnáctiletý Matěj Kolman ze Srchu v roce 1836 přiženil do Živanic u Bohdanče. Tam pak rod hospodařil na statku čp. 27 několik generací."
    ],
    "obdobi": "1800–1848",
    "milniky": [
@@ -130,7 +146,7 @@
    "h": "Od roku 1945 po dnešek: všechno se sbíhá u Pardubic",
    "p": [
     "Po válce se většina větví sešla v Pardubicích a okolí. V listopadu 1945 se Isabelle a Miroslavu Kolmanovým narodil syn Miroslav a v roce 1964 si vzal Elišku Jadrnou, jejíž rodiče Bohuslav Jadrný a Alžběta Kuklová už byli Pardubáci. Na maminčině straně se v roce 1971 v Pardubicích vzali Pavel Jilma z Kladna a Alena Machartová ze Zdechovic.",
-    "V roce 1970 se narodil Michal Kolman, v roce 1972 Alena Jilmová. Vzali se v roce 1990 v Cholticích a v roce 2002 se jim narodila Tereza. Kolmanovi a Jilmovi dnes žijí v Řečanech nad Labem, kousek od Břehů a Živanic, odkud Kolmanovi pocházejí. Rodiny, které kdysi žily od Šumavy po Liptov, se tak po třech stoletích potkaly na jednom místě."
+    "V roce 1970 se narodil Michal Kolman, v roce 1972 Alena Jilmová. Vzali se v roce 1990 v Cholticích a v roce 2002 se jim narodila Tereza. Kolmanovi a Jilmovi dnes žijí v Řečanech nad Labem, nedaleko Srchu a Živanic, odkud Kolmanovi pocházejí. Rodiny, které kdysi žily od Šumavy po Liptov, se tak po třech stoletích potkaly na jednom místě."
    ],
    "obdobi": "1945–dnes",
    "milniky": [
@@ -164,8 +180,8 @@
  "pocty": {
   "h": "Kolik lidí to dalo, abychom se dostali až sem",
   "p": [
-   "Každý má dva rodiče, čtyři prarodiče, osm praprarodičů a s každou generací se počet předků zdvojnásobí. Kdybychom šli od Terezy zpátky až k Janu Danihelkovi, tedy o jedenáct generací a zhruba tři sta let, dostali bychom 4 094 předků. Jen v té nejstarší generaci by jich bylo 2 048. Ve skutečnosti jich bylo o něco méně, protože se vzdálení příbuzní občas brali mezi sebou, ale pořád jde o tisíce lidí. Kdyby jediný z nich nepotkal toho, koho potkal, nebyli bychom tady.",
-   "Jménem jich zatím známe 308. Bližší generace máme skoro celé, ty vzdálenější teprve odkrýváme v matrikách:"
+   "Každý má dva rodiče, čtyři prarodiče, osm praprarodičů a s každou generací se počet předků zdvojnásobí. Kdybychom šli od Terezy zpátky až k Jiřímu Stejskalovi, tedy o třináct generací a skoro čtyři sta let, dostali bychom 16 382 předků. Jen v té nejstarší generaci by jich bylo 8 192. Ve skutečnosti jich bylo o něco méně, protože se vzdálení příbuzní občas brali mezi sebou. V našem rodokmenu už to vidíme: několik předků, například manželé Petr Pospíšil a Ludmila Vavrušková, je v něm dvakrát. Pořád ale jde o tisíce lidí. Kdyby jediný z nich nepotkal toho, koho potkal, nebyli bychom tady.",
+   "Jménem jich zatím známe 561. Velkou část starších předků na tátově straně dohledali Tůmovi ve svém rodokmenu. Bližší generace máme skoro celé, ty vzdálenější teprve odkrýváme v matrikách:"
   ],
   "generace": [
    [
@@ -200,28 +216,38 @@
    ],
    [
     "7. generace",
-    94,
+    96,
     128
    ],
    [
     "8. generace",
-    90,
+    114,
     256
    ],
    [
     "9. generace",
-    13,
+    78,
     512
    ],
    [
     "10. generace",
-    2,
+    69,
     1024
    ],
    [
     "11. generace",
-    1,
+    48,
     2048
+   ],
+   [
+    "12. generace",
+    36,
+    4096
+   ],
+   [
+    "13. generace",
+    12,
+    8192
    ]
   ]
  }

@@ -8,7 +8,7 @@
 
 - **Prababička ze Stalingradu.** [Isabella Swětková](/osoba/isabella-swetkova-1925/) se ve skutečnosti jmenovala Aurora-Izabela a narodila se 25. října 1925 ve Stalingradu. Prozradila to její německá pracovní kniha s fotografií. Od sedmnácti let byla nuceně nasazená v Německu, nejdřív jako služka, v roce 1944 jako služka a dělnice ve Vratislavi. Od června 1945 pracovala jako laborantka v Synthesii v Semtíně. V listopadu 1945 se jí a Miroslavu Kolmanovi narodil syn Miroslav, Terezin dědeček.
 
-- **Osmnáctiletý ženich a selská vdova.** [Matěj Kolman](/osoba/matej-kolman-1813/) ze Břehů se v roce 1836 oženil v Živanicích s [Dorotou](/osoba/dorota-kolarova-1807/), o hodně starší vdovou po sedlákovi. Podle zápisu o sňatku mu bylo osmnáct. Se ženou získal i selský statek čp. 27 a tím začíná příběh Kolmanů v Živanicích.
+- **Osmnáctiletý ženich a selská vdova.** [Matěj Kolman](/osoba/matej-kolman-1818/) ze Srchu se v roce 1836 oženil v Živanicích s [Dorotou](/osoba/dorota-kolarova-1807/), o hodně starší vdovou po sedlákovi. Podle zápisu o sňatku mu bylo osmnáct, podle křtu z února 1818 dokonce teprve sedmnáct. Se ženou získal i selský statek čp. 27 a tím začíná příběh Kolmanů v Živanicích.
 
 - **Ženich potřeboval tátovo svolení.** Jeho syn [Matěj](/osoba/matej-kolman-1849/) se ženil v roce 1872 ve třiadvaceti letech. Podle tehdejších zákonů byl ještě nezletilý, a tak mu otec musel k sňatku dát písemné svolení.
 
