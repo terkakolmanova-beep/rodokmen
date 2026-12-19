@@ -466,7 +466,7 @@
   "druh": "O",
   "datum": "22. 6. 1840",
   "nazev": "Sňatek Andreje Švajčiaka a Zuzany Kollové",
-  "shrnuti": "Oddáni 22. 6. 1840 v Liptovské Osadě. Ženich Andrej Švajčiak (Andreas Švajcsák), mládenec, 22 let (* asi 1818), z Osady. Nevěsta Zuzana Kollová (Susanna Kolla), 30 let (* asi 1810); zkratka před jménem nejasná, podle věku snad vdova. Svědci Andrej Rajčan a Ján Vlček. V křtech dětí od 1841 je matka psána Zuzana Jankesová; Kollová je tedy nejspíš příjmení po prvním manželovi (nepotvrzeno).",
+  "shrnuti": "Oddáni 22. 6. 1840 v Liptovské Osadě. Ženich Andrej Švajčiak (Andreas Švajcsák), mládenec, 22 let (* asi 1818), z Osady. Nevěsta Zuzana Kollová (Susanna Kolla), poctivá vdova (H. Vid.), 30 let (* asi 1810); Kollová je příjmení po prvním manželovi Štefanovi († 1836). Svědci Andrej Rajčan a Ján Vlček. V křtech dětí od 1841 je matka psána Zuzana Jankesová.",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RQ4-96P3?cc=1554443"
  },
  {
@@ -5498,5 +5498,35 @@
   "shrnuti": "N/O/Z Trnava 1787–1803 (sign. 1-3567), fol. 15 (opraveno z 9), sn. 12. 28. 6. 1792 Trnava čp. 12: Jan, katolík, chlapec, nemanželský – sloupec otce prázdný, matka Dorota Hrušková. Kmotři Jiří Vrána, chalupník, Ludmila Holubková (?), chalupnice, a Ludmila Mikanová (?). Bába Ludmila Vránová. Křtil P. Ignác Strahl, lokalista. V rejstříku fary Babice (1-2598, sn. 41): „Hruška Jan, Trnava, 15“. Pravděpodobně Jan Hruška (926): tentýž dům čp. 12, kde Jan žil v r. 1834; věk odpovídá (sňatek před 1815). Matka Dorota byla dcerou † Václava Hrušky z Trnavy čp. 12 a později se provdala za Václava Malého, podruha (křest jejich syna Jana 20. 10. 1803, str. 15 téže knihy). Hned další zápis (6. 7. 1792, týž dům čp. 12): Anna, dcera Jana Hrušky, sedláka, a Kateřiny roz. Wandové (?) – v čp. 12 hospodařil sedlák Jan Hruška (asi bratr Doroty).",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/e4a0991b-54af-42e6-b4a1-62384b7dc67a/dao/e4a0991b-54af-42e6-b4a1-62384b7dc67a/file/24e0d614-7ebb-453f-9d7c-fc8cb5288583",
   "snimek": 12
+ },
+ {
+  "klic": "osada_krest_zuzana_vlneskova_1810",
+  "svazek": "fs_osada_1807_1896",
+  "snimek": 10,
+  "druh": "N",
+  "datum": "2. 6. 1810",
+  "nazev": "Křest Zuzany Vlnješkové",
+  "shrnuti": "Pokřtěna 2. 6. 1810 v Liptovské Osadě. Rodiče Ján Vlnješka (Joannes Vlngeska) a Mária Mácová, katolíci. Kmotři Matej Mácz Koren a Katarína Oravcová.",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRQ4-96V9?cc=1554443"
+ },
+ {
+  "klic": "osada_krest_juraj_kolla_1836",
+  "svazek": "fs_osada_1807_1896",
+  "snimek": 45,
+  "druh": "N",
+  "datum": "16. 4. 1836",
+  "nazev": "Křest Juraje Kolly",
+  "shrnuti": "Pokřtěn 16. 4. 1836 v Liptovské Osadě. Rodiče Štefan Kolla a Zuzana Vlnješková (Susanna Vlngeska), katolíci. Kmotři Matej Kováč a Zuzana Milanová. Dítě zemřelo týž den.",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRQ4-96WL?cc=1554443"
+ },
+ {
+  "klic": "osada_umrti_stefan_kolla_1836",
+  "svazek": "fs_osada_1807_1896",
+  "snimek": 96,
+  "druh": "Z",
+  "datum": "13. 5. 1836",
+  "nazev": "Úmrtí Štefana Kolly a jeho syna Juraje",
+  "shrnuti": "Kniha zemřelých Liptovské Osady 1836: 16. 4. zemřel Juraj, syn Štefana Kolly, stár jednu hodinu (pohřben 18. 4.). 13. 5. zemřel Štefan Kolla, 26 let, zaopatřen svátostmi, pohřben 15. 5. Na stejné stránce 7. 5. zemřel i Pavol Vlnješka, 40 let.",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRQ4-969S?cc=1554443"
  }
 ]
