@@ -1635,5 +1635,21 @@
   "svazek": "Sbírka matrik Východočeského kraje, sign.: 515 (poř.č. 3120), 1635-1660",
   "popis": "N/O/Z Horní Roveň 1635–1660 (sign. 515)",
   "url": "https://aron.vychodoceskearchivy.cz/apu/b578d826-3c48-483d-a636-34778ae43976"
+ },
+ "02308af6": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 1153 (poř.č. 5735), 1801-2.1838",
+  "popis": "římskokatolická matrika ODDANÝCH, Lanškroun (Vnitřní Město + Ostrovské Předměstí + Žichlínské Předměstí)",
+  "snimku": 248,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/02308af6-a708-4a54-a86b-28dff9156893"
+ },
+ "ad64f62f": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 116-13 (poř.č. 8072), 1784-1850",
+  "popis": "římskokatolická matrika ODDANÝCH, Nový Hradec Králové (5.1784-11.1832), Kluky (5.1785-7.1847), Roudnička (4.1787-2.1848), Lhota pod Strání (6.1784-11.1850), Třebeš (10.1784-8.1846), Vysoká nad Labem (7.1784-8.1843)",
+  "snimku": 389,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/ad64f62f-5bf9-4af2-9d96-cc57bcc31e93"
  }
 }
