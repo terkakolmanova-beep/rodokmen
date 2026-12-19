@@ -29,7 +29,7 @@
   "slug": "album-namornici",
   "title": "Album k padesátinám Jana Kolmana",
   "lead": "Album, které v roce 1939 věnovali prapradědečkovi Janu Kolmanovi (1889–1975) k padesátým narozeninám „bratři námořníci odbočky Pardubice“, tedy jeho kamarádi z války na moři. Jsou v něm Živanice, kde se narodil, sokolská cvičení, cihelna, kamarádi z mládí a pozdější rodinné fotky. Stránky jsou v pořadí, v jakém jsou v albu; u lidí zatím chybí jména.",
-  "pages": 20,
+  "pages": 21,
   "caps": [
    "Kožená deska alba s plachetnicí a rackem",
    "Věnování: „1889–1939. K Tvým padesátinám věnují bratři námořníci odbočky Pardubice.“ Kotva se záchranným kruhem s nápisem SMS Helgoland, křižníkem, na kterém Jan Kolman sloužil za války",
@@ -50,7 +50,38 @@
    "Rodinné snímky: děti na dvoře a lidé na zahradě",
    "Rodinné snímky: portréty, louka a práce na dvoře",
    "Rodinné snímky: portrét a muž u stolu",
-   "Rodinné snímky: rodina na zahradě, dvojice s dítětem a skupina při muzice"
+   "Rodinné snímky: rodina na zahradě, dvojice s dítětem a skupina při muzice",
+   "Rodinné snímky: skupina před domem, rodina u stolu a velká rodinná sešlost"
+  ],
+  "people": [
+   "jan-nepomuk-kolman-1889"
+  ]
+ },
+ {
+  "slug": "album-valka",
+  "title": "Světová válka 1914–1918: Středozemní a Jaderské moře",
+  "lead": "Album s iniciálami J. K. na desce, které si Jan Kolman (1889–1975) sestavil ze své námořní služby. Strany mají strojem psané popisky: křižníky Helgoland, Novara, Saida a Sv. Jiří, bitva v Otrantské úžině 15. května 1917, vzpoura námořníků v Boce Kotorské 1. února 1918 a místa, kudy loď plula, od Visu a Šibeniku přes Dubrovník po Herceg Novi a Lovćen. Na konci jsou volné listy a fotky, které byly v albu vložené.",
+  "pages": 19,
+  "caps": [
+   "Deska alba se zlatým písmem: „Světová válka 1914–1918. Středozemní moře, Jaderské moře. J. K.“",
+   "Křižník Saida (původní popisek „Novara“ je přeškrtnutý), křižník Novara před Risanem za vzpoury námořníků 1. února 1918 a křižník Císař Karel VI. v noci osvětlený světlometem",
+   "Křižník Sv. Jiří, na kterém vznikla vzpoura námořníků; křižník Novara v bitvě 15. 5. 1917; S.M.S. Saida 15. 5. 1917; kotvící lodě v Boce Kotorské",
+   "Německý křižník Göben, křižník Panther, křižník Novara a křižník Sv. Jiří s Aspernem, v popředí záď Helgolandu",
+   "Rakouská eskadra, křižník Sv. Jiří a křižník Helgoland na moři, křižník Novara a křižník Karel VI. v Boce Kotorské",
+   "Rakouská eskadra na moři a křižník Helgoland pod horami Boky Kotorské",
+   "Vis (Viss): hřbitov z roku 1866 a přístav",
+   "Stará oliva, „pramáti olivového háje“, okolí Šibeniku a válečná loď v přístavu",
+   "Hora Lovćen se mračí a noc nad Bokou Kotorskou",
+   "Ostrov u Gruže (Dubrovník), pobřežní cesta a Herceg Novi v noci",
+   "Boka Kotorská z přídě lodi, dalmatští rybáři a záliv Morinj v Boce Kotorské",
+   "Pohled na pohoří Lovćen a městečko Tivat (Teodo) z Obosniku, Perast a zvonice; popisek „v úžině Otrantské“",
+   "Klášter Savina, pevnost Forte Spagnola a městečko Herceg Novi",
+   "Dubrovník, „perla Dalmácie“, Boka Kotorská a mořský příboj",
+   "Námořník na palubě lodi u děla, volná fotografie vložená v albu",
+   "Tři torpédisté u torpéda na palubě, výstřižek z novin",
+   "Báseň „Modrý klín“ psaná na stroji, vzpomínka námořníků na moře a legie na vodě",
+   "Starý pán u magnetofonu čte rukopis, volná fotografie vložená v albu",
+   "Strojopisný životopis „KOLMAN Jan“: námořní služba 1909 až 1918"
   ],
   "people": [
    "jan-nepomuk-kolman-1889"
